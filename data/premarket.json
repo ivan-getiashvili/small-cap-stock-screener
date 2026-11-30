@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-30T13:20:36.441Z",
+  "generatedAt": "2026-11-30T13:40:43.100Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-11-25",
   "universeChecked": 6187,
   "smallCapsInBand": 2954,
-  "investigated": 125,
-  "liveQuotes": 88,
+  "investigated": 122,
+  "liveQuotes": 87,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-11-25T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 232,
+    "edgarFilings": 238,
     "leads": {
-      "8-K": 96,
-      "PR Newswire": 1,
-      "GlobeNewswire": 7,
+      "8-K": 98,
+      "PR Newswire": 0,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -35,15 +35,15 @@
       {
         "name": "GlobeNewswire",
         "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
-        "ok": true,
-        "items": 20,
-        "inWindow": 20
+        "ok": false,
+        "items": 0,
+        "inWindow": 0
       }
     ]
   },
   "fetch": {
-    "requested": 125,
-    "answered": 125,
+    "requested": 122,
+    "answered": 122,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -60,90 +60,22 @@
   "shortlist": [],
   "watchlist": [
     {
-      "symbol": "AEHL",
-      "name": "Antelope Enterprise Holdings Limited Class A Ordinary Shares",
-      "legalName": "Antelope Enterprise Holdings Ltd",
-      "business": "Communications Services, NEC",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 19.1797,
-      "preMarketChangePct": 48.68,
-      "prevClose": 12.899986548291633,
-      "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:20 AM ET",
-      "preMarketVolume": 1582860.4675,
-      "preMarketDollarVolume": 30358788.90850975,
-      "relVolume": 0.26417591753313047,
-      "avgVolume50": 5991691,
-      "sharesOutstanding": 4580547,
-      "marketCap": 87853517.2959,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 135,
-      "float": {
-        "shares": 4580547,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
-      },
-      "floatRotation": 0.3455614509577131,
-      "daysUp": 3,
-      "priorRunPct": -7.5129533678756495,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "48.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,582,860"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$19.18"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "4.6M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
       "symbol": "TARA",
       "name": "Protara Therapeutics Inc.",
       "legalName": "Protara Therapeutics, Inc.",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 3.2587,
-      "preMarketChangePct": 18.93,
-      "prevClose": 2.740015134953334,
+      "preMarketPrice": 3.24,
+      "preMarketChangePct": 18.25,
+      "prevClose": 2.7399577167019027,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:20 AM ET",
-      "preMarketVolume": 187997,
-      "preMarketDollarVolume": 612625.8239000001,
-      "relVolume": 0.4526808524983325,
+      "lastTradeAt": "Nov 30, 2026 8:40 AM ET",
+      "preMarketVolume": 242501,
+      "preMarketDollarVolume": 785703.2400000001,
+      "relVolume": 0.5839218679643725,
       "avgVolume50": 415297,
       "sharesOutstanding": 61570351,
-      "marketCap": 200639302.8037,
+      "marketCap": 199487937.24,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 21,
       "float": {
@@ -151,48 +83,113 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-03"
       },
-      "floatRotation": 0.003053368982743009,
+      "floatRotation": 0.003938600252579362,
       "daysUp": 0,
       "priorRunPct": 10.256410256410266,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "Protara Therapeutics Appoints Biopharma Industry Veteran, Barry Flannelly, Pharm.D., as CEO to Advance the Company’s Transition to Commercialization",
-        "subject": null,
+        "kind": "8-K",
+        "headline": "Executive or board change · Regulation FD disclosure (company announcement)",
+        "subject": "Executive or board change · Regulation FD disclosure (company announcement)",
         "date": "2026-11-30"
       },
       "leads": [
-        "GlobeNewswire",
-        "GlobeNewswire",
-        "GlobeNewswire",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "18.9%"
+          "detail": "18.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "187,997"
+          "detail": "242,501"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.26"
+          "detail": "$3.24"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "61.6M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "BGLC",
+      "name": "BioNexus Gene Lab Corp",
+      "legalName": "BioNexus Gene Lab Corp",
+      "business": "Services-Medical Laboratories",
+      "sector": "Health Care",
+      "preMarketPrice": 1.4285,
+      "preMarketChangePct": 13.37301587301588,
+      "prevClose": 1.26,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 8:40 AM ET",
+      "preMarketVolume": 3955214.724897,
+      "preMarketDollarVolume": 5650024.234515365,
+      "relVolume": 352.5775294078267,
+      "avgVolume50": 11218,
+      "sharesOutstanding": 3493442,
+      "marketCap": 4990381.897000001,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 26,
+      "float": {
+        "shares": 3493442,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-19"
+      },
+      "floatRotation": 1.1321827369388129,
+      "daysUp": 2,
+      "priorRunPct": 72.6027397260274,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-11-27"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "3,955,215"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.43"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "3.5M"
         }
       ],
       "passed": 4,
@@ -265,77 +262,77 @@
       ],
       "passed": 4,
       "quality": "medium"
-    },
+    }
+  ],
+  "alsoRan": [
     {
-      "symbol": "BGLC",
-      "name": "BioNexus Gene Lab Corp",
-      "legalName": "BioNexus Gene Lab Corp",
-      "business": "Services-Medical Laboratories",
-      "sector": "Health Care",
-      "preMarketPrice": 1.389,
-      "preMarketChangePct": 10.238095238095237,
-      "prevClose": 1.26,
-      "closeReconciled": false,
-      "lastTradeAt": "Nov 30, 2026 8:20 AM ET",
-      "preMarketVolume": 3866970.724897,
-      "preMarketDollarVolume": 5371222.336881933,
-      "relVolume": 344.7112430822785,
-      "avgVolume50": 11218,
-      "sharesOutstanding": 3493442,
-      "marketCap": 4852390.938,
+      "symbol": "AEHL",
+      "name": "Antelope Enterprise Holdings Limited Class A Ordinary Shares",
+      "legalName": "Antelope Enterprise Holdings Ltd",
+      "business": "Communications Services, NEC",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 20.01,
+      "preMarketChangePct": 55.12,
+      "prevClose": 12.899690562145436,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 8:40 AM ET",
+      "preMarketVolume": 2066866.593216,
+      "preMarketDollarVolume": 41358000.53025216,
+      "relVolume": 0.34495547137127064,
+      "avgVolume50": 5991691,
+      "sharesOutstanding": 4580547,
+      "marketCap": 91656745.47000001,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 26,
+      "bestPriorSpikePct": 135,
       "float": {
-        "shares": 3493442,
+        "shares": 4580547,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-19"
+        "asOf": "2025-09-30"
       },
-      "floatRotation": 1.1069228356723828,
-      "daysUp": 2,
-      "priorRunPct": 72.6027397260274,
+      "floatRotation": 0.451227024461489,
+      "daysUp": 3,
+      "priorRunPct": -7.5129533678756495,
       "extended": true,
       "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-11-27"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "10.2%"
+          "detail": "55.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,866,971"
+          "detail": "2,066,867"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.39"
+          "detail": "$20.01"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "3.5M"
+          "detail": "4.6M"
         }
       ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "PIII",
       "name": "P3 Health Partners Inc. Class A",
@@ -405,22 +402,158 @@
       "quality": "low"
     },
     {
+      "symbol": "QSPC",
+      "name": "Quantum Space Inc. Class A-1",
+      "legalName": "Quantum Space, Inc.",
+      "business": "Guided Missiles & Space Vehicles & Parts",
+      "sector": "Industrials",
+      "preMarketPrice": 9.65,
+      "preMarketChangePct": 16.27,
+      "prevClose": 8.299647372495054,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 8:28 AM ET",
+      "preMarketVolume": 3808,
+      "preMarketDollarVolume": 36747.200000000004,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 119525944.95747265,
+      "marketCap": 1153425368.839611,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 119525944.95747265,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-30"
+      },
+      "floatRotation": 0.000031859191754182636,
+      "daysUp": 1,
+      "priorRunPct": 0.7165563330780335,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Completed an acquisition or disposal of assets · Earnings / results released · Delisting notice or listing-rule failure · Sold unregistered shares (dilution) · Changed the rights of shareholders · Changed auditors · Change of control of the company · Executive or board change · Amended the charter or bylaws",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Completed an acquisition or disposal of assets · Earnings / results released · Delisting notice or listing-rule failure · Sold unregistered shares (dilution) · Changed the rights of shareholders · Changed auditors · Change of control of the company · Executive or board change · Amended the charter or bylaws",
+        "date": "2026-11-30"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "16.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "3,808"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$9.65"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "119.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "ARAI",
+      "name": "Arrive AI Inc.",
+      "legalName": "Arrive AI Inc.",
+      "business": "Services-To Dwellings & Other Buildings",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.72,
+      "preMarketChangePct": 15.824915824915816,
+      "prevClose": 1.485,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 8:26 AM ET",
+      "preMarketVolume": 6254,
+      "preMarketDollarVolume": 10756.88,
+      "relVolume": 0.013298064614900466,
+      "avgVolume50": 470294,
+      "sharesOutstanding": 1432782,
+      "marketCap": 2464385.04,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 86,
+      "float": {
+        "shares": 1432782,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.004364934791196428,
+      "daysUp": 1,
+      "priorRunPct": -19.729729729729726,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-11-30"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "6,254"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.72"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.4M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "ALGS",
       "name": "Aligos Therapeutics Inc.",
       "legalName": "Aligos Therapeutics, Inc.",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 3.11,
-      "preMarketChangePct": 11.47,
-      "prevClose": 2.7899883376693277,
+      "preMarketPrice": 3.1115,
+      "preMarketChangePct": 11.52,
+      "prevClose": 2.7900824964131994,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:16 AM ET",
-      "preMarketVolume": 59502.944776,
-      "preMarketDollarVolume": 185054.15825336,
-      "relVolume": 0.3103734978979104,
+      "lastTradeAt": "Nov 30, 2026 8:40 AM ET",
+      "preMarketVolume": 59784.944776,
+      "preMarketDollarVolume": 186020.85567052398,
+      "relVolume": 0.3118444389872414,
       "avgVolume50": 191714,
       "sharesOutstanding": 42608792,
-      "marketCap": 132513343.11999999,
+      "marketCap": 132577256.308,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 37,
       "float": {
@@ -428,7 +561,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2021-08-04"
       },
-      "floatRotation": 0.001396494525730746,
+      "floatRotation": 0.001403112878112104,
       "daysUp": 3,
       "priorRunPct": 73.84615384615383,
       "extended": true,
@@ -451,7 +584,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "59,503"
+          "detail": "59,785"
         },
         {
           "name": "News catalyst",
@@ -473,174 +606,38 @@
       "quality": "low"
     },
     {
-      "symbol": "ARQQ",
-      "name": "Arqit Quantum Inc. Ordinary Shares",
-      "legalName": "Arqit Quantum Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 15.1503,
-      "preMarketChangePct": 10.06,
-      "prevClose": 13.7654915500636,
+      "symbol": "WW",
+      "name": "WW International Inc.",
+      "legalName": "WW INTERNATIONAL, INC.",
+      "business": "Services-Personal Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 8.75,
+      "preMarketChangePct": 6.19,
+      "prevClose": 8.239947264337507,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:20 AM ET",
-      "preMarketVolume": 142371.219596,
-      "preMarketDollarVolume": 2156966.688245279,
-      "relVolume": 0.403744522104093,
-      "avgVolume50": 352627,
-      "sharesOutstanding": 11545354,
-      "marketCap": 174915576.7062,
+      "lastTradeAt": "Nov 30, 2026 8:37 AM ET",
+      "preMarketVolume": 5185,
+      "preMarketDollarVolume": 45368.75,
+      "relVolume": 0.02798995924316446,
+      "avgVolume50": 185245,
+      "sharesOutstanding": 9998760,
+      "marketCap": 87489150,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 36,
+      "bestPriorSpikePct": 27,
       "float": {
-        "shares": 11545354,
+        "shares": 9998760,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2024-09-30"
+        "asOf": "2026-10-29"
       },
-      "floatRotation": 0.012331472867440877,
+      "floatRotation": 0.0005185643019734447,
       "daysUp": 1,
-      "priorRunPct": -11.492418196328808,
+      "priorRunPct": -9.154113557358064,
       "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "142,371"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$15.15"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "11.5M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SERV",
-      "name": "Serve Robotics Inc.",
-      "legalName": "Serve Robotics Inc. /DE/",
-      "business": "General Industrial Machinery & Equipment, NEC",
-      "sector": "Industrials",
-      "preMarketPrice": 2.649,
-      "preMarketChangePct": 8.12,
-      "prevClose": 2.450055493895672,
-      "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:20 AM ET",
-      "preMarketVolume": 655703.264062,
-      "preMarketDollarVolume": 1736957.946500238,
-      "relVolume": 0.16987993796109854,
-      "avgVolume50": 3859804,
-      "sharesOutstanding": 87884752,
-      "marketCap": 232806708.048,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 29,
-      "float": {
-        "shares": 87884752,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-03"
-      },
-      "floatRotation": 0.007460944579578492,
-      "daysUp": 0,
-      "priorRunPct": -4.583333333333329,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Serve Robotics Advances Physical AI Services with NVIDIA",
-        "subject": "Hot-sector announcement",
-        "date": "2026-11-30"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "655,703"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.65"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "87.9M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "AUUD",
-      "name": "Auddia Inc.",
-      "legalName": "AUDDIA INC.",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.67,
-      "preMarketChangePct": 6.37,
-      "prevClose": 2.5101062329604207,
-      "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:12 AM ET",
-      "preMarketVolume": 3887,
-      "preMarketDollarVolume": 10378.289999999999,
-      "relVolume": 0.001034192197981689,
-      "avgVolume50": 3758489,
-      "sharesOutstanding": 6913620,
-      "marketCap": 18459365.4,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 61,
-      "float": {
-        "shares": 6913620,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.0005622235529288564,
-      "daysUp": 1,
-      "priorRunPct": 669.9836867862967,
-      "extended": true,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Financial statements and exhibits",
-        "subject": "Financial statements and exhibits",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
         "date": "2026-11-27"
       },
       "leads": [
@@ -650,12 +647,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.4%"
+          "detail": "6.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "3,887"
+          "detail": "5,185"
         },
         {
           "name": "News catalyst",
@@ -665,12 +662,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.67"
+          "detail": "$8.75"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "6.9M"
+          "detail": "10.0M"
         }
       ],
       "passed": 3,
@@ -682,17 +679,17 @@
       "legalName": "SEALSQ Corp",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 1.87,
-      "preMarketChangePct": 36.5,
-      "prevClose": 1.36996336996337,
+      "preMarketPrice": 1.7587,
+      "preMarketChangePct": 28.37,
+      "prevClose": 1.3700241489444573,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:20 AM ET",
-      "preMarketVolume": 34075213.159065,
-      "preMarketDollarVolume": 63720648.60745156,
-      "relVolume": 3.1205116342445325,
+      "lastTradeAt": "Nov 30, 2026 8:40 AM ET",
+      "preMarketVolume": 36396792.154585,
+      "preMarketDollarVolume": 64011038.362268634,
+      "relVolume": 3.3331152717190826,
       "avgVolume50": 10919752,
       "sharesOutstanding": 191525129,
-      "marketCap": 358151991.23,
+      "marketCap": 336835244.37229997,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 40,
       "float": {
@@ -700,7 +697,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.17791510355314785,
+      "floatRotation": 0.19003664085554536,
       "daysUp": 1,
       "priorRunPct": -10.833333333333325,
       "extended": false,
@@ -718,12 +715,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "36.5%"
+          "detail": "28.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "34,075,213"
+          "detail": "36,396,792"
         },
         {
           "name": "News catalyst",
@@ -733,7 +730,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.87"
+          "detail": "$1.76"
         },
         {
           "name": "Float <10M",
@@ -818,17 +815,17 @@
       "legalName": "Bradbury Capital Inc.",
       "business": "Services-Business Services, NEC",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.48,
-      "preMarketChangePct": 14.47,
-      "prevClose": 3.0400978422294047,
+      "preMarketPrice": 3.41,
+      "preMarketChangePct": 12.17,
+      "prevClose": 3.0400285281269506,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 8:19 AM ET",
-      "preMarketVolume": 24515,
-      "preMarketDollarVolume": 85312.2,
+      "lastTradeAt": "Nov 30, 2026 8:33 AM ET",
+      "preMarketVolume": 24858,
+      "preMarketDollarVolume": 84765.78,
       "relVolume": null,
       "avgVolume50": null,
       "sharesOutstanding": 40258296.05263158,
-      "marketCap": 140098870.2631579,
+      "marketCap": 137280789.53947368,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": null,
       "float": {
@@ -836,7 +833,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-30"
       },
-      "floatRotation": 0.0006089428118852913,
+      "floatRotation": 0.0006174627949355323,
       "daysUp": 4,
       "priorRunPct": 72.65624999999999,
       "extended": true,
@@ -854,12 +851,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.5%"
+          "detail": "12.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "24,515"
+          "detail": "24,858"
         },
         {
           "name": "News catalyst",
@@ -869,7 +866,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.48"
+          "detail": "$3.41"
         },
         {
           "name": "Float <10M",
@@ -943,74 +940,6 @@
           "name": "Float <10M",
           "ok": true,
           "detail": "2.8M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "LGVN",
-      "name": "Longeveron Inc. Class A",
-      "legalName": "Longeveron Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.9,
-      "preMarketChangePct": 8.571428571428566,
-      "prevClose": 1.75,
-      "closeReconciled": false,
-      "lastTradeAt": "Nov 30, 2026 7:00 AM ET",
-      "preMarketVolume": 1,
-      "preMarketDollarVolume": 1.9,
-      "relVolume": 0.0000027077229674477547,
-      "avgVolume50": 369314,
-      "sharesOutstanding": 3373339.9433427765,
-      "marketCap": 6409345.892351275,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 68,
-      "float": {
-        "shares": 3373339.9433427765,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-30"
-      },
-      "floatRotation": 2.964421068719983e-7,
-      "daysUp": 1,
-      "priorRunPct": -8.854166666666663,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
-        "date": "2026-11-27"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.90"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "3.4M"
         }
       ],
       "passed": 2,
