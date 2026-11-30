@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T11:20:37.402Z",
+  "generatedAt": "2026-11-30T11:40:34.468Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-11-25",
   "universeChecked": 6190,
   "smallCapsInBand": 2961,
-  "investigated": 105,
-  "liveQuotes": 59,
+  "investigated": 104,
+  "liveQuotes": 58,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-11-25T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 195,
+    "edgarFilings": 197,
     "leads": {
       "8-K": 78,
-      "PR Newswire": 1,
+      "PR Newswire": 0,
       "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 105,
-    "answered": 105,
+    "requested": 104,
+    "answered": 104,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,74 +59,6 @@
   },
   "shortlist": [],
   "watchlist": [
-    {
-      "symbol": "LICN",
-      "name": "Lichen International Limited Class A Ordinary Shares",
-      "legalName": "Lichen International Ltd",
-      "business": "Services-Management Consulting Services",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.33,
-      "preMarketChangePct": 31.68,
-      "prevClose": 1.0100243013365735,
-      "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 6:20 AM ET",
-      "preMarketVolume": 1817173.11,
-      "preMarketDollarVolume": 2416840.2363000005,
-      "relVolume": 2.7276895053250176,
-      "avgVolume50": 666195,
-      "sharesOutstanding": 488128.5714285714,
-      "marketCap": 649211,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 49,
-      "float": {
-        "shares": 488128.5714285714,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-30"
-      },
-      "floatRotation": 3.722734575199743,
-      "daysUp": 1,
-      "priorRunPct": 6674.193548387096,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Lichen International Limited Enters into Hong Kong Financial Market – Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly",
-        "subject": null,
-        "date": "2026-11-30"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "31.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,817,173"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.33"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.5M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
     {
       "symbol": "HSCS",
       "name": "HeartSciences Inc.",
@@ -203,17 +135,17 @@
       "legalName": "BioNexus Gene Lab Corp",
       "business": "Services-Medical Laboratories",
       "sector": "Health Care",
-      "preMarketPrice": 1.3516,
-      "preMarketChangePct": 7.269841269841263,
+      "preMarketPrice": 1.35,
+      "preMarketChangePct": 7.1428571428571495,
       "prevClose": 1.26,
       "closeReconciled": false,
-      "lastTradeAt": "Nov 30, 2026 6:20 AM ET",
-      "preMarketVolume": 346677.078631,
-      "preMarketDollarVolume": 468568.7394776596,
-      "relVolume": 30.903644021305045,
+      "lastTradeAt": "Nov 30, 2026 6:38 AM ET",
+      "preMarketVolume": 356932.974132,
+      "preMarketDollarVolume": 481859.5150782,
+      "relVolume": 31.817879669459796,
       "avgVolume50": 11218,
       "sharesOutstanding": 3493442,
-      "marketCap": 4721736.2072,
+      "marketCap": 4716146.7,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 26,
       "float": {
@@ -221,7 +153,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-19"
       },
-      "floatRotation": 0.09923653480750504,
+      "floatRotation": 0.10217229143406417,
       "daysUp": 2,
       "priorRunPct": 72.6027397260274,
       "extended": true,
@@ -240,12 +172,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.3%"
+          "detail": "7.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "346,677"
+          "detail": "356,933"
         },
         {
           "name": "News catalyst",
@@ -267,22 +199,90 @@
       "quality": "low"
     },
     {
+      "symbol": "GLXG",
+      "name": "Galaxy Payroll Group Limited Class A Ordinary Shares",
+      "legalName": "Galaxy Payroll Group Ltd",
+      "business": "Services-Engineering, Accounting, Research, Management",
+      "sector": "Industrials",
+      "preMarketPrice": 1.61,
+      "preMarketChangePct": 15.000000000000014,
+      "prevClose": 1.4,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 6:40 AM ET",
+      "preMarketVolume": 51553,
+      "preMarketDollarVolume": 83000.33,
+      "relVolume": 0.11440637531540368,
+      "avgVolume50": 450613,
+      "sharesOutstanding": 16000000,
+      "marketCap": 25760000,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 113,
+      "float": {
+        "shares": 16000000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-06-30"
+      },
+      "floatRotation": 0.0032220625,
+      "daysUp": 3,
+      "priorRunPct": 97.96380090497735,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "51,553"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.61"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "16.0M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "ALGS",
       "name": "Aligos Therapeutics Inc.",
       "legalName": "Aligos Therapeutics, Inc.",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 3.19,
-      "preMarketChangePct": 14.34,
-      "prevClose": 2.7899247857267797,
+      "preMarketPrice": 3.1864,
+      "preMarketChangePct": 14.21,
+      "prevClose": 2.7899483407757635,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 6:11 AM ET",
-      "preMarketVolume": 34672.944776,
-      "preMarketDollarVolume": 110606.69383543999,
-      "relVolume": 0.18085765659263275,
+      "lastTradeAt": "Nov 30, 2026 6:37 AM ET",
+      "preMarketVolume": 37625.944776,
+      "preMarketDollarVolume": 119891.31043424639,
+      "relVolume": 0.19626080920537883,
       "avgVolume50": 191714,
       "sharesOutstanding": 42608792,
-      "marketCap": 135922046.48,
+      "marketCap": 135768654.8288,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 37,
       "float": {
@@ -290,7 +290,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2021-08-04"
       },
-      "floatRotation": 0.0008137509454856171,
+      "floatRotation": 0.0008830558908123938,
       "daysUp": 3,
       "priorRunPct": 73.84615384615383,
       "extended": true,
@@ -308,12 +308,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.3%"
+          "detail": "14.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "34,673"
+          "detail": "37,626"
         },
         {
           "name": "News catalyst",
@@ -468,74 +468,6 @@
         }
       ],
       "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "GLXG",
-      "name": "Galaxy Payroll Group Limited Class A Ordinary Shares",
-      "legalName": "Galaxy Payroll Group Ltd",
-      "business": "Services-Engineering, Accounting, Research, Management",
-      "sector": "Industrials",
-      "preMarketPrice": 1.61,
-      "preMarketChangePct": 15.000000000000014,
-      "prevClose": 1.4,
-      "closeReconciled": false,
-      "lastTradeAt": "Nov 30, 2026 6:20 AM ET",
-      "preMarketVolume": 30483,
-      "preMarketDollarVolume": 49077.630000000005,
-      "relVolume": 0.06764784859735516,
-      "avgVolume50": 450613,
-      "sharesOutstanding": 16000000,
-      "marketCap": 25760000,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 113,
-      "float": {
-        "shares": 16000000,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2024-06-30"
-      },
-      "floatRotation": 0.0019051875,
-      "daysUp": 3,
-      "priorRunPct": 97.96380090497735,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "15.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "30,483"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.61"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "16.0M"
-        }
-      ],
-      "passed": 1,
       "quality": "low"
     },
     {
