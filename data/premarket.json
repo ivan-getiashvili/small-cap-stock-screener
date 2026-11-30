@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-30T11:00:36.146Z",
+  "generatedAt": "2026-11-30T11:20:37.402Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-11-25",
   "universeChecked": 6190,
   "smallCapsInBand": 2961,
-  "investigated": 101,
-  "liveQuotes": 56,
+  "investigated": 105,
+  "liveQuotes": 59,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-11-25T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 188,
+    "edgarFilings": 195,
     "leads": {
-      "8-K": 77,
-      "PR Newswire": 0,
-      "GlobeNewswire": 0,
+      "8-K": 78,
+      "PR Newswire": 1,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 101,
-    "answered": 101,
+    "requested": 105,
+    "answered": 105,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,6 +59,74 @@
   },
   "shortlist": [],
   "watchlist": [
+    {
+      "symbol": "LICN",
+      "name": "Lichen International Limited Class A Ordinary Shares",
+      "legalName": "Lichen International Ltd",
+      "business": "Services-Management Consulting Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.33,
+      "preMarketChangePct": 31.68,
+      "prevClose": 1.0100243013365735,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 6:20 AM ET",
+      "preMarketVolume": 1817173.11,
+      "preMarketDollarVolume": 2416840.2363000005,
+      "relVolume": 2.7276895053250176,
+      "avgVolume50": 666195,
+      "sharesOutstanding": 488128.5714285714,
+      "marketCap": 649211,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 49,
+      "float": {
+        "shares": 488128.5714285714,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-30"
+      },
+      "floatRotation": 3.722734575199743,
+      "daysUp": 1,
+      "priorRunPct": 6674.193548387096,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Lichen International Limited Enters into Hong Kong Financial Market – Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly",
+        "subject": null,
+        "date": "2026-11-30"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "31.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,817,173"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.33"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "0.5M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
     {
       "symbol": "HSCS",
       "name": "HeartSciences Inc.",
@@ -135,17 +203,17 @@
       "legalName": "BioNexus Gene Lab Corp",
       "business": "Services-Medical Laboratories",
       "sector": "Health Care",
-      "preMarketPrice": 1.3556,
-      "preMarketChangePct": 7.58730158730158,
+      "preMarketPrice": 1.3516,
+      "preMarketChangePct": 7.269841269841263,
       "prevClose": 1.26,
       "closeReconciled": false,
-      "lastTradeAt": "Nov 30, 2026 5:59 AM ET",
-      "preMarketVolume": 328931,
-      "preMarketDollarVolume": 445898.8636,
-      "relVolume": 29.32171510073097,
+      "lastTradeAt": "Nov 30, 2026 6:20 AM ET",
+      "preMarketVolume": 346677.078631,
+      "preMarketDollarVolume": 468568.7394776596,
+      "relVolume": 30.903644021305045,
       "avgVolume50": 11218,
       "sharesOutstanding": 3493442,
-      "marketCap": 4735709.975199999,
+      "marketCap": 4721736.2072,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 26,
       "float": {
@@ -153,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-19"
       },
-      "floatRotation": 0.09415670848406815,
+      "floatRotation": 0.09923653480750504,
       "daysUp": 2,
       "priorRunPct": 72.6027397260274,
       "extended": true,
@@ -172,12 +240,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.6%"
+          "detail": "7.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "328,931"
+          "detail": "346,677"
         },
         {
           "name": "News catalyst",
@@ -187,7 +255,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.36"
+          "detail": "$1.35"
         },
         {
           "name": "Float <10M",
@@ -204,17 +272,17 @@
       "legalName": "Aligos Therapeutics, Inc.",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 3.26,
-      "preMarketChangePct": 16.85,
-      "prevClose": 2.7899015832263583,
+      "preMarketPrice": 3.19,
+      "preMarketChangePct": 14.34,
+      "prevClose": 2.7899247857267797,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 5:59 AM ET",
-      "preMarketVolume": 33893.944776,
-      "preMarketDollarVolume": 110494.25996975998,
-      "relVolume": 0.17679431223593475,
+      "lastTradeAt": "Nov 30, 2026 6:11 AM ET",
+      "preMarketVolume": 34672.944776,
+      "preMarketDollarVolume": 110606.69383543999,
+      "relVolume": 0.18085765659263275,
       "avgVolume50": 191714,
       "sharesOutstanding": 42608792,
-      "marketCap": 138904661.92,
+      "marketCap": 135922046.48,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 37,
       "float": {
@@ -222,7 +290,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2021-08-04"
       },
-      "floatRotation": 0.000795468333765482,
+      "floatRotation": 0.0008137509454856171,
       "daysUp": 3,
       "priorRunPct": 73.84615384615383,
       "extended": true,
@@ -240,12 +308,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "16.9%"
+          "detail": "14.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "33,894"
+          "detail": "34,673"
         },
         {
           "name": "News catalyst",
@@ -255,7 +323,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.26"
+          "detail": "$3.19"
         },
         {
           "name": "Float <10M",
@@ -403,6 +471,74 @@
       "quality": "low"
     },
     {
+      "symbol": "GLXG",
+      "name": "Galaxy Payroll Group Limited Class A Ordinary Shares",
+      "legalName": "Galaxy Payroll Group Ltd",
+      "business": "Services-Engineering, Accounting, Research, Management",
+      "sector": "Industrials",
+      "preMarketPrice": 1.61,
+      "preMarketChangePct": 15.000000000000014,
+      "prevClose": 1.4,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 6:20 AM ET",
+      "preMarketVolume": 30483,
+      "preMarketDollarVolume": 49077.630000000005,
+      "relVolume": 0.06764784859735516,
+      "avgVolume50": 450613,
+      "sharesOutstanding": 16000000,
+      "marketCap": 25760000,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 113,
+      "float": {
+        "shares": 16000000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-06-30"
+      },
+      "floatRotation": 0.0019051875,
+      "daysUp": 3,
+      "priorRunPct": 97.96380090497735,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "30,483"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.61"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "16.0M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
       "symbol": "RWAY",
       "name": "Runway Growth Finance Corp.",
       "legalName": "Runway Growth Finance Corp.",
@@ -539,32 +675,32 @@
       "quality": "low"
     },
     {
-      "symbol": "MNTS",
-      "name": "Momentus Inc. Class A",
-      "legalName": "Momentus Inc.",
-      "business": "Guided Missiles & Space Vehicles & Parts",
-      "sector": "Industrials",
-      "preMarketPrice": 2.45,
-      "preMarketChangePct": 5.6,
-      "prevClose": 2.320075757575758,
+      "symbol": "CYCU",
+      "name": "Cycurion Inc.",
+      "legalName": "Cycurion, Inc.",
+      "business": "Services-Computer Programming Services",
+      "sector": "Technology",
+      "preMarketPrice": 1.66,
+      "preMarketChangePct": 7.1,
+      "prevClose": 1.549953314659197,
       "closeReconciled": true,
-      "lastTradeAt": "Nov 30, 2026 5:34 AM ET",
-      "preMarketVolume": 11961.25641,
-      "preMarketDollarVolume": 29305.0782045,
-      "relVolume": 0.011330370073914374,
-      "avgVolume50": 1055681,
-      "sharesOutstanding": 24063401,
-      "marketCap": 58955332.45,
+      "lastTradeAt": "Nov 30, 2026 6:04 AM ET",
+      "preMarketVolume": 2042,
+      "preMarketDollarVolume": 3389.72,
+      "relVolume": 0.00009115321449221834,
+      "avgVolume50": 22401843,
+      "sharesOutstanding": 3795622,
+      "marketCap": 6300732.52,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 110,
+      "bestPriorSpikePct": 68,
       "float": {
-        "shares": 24063401,
+        "shares": 3795622,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-18"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.000497072563018004,
+      "floatRotation": 0.0005379882401356089,
       "daysUp": 0,
-      "priorRunPct": 3.061224489795921,
+      "priorRunPct": -19.354838709677423,
       "extended": false,
       "catalyst": {
         "found": false,
@@ -580,12 +716,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.6%"
+          "detail": "7.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,961"
+          "detail": "2,042"
         },
         {
           "name": "News catalyst",
@@ -594,13 +730,13 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.45"
+          "ok": false,
+          "detail": "$1.66"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "24.1M"
+          "ok": true,
+          "detail": "3.8M"
         }
       ],
       "passed": 1,
@@ -669,74 +805,6 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "35.3M"
-        }
-      ],
-      "passed": 0,
-      "quality": "low"
-    },
-    {
-      "symbol": "GLXG",
-      "name": "Galaxy Payroll Group Limited Class A Ordinary Shares",
-      "legalName": "Galaxy Payroll Group Ltd",
-      "business": "Services-Engineering, Accounting, Research, Management",
-      "sector": "Industrials",
-      "preMarketPrice": 1.4718,
-      "preMarketChangePct": 5.128571428571435,
-      "prevClose": 1.4,
-      "closeReconciled": false,
-      "lastTradeAt": "Nov 30, 2026 5:32 AM ET",
-      "preMarketVolume": 20763,
-      "preMarketDollarVolume": 30558.9834,
-      "relVolume": 0.04607723256985484,
-      "avgVolume50": 450613,
-      "sharesOutstanding": 16000000,
-      "marketCap": 23548800,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 113,
-      "float": {
-        "shares": 16000000,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2024-06-30"
-      },
-      "floatRotation": 0.0012976875,
-      "daysUp": 3,
-      "priorRunPct": 97.96380090497735,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "20,763"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.47"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "16.0M"
         }
       ],
       "passed": 0,
