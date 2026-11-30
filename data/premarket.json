@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-29T11:00:36.362Z",
-  "marketStatus": "Market Closed",
+  "generatedAt": "2026-11-30T11:00:36.146Z",
+  "marketStatus": "Pre Market",
   "prevSession": "2026-11-25",
   "universeChecked": 6190,
   "smallCapsInBand": 2961,
-  "investigated": 105,
-  "liveQuotes": 0,
-  "feedIsLive": false,
+  "investigated": 101,
+  "liveQuotes": 56,
+  "feedIsLive": true,
   "discovery": {
     "since": "2026-11-25T20:30:00.000Z",
     "edgarOk": true,
     "edgarFilings": 188,
     "leads": {
       "8-K": 77,
-      "PR Newswire": 2,
-      "GlobeNewswire": 3,
+      "PR Newswire": 0,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 105,
-    "answered": 105,
+    "requested": 101,
+    "answered": 101,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,7 +58,689 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [],
-  "alsoRan": [],
-  "frozenAfterPreMarket": true
+  "watchlist": [
+    {
+      "symbol": "HSCS",
+      "name": "HeartSciences Inc.",
+      "legalName": "HeartSciences Inc.",
+      "business": "Finance Services",
+      "sector": "Health Care",
+      "preMarketPrice": 2.0593,
+      "preMarketChangePct": 10.71505376344085,
+      "prevClose": 1.86,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 4:36 AM ET",
+      "preMarketVolume": 18,
+      "preMarketDollarVolume": 37.0674,
+      "relVolume": 0.00018430726068214165,
+      "avgVolume50": 97663,
+      "sharesOutstanding": 4800172,
+      "marketCap": 9884994.1996,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 55,
+      "float": {
+        "shares": 4800172,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-09-11"
+      },
+      "floatRotation": 0.0000037498656298149317,
+      "daysUp": 0,
+      "priorRunPct": -11.428571428571429,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-11-27"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "18"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.06"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "4.8M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "BGLC",
+      "name": "BioNexus Gene Lab Corp",
+      "legalName": "BioNexus Gene Lab Corp",
+      "business": "Services-Medical Laboratories",
+      "sector": "Health Care",
+      "preMarketPrice": 1.3556,
+      "preMarketChangePct": 7.58730158730158,
+      "prevClose": 1.26,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 5:59 AM ET",
+      "preMarketVolume": 328931,
+      "preMarketDollarVolume": 445898.8636,
+      "relVolume": 29.32171510073097,
+      "avgVolume50": 11218,
+      "sharesOutstanding": 3493442,
+      "marketCap": 4735709.975199999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 26,
+      "float": {
+        "shares": 3493442,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-19"
+      },
+      "floatRotation": 0.09415670848406815,
+      "daysUp": 2,
+      "priorRunPct": 72.6027397260274,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-11-27"
+      },
+      "leads": [
+        "8-K",
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "328,931"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.36"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "3.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "ALGS",
+      "name": "Aligos Therapeutics Inc.",
+      "legalName": "Aligos Therapeutics, Inc.",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 3.26,
+      "preMarketChangePct": 16.85,
+      "prevClose": 2.7899015832263583,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 5:59 AM ET",
+      "preMarketVolume": 33893.944776,
+      "preMarketDollarVolume": 110494.25996975998,
+      "relVolume": 0.17679431223593475,
+      "avgVolume50": 191714,
+      "sharesOutstanding": 42608792,
+      "marketCap": 138904661.92,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 37,
+      "float": {
+        "shares": 42608792,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2021-08-04"
+      },
+      "floatRotation": 0.000795468333765482,
+      "daysUp": 3,
+      "priorRunPct": 73.84615384615383,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "16.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "33,894"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.26"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "42.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "SHPH",
+      "name": "Shuttle Pharmaceuticals Holdings Inc.",
+      "legalName": "Shuttle Pharmaceuticals Holdings, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 4.39,
+      "preMarketChangePct": 7.598039215686264,
+      "prevClose": 4.08,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 4:11 AM ET",
+      "preMarketVolume": 819,
+      "preMarketDollarVolume": 3595.41,
+      "relVolume": 0.0004580739305595717,
+      "avgVolume50": 1787921,
+      "sharesOutstanding": 4764696,
+      "marketCap": 20917015.439999998,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 41,
+      "float": {
+        "shares": 4764696,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-09-21"
+      },
+      "floatRotation": 0.0001718892453999164,
+      "daysUp": 1,
+      "priorRunPct": 5.974025974025973,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "819"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.39"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "4.8M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "SPWR",
+      "name": "SunPower Inc.",
+      "legalName": "SunPower Inc.",
+      "business": "Construction - Special Trade Contractors",
+      "sector": "Technology",
+      "preMarketPrice": 2.02,
+      "preMarketChangePct": 7.45,
+      "prevClose": 1.8799441600744533,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 5:24 AM ET",
+      "preMarketVolume": 1103,
+      "preMarketDollarVolume": 2228.06,
+      "relVolume": 0.00009898519978318383,
+      "avgVolume50": 11143080,
+      "sharesOutstanding": 208796937,
+      "marketCap": 421769812.74,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 58,
+      "float": {
+        "shares": 208796937,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-08-21"
+      },
+      "floatRotation": 0.000005282644543775084,
+      "daysUp": 0,
+      "priorRunPct": -53.46062052505967,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Delisting notice or listing-rule failure · Regulation FD disclosure (company announcement)",
+        "subject": "Delisting notice or listing-rule failure · Regulation FD disclosure (company announcement)",
+        "date": "2026-11-27"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,103"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.02"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "208.8M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "RWAY",
+      "name": "Runway Growth Finance Corp.",
+      "legalName": "Runway Growth Finance Corp.",
+      "business": "Finance: Consumer Services",
+      "sector": "Finance",
+      "preMarketPrice": 6.8,
+      "preMarketChangePct": 9.324758842443732,
+      "prevClose": 6.22,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 4:55 AM ET",
+      "preMarketVolume": 14,
+      "preMarketDollarVolume": 95.2,
+      "relVolume": 0.000023661638568470866,
+      "avgVolume50": 591675,
+      "sharesOutstanding": 41185187,
+      "marketCap": 280059271.59999996,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 14,
+      "float": {
+        "shares": 41185187,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-02"
+      },
+      "floatRotation": 3.3992804257511323e-7,
+      "daysUp": 3,
+      "priorRunPct": 0.32258064516128343,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "14"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$6.80"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "41.2M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "EGG",
+      "name": "Enigmatig Limited Class A Ordinary Shares",
+      "legalName": "ENIGMATIG LTD",
+      "business": "Services-Management Consulting Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 11.82,
+      "preMarketChangePct": 9.04,
+      "prevClose": 10.840058694057227,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 5:48 AM ET",
+      "preMarketVolume": 6838.364273,
+      "preMarketDollarVolume": 80829.46570686,
+      "relVolume": 0.01216107006202918,
+      "avgVolume50": 562316,
+      "sharesOutstanding": 12095200,
+      "marketCap": 142965264,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 86,
+      "float": {
+        "shares": 12095200,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-09-30"
+      },
+      "floatRotation": 0.0005653783544711952,
+      "daysUp": 2,
+      "priorRunPct": 50.13440860215053,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "6,838"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$11.82"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "12.1M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "MNTS",
+      "name": "Momentus Inc. Class A",
+      "legalName": "Momentus Inc.",
+      "business": "Guided Missiles & Space Vehicles & Parts",
+      "sector": "Industrials",
+      "preMarketPrice": 2.45,
+      "preMarketChangePct": 5.6,
+      "prevClose": 2.320075757575758,
+      "closeReconciled": true,
+      "lastTradeAt": "Nov 30, 2026 5:34 AM ET",
+      "preMarketVolume": 11961.25641,
+      "preMarketDollarVolume": 29305.0782045,
+      "relVolume": 0.011330370073914374,
+      "avgVolume50": 1055681,
+      "sharesOutstanding": 24063401,
+      "marketCap": 58955332.45,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 110,
+      "float": {
+        "shares": 24063401,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-18"
+      },
+      "floatRotation": 0.000497072563018004,
+      "daysUp": 0,
+      "priorRunPct": 3.061224489795921,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "11,961"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.45"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "24.1M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "DTI",
+      "name": "Drilling Tools International Corporation",
+      "legalName": "Drilling Tools International Corp",
+      "business": "Oil & Gas Field Machinery & Equipment",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.75,
+      "preMarketChangePct": 5.421686746987957,
+      "prevClose": 1.66,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 4:00 AM ET",
+      "preMarketVolume": 24,
+      "preMarketDollarVolume": 42,
+      "relVolume": 0.00011489575603801135,
+      "avgVolume50": 208885,
+      "sharesOutstanding": 35282224,
+      "marketCap": 61743892,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 15,
+      "float": {
+        "shares": 35282224,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-04"
+      },
+      "floatRotation": 6.802292281801737e-7,
+      "daysUp": 3,
+      "priorRunPct": 0,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "24"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.75"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "35.3M"
+        }
+      ],
+      "passed": 0,
+      "quality": "low"
+    },
+    {
+      "symbol": "GLXG",
+      "name": "Galaxy Payroll Group Limited Class A Ordinary Shares",
+      "legalName": "Galaxy Payroll Group Ltd",
+      "business": "Services-Engineering, Accounting, Research, Management",
+      "sector": "Industrials",
+      "preMarketPrice": 1.4718,
+      "preMarketChangePct": 5.128571428571435,
+      "prevClose": 1.4,
+      "closeReconciled": false,
+      "lastTradeAt": "Nov 30, 2026 5:32 AM ET",
+      "preMarketVolume": 20763,
+      "preMarketDollarVolume": 30558.9834,
+      "relVolume": 0.04607723256985484,
+      "avgVolume50": 450613,
+      "sharesOutstanding": 16000000,
+      "marketCap": 23548800,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 113,
+      "float": {
+        "shares": 16000000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-06-30"
+      },
+      "floatRotation": 0.0012976875,
+      "daysUp": 3,
+      "priorRunPct": 97.96380090497735,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "20,763"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.47"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "16.0M"
+        }
+      ],
+      "passed": 0,
+      "quality": "low"
+    }
+  ]
 }
