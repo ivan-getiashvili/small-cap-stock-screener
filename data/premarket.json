@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-01T12:00:34.740Z",
+  "generatedAt": "2026-12-01T12:20:36.431Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-11-30",
   "universeChecked": 6186,
   "smallCapsInBand": 2959,
-  "investigated": 73,
-  "liveQuotes": 50,
+  "investigated": 81,
+  "liveQuotes": 61,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-11-30T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 142,
+    "edgarFilings": 148,
     "leads": {
-      "8-K": 45,
-      "PR Newswire": 3,
-      "GlobeNewswire": 1,
+      "8-K": 48,
+      "PR Newswire": 5,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 73,
-    "answered": 73,
+    "requested": 81,
+    "answered": 81,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -60,160 +60,22 @@
   "shortlist": [],
   "watchlist": [
     {
-      "symbol": "PFSA",
-      "name": "Profusa Inc.",
-      "legalName": "Profusa, Inc.",
-      "business": "Surgical & Medical Instruments & Apparatus",
-      "sector": "Health Care",
-      "preMarketPrice": 2.42,
-      "preMarketChangePct": 17.48,
-      "prevClose": 2.0599250936329585,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 2383,
-      "preMarketDollarVolume": 5766.86,
-      "relVolume": 0.0012749942750991425,
-      "avgVolume50": 1869028,
-      "sharesOutstanding": 5681947,
-      "marketCap": 13750311.74,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 144,
-      "float": {
-        "shares": 5681947,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
-      },
-      "floatRotation": 0.00041939849139740305,
-      "daysUp": 2,
-      "priorRunPct": 609.1172214182346,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "subject": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-11-30"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "17.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,383"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.42"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.7M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "MEDS",
-      "name": "DataMeds AI Inc.",
-      "legalName": "DataMeds AI, Inc.",
-      "business": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
-      "sector": "Health Care",
-      "preMarketPrice": 1.3,
-      "preMarketChangePct": 11.11,
-      "prevClose": 1.1700117001170012,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 7373767.489543,
-      "preMarketDollarVolume": 9585897.7364059,
-      "relVolume": 22.726486066082717,
-      "avgVolume50": 324457,
-      "sharesOutstanding": 5724857,
-      "marketCap": 7442314.100000001,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 30,
-      "float": {
-        "shares": 5724857,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
-      },
-      "floatRotation": 1.2880264938570518,
-      "daysUp": 0,
-      "priorRunPct": 119.87082588978977,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet ",
-        "subject": "Share offering (dilution)",
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "11.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "7,373,767"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.30"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.7M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
-    {
       "symbol": "LICN",
       "name": "Lichen International Limited Class A Ordinary Shares",
       "legalName": "Lichen International Ltd",
       "business": "Services-Management Consulting Services",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.9202,
-      "preMarketChangePct": 42.24,
-      "prevClose": 1.3499718785151855,
+      "preMarketPrice": 2.0514,
+      "preMarketChangePct": 51.96,
+      "prevClose": 1.3499605159252435,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 14940250.073614,
-      "preMarketDollarVolume": 28688268.1913536,
-      "relVolume": 22.426241676407056,
+      "lastTradeAt": "Dec 1, 2026 7:20 AM ET",
+      "preMarketVolume": 16898618.797751,
+      "preMarketDollarVolume": 34665826.6017064,
+      "relVolume": 25.365874552872654,
       "avgVolume50": 666195,
       "sharesOutstanding": 488128.8888888889,
-      "marketCap": 937305.0924444444,
+      "marketCap": 1001347.6026666667,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 49,
       "float": {
@@ -221,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-01"
       },
-      "floatRotation": 30.60718268001302,
+      "floatRotation": 34.6191737108958,
       "daysUp": 0,
       "priorRunPct": 6962.937062937062,
       "extended": true,
@@ -239,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "42.2%"
+          "detail": "52.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "14,940,250"
+          "detail": "16,898,619"
         },
         {
           "name": "News catalyst",
@@ -253,8 +115,8 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.92"
+          "ok": true,
+          "detail": "$2.05"
         },
         {
           "name": "Float <10M",
@@ -262,9 +124,79 @@
           "detail": "0.5M"
         }
       ],
-      "passed": 3,
-      "quality": "low"
+      "passed": 4,
+      "quality": "medium"
     },
+    {
+      "symbol": "MEDS",
+      "name": "DataMeds AI Inc.",
+      "legalName": "DataMeds AI, Inc.",
+      "business": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+      "sector": "Health Care",
+      "preMarketPrice": 1.3211,
+      "preMarketChangePct": 12.91,
+      "prevClose": 1.1700469400407403,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 1, 2026 7:20 AM ET",
+      "preMarketVolume": 8006448.489543,
+      "preMarketDollarVolume": 10577319.099535257,
+      "relVolume": 24.676454783046754,
+      "avgVolume50": 324457,
+      "sharesOutstanding": 5724857,
+      "marketCap": 7563108.582699999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 30,
+      "float": {
+        "shares": 5724857,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 1.3985412193777067,
+      "daysUp": 0,
+      "priorRunPct": 119.87082588978977,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet ",
+        "subject": "Share offering (dilution)",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "8,006,448"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.32"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.7M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
     {
       "symbol": "MDCX",
       "name": "Medicus Pharma Ltd. Common Stock",
@@ -328,6 +260,75 @@
           "name": "Float <10M",
           "ok": true,
           "detail": "1.9M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "CYPH",
+      "name": "Cypherpunk Technologies Inc.",
+      "legalName": "CYPHERPUNK TECHNOLOGIES INC.",
+      "business": "Finance Services",
+      "sector": "Health Care",
+      "preMarketPrice": 1.98,
+      "preMarketChangePct": 13.79,
+      "prevClose": 1.7400474558397048,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 1, 2026 7:20 AM ET",
+      "preMarketVolume": 232952,
+      "preMarketDollarVolume": 461244.96,
+      "relVolume": 0.03797172267889141,
+      "avgVolume50": 6134881,
+      "sharesOutstanding": 149041593,
+      "marketCap": 295102354.14,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 56,
+      "float": {
+        "shares": 149041593,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.0015629999338506802,
+      "daysUp": 2,
+      "priorRunPct": -3.4883720930232593,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "PR Newswire",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "232,952"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.98"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "149.0M"
         }
       ],
       "passed": 3,
@@ -407,17 +408,17 @@
       "legalName": "Moleculin Biotech, Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 8.38,
-      "preMarketChangePct": 7.78,
-      "prevClose": 7.775097420671739,
+      "preMarketPrice": 8.49,
+      "preMarketChangePct": 9.2,
+      "prevClose": 7.774725274725275,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 650,
-      "preMarketDollarVolume": 5447.000000000001,
-      "relVolume": 0.0005342793639938451,
+      "lastTradeAt": "Dec 1, 2026 7:19 AM ET",
+      "preMarketVolume": 988,
+      "preMarketDollarVolume": 8388.12,
+      "relVolume": 0.0008121046332706446,
       "avgVolume50": 1216592,
       "sharesOutstanding": 1061533,
-      "marketCap": 8895646.540000001,
+      "marketCap": 9012415.17,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 17,
       "float": {
@@ -425,7 +426,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.0006123219909319823,
+      "floatRotation": 0.0009307294262166131,
       "daysUp": 0,
       "priorRunPct": 3.7831021437578904,
       "extended": false,
@@ -443,12 +444,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.8%"
+          "detail": "9.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "650"
+          "detail": "988"
         },
         {
           "name": "News catalyst",
@@ -458,7 +459,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$8.38"
+          "detail": "$8.49"
         },
         {
           "name": "Float <10M",
@@ -470,22 +471,90 @@
       "quality": "low"
     },
     {
+      "symbol": "PFSA",
+      "name": "Profusa Inc.",
+      "legalName": "Profusa, Inc.",
+      "business": "Surgical & Medical Instruments & Apparatus",
+      "sector": "Health Care",
+      "preMarketPrice": 2.23,
+      "preMarketChangePct": 8.25,
+      "prevClose": 2.0600461893764432,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 1, 2026 7:16 AM ET",
+      "preMarketVolume": 3491,
+      "preMarketDollarVolume": 7784.93,
+      "relVolume": 0.001867815784461228,
+      "avgVolume50": 1869028,
+      "sharesOutstanding": 5681947,
+      "marketCap": 12670741.81,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 144,
+      "float": {
+        "shares": 5681947,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.0006144020702762627,
+      "daysUp": 2,
+      "priorRunPct": 609.1172214182346,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "subject": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-11-30"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "3,491"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.23"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.7M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "GOSS",
       "name": "Gossamer Bio Inc.",
       "legalName": "Gossamer Bio, Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 12.4,
-      "preMarketChangePct": 5.53,
-      "prevClose": 11.750213209513884,
+      "preMarketPrice": 12.4811,
+      "preMarketChangePct": 6.22,
+      "prevClose": 11.750235360572397,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 1522.141043,
-      "preMarketDollarVolume": 18874.5489332,
-      "relVolume": 0.00005127617998481328,
+      "lastTradeAt": "Dec 1, 2026 7:17 AM ET",
+      "preMarketVolume": 1832.141043,
+      "preMarketDollarVolume": 22867.1355717873,
+      "relVolume": 0.00006171911224026532,
       "avgVolume50": 29685149,
       "sharesOutstanding": 6116390,
-      "marketCap": 75843236,
+      "marketCap": 76339275.229,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 47,
       "float": {
@@ -493,7 +562,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-07"
       },
-      "floatRotation": 0.0002488626531336295,
+      "floatRotation": 0.0002995461445395078,
       "daysUp": 0,
       "priorRunPct": 17.364203027604624,
       "extended": false,
@@ -511,12 +580,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.5%"
+          "detail": "6.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,522"
+          "detail": "1,832"
         },
         {
           "name": "News catalyst",
@@ -526,7 +595,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$12.40"
+          "detail": "$12.48"
         },
         {
           "name": "Float <10M",
@@ -538,189 +607,53 @@
       "quality": "low"
     },
     {
-      "symbol": "ARAY",
-      "name": "Accuray Incorporated",
-      "legalName": "ACCURAY INC",
-      "business": "Surgical & Medical Instruments & Apparatus",
+      "symbol": "BOLD",
+      "name": "Boundless Bio Inc.",
+      "legalName": "Boundless Bio, Inc.",
+      "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 3.11,
-      "preMarketChangePct": 26.938775510204067,
-      "prevClose": 2.45,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 415,
-      "preMarketDollarVolume": 1290.6499999999999,
-      "relVolume": 0.0003981529540550679,
-      "avgVolume50": 1042313,
-      "sharesOutstanding": 120161818,
-      "marketCap": 373703253.97999996,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 30,
-      "float": {
-        "shares": 120161818,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-31"
-      },
-      "floatRotation": 0.000003453676108662071,
-      "daysUp": 2,
-      "priorRunPct": 15.566037735849058,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "26.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "415"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.11"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "120.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "SKYA",
-      "name": "SkyAI Inc.",
-      "legalName": "SkyAI, Inc.",
-      "business": "Finance Services",
-      "sector": "Health Care",
-      "preMarketPrice": 2.11,
-      "preMarketChangePct": 22.67441860465116,
-      "prevClose": 1.72,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 1, 2026 6:30 AM ET",
-      "preMarketVolume": 1081,
-      "preMarketDollarVolume": 2280.91,
-      "relVolume": 0.004246159405773363,
-      "avgVolume50": 254583,
-      "sharesOutstanding": 50854199,
-      "marketCap": 107302359.89,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 29,
-      "float": {
-        "shares": 50854199,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-02"
-      },
-      "floatRotation": 0.00002125684842661665,
-      "daysUp": 2,
-      "priorRunPct": -57.00000000000001,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "22.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,081"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.11"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "50.9M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "CYPH",
-      "name": "Cypherpunk Technologies Inc.",
-      "legalName": "CYPHERPUNK TECHNOLOGIES INC.",
-      "business": "Finance Services",
-      "sector": "Health Care",
-      "preMarketPrice": 1.9031,
-      "preMarketChangePct": 9.37,
-      "prevClose": 1.7400566883057513,
+      "preMarketPrice": 2.65,
+      "preMarketChangePct": 6,
+      "prevClose": 2.5,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 136182,
-      "preMarketDollarVolume": 259167.9642,
-      "relVolume": 0.02219798558439846,
-      "avgVolume50": 6134881,
-      "sharesOutstanding": 149041593,
-      "marketCap": 283641055.6383,
+      "lastTradeAt": "Dec 1, 2026 7:19 AM ET",
+      "preMarketVolume": 109973,
+      "preMarketDollarVolume": 291428.45,
+      "relVolume": 0.5753952889716731,
+      "avgVolume50": 191126,
+      "sharesOutstanding": 23611406,
+      "marketCap": 62570225.9,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 56,
+      "bestPriorSpikePct": 86,
       "float": {
-        "shares": 149041593,
+        "shares": 23611406,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 0.0009137180921033231,
-      "daysUp": 2,
-      "priorRunPct": -3.4883720930232593,
-      "extended": true,
+      "floatRotation": 0.0046576218290431326,
+      "daysUp": 0,
+      "priorRunPct": 2.9411764705882475,
+      "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
+        "headline": "Boundless Bio Declares Special Cash Dividend in Connection with the Proposed Merger with Serapha Bio",
         "subject": "Merger or acquisition",
         "date": "2026-12-01"
       },
       "leads": [
-        "PR Newswire"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.4%"
+          "detail": "6.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "136,182"
+          "detail": "109,973"
         },
         {
           "name": "News catalyst",
@@ -729,13 +662,81 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.90"
+          "ok": true,
+          "detail": "$2.65"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "149.0M"
+          "detail": "23.6M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "TTRX",
+      "name": "Turn Therapeutics Inc.",
+      "legalName": "Turn Therapeutics Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 8.96,
+      "preMarketChangePct": 9.135200974421437,
+      "prevClose": 8.21,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 1, 2026 7:10 AM ET",
+      "preMarketVolume": 25,
+      "preMarketDollarVolume": 224.00000000000003,
+      "relVolume": 0.00025043324952167247,
+      "avgVolume50": 99827,
+      "sharesOutstanding": 30572704,
+      "marketCap": 273931427.84000003,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 31,
+      "float": {
+        "shares": 30572704,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 8.17722894252337e-7,
+      "daysUp": 2,
+      "priorRunPct": -4.9768518518518485,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Shareholder vote results",
+        "subject": "Shareholder vote results",
+        "date": "2026-11-30"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "25"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$8.96"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "30.6M"
         }
       ],
       "passed": 2,
@@ -747,17 +748,17 @@
       "legalName": "American Bitcoin Corp.",
       "business": "Finance Services",
       "sector": "Finance",
-      "preMarketPrice": 4.38,
-      "preMarketChangePct": 8.68,
-      "prevClose": 4.0301803459698196,
+      "preMarketPrice": 4.36,
+      "preMarketChangePct": 8.19,
+      "prevClose": 4.029947314908957,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 29813,
-      "preMarketDollarVolume": 130580.94,
-      "relVolume": 0.008931363937577217,
+      "lastTradeAt": "Dec 1, 2026 7:18 AM ET",
+      "preMarketVolume": 30502,
+      "preMarketDollarVolume": 132988.72,
+      "relVolume": 0.009137774220104661,
       "avgVolume50": 3338012,
       "sharesOutstanding": 82802406,
-      "marketCap": 362674538.28,
+      "marketCap": 361018490.16,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 19,
       "float": {
@@ -765,7 +766,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-08-14"
       },
-      "floatRotation": 0.00036004992415317015,
+      "floatRotation": 0.0003683709384000267,
       "daysUp": 2,
       "priorRunPct": -0.781249999999995,
       "extended": true,
@@ -778,19 +779,18 @@
       },
       "leads": [
         "PR Newswire",
-        "PR Newswire",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.7%"
+          "detail": "8.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "29,813"
+          "detail": "30,502"
         },
         {
           "name": "News catalyst",
@@ -800,7 +800,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.38"
+          "detail": "$4.36"
         },
         {
           "name": "Float <10M",
@@ -812,68 +812,68 @@
       "quality": "low"
     },
     {
-      "symbol": "TARA",
-      "name": "Protara Therapeutics Inc.",
-      "legalName": "Protara Therapeutics, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 3.3,
-      "preMarketChangePct": 7.14,
-      "prevClose": 3.080082135523614,
+      "symbol": "RCAT",
+      "name": "Red Cat Holdings Inc.",
+      "legalName": "Red Cat Holdings, Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 2.4799,
+      "preMarketChangePct": 6.89,
+      "prevClose": 2.320048648142951,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:00 AM ET",
-      "preMarketVolume": 11572,
-      "preMarketDollarVolume": 38187.6,
-      "relVolume": 0.02786439584201186,
-      "avgVolume50": 415297,
-      "sharesOutstanding": 61570351,
-      "marketCap": 203182158.29999998,
+      "lastTradeAt": "Dec 1, 2026 7:20 AM ET",
+      "preMarketVolume": 288363.503008,
+      "preMarketDollarVolume": 715112.6511095393,
+      "relVolume": 0.03566691383618503,
+      "avgVolume50": 8084902,
+      "sharesOutstanding": 152956952,
+      "marketCap": 379317945.2648,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 21,
+      "bestPriorSpikePct": 33,
       "float": {
-        "shares": 61570351,
+        "shares": 152956952,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-03"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.0001879476048463651,
-      "daysUp": 1,
-      "priorRunPct": 14.16666666666668,
-      "extended": false,
+      "floatRotation": 0.0018852592133765847,
+      "daysUp": 2,
+      "priorRunPct": -3.092783505154642,
+      "extended": true,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Protara Therapeutics, Inc. Reports Updated Interim Clinical Data for TARA-002 in NMIBC and Lymphatic Malformations",
-        "subject": "FDA / clinical",
-        "date": "2026-11-30"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.1%"
+          "detail": "6.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "11,572"
+          "ok": true,
+          "detail": "288,364"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.30"
+          "detail": "$2.48"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "61.6M"
+          "detail": "153.0M"
         }
       ],
       "passed": 2,
