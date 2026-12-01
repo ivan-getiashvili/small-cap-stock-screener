@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-01T13:00:36.063Z",
+  "generatedAt": "2026-12-01T13:20:39.455Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-11-30",
   "universeChecked": 6186,
   "smallCapsInBand": 2959,
-  "investigated": 87,
-  "liveQuotes": 67,
+  "investigated": 93,
+  "liveQuotes": 72,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-11-30T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 162,
+    "edgarFilings": 179,
     "leads": {
-      "8-K": 55,
-      "PR Newswire": 1,
-      "GlobeNewswire": 8,
+      "8-K": 61,
+      "PR Newswire": 0,
+      "GlobeNewswire": 7,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 87,
-    "answered": 87,
+    "requested": 93,
+    "answered": 93,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "Lichen International Ltd",
       "business": "Services-Management Consulting Services",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.9399,
-      "preMarketChangePct": 43.7,
-      "prevClose": 1.349965205288796,
+      "preMarketPrice": 1.8499,
+      "preMarketChangePct": 37.03,
+      "prevClose": 1.3499963511639788,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 17953843.521888,
-      "preMarketDollarVolume": 34828661.04811053,
-      "relVolume": 26.94983228917659,
+      "lastTradeAt": "Dec 1, 2026 8:20 AM ET",
+      "preMarketVolume": 18298161.521888,
+      "preMarketDollarVolume": 33849768.99934061,
+      "relVolume": 27.46667495536292,
       "avgVolume50": 666195,
       "sharesOutstanding": 488128.8888888889,
-      "marketCap": 946921.2315555555,
+      "marketCap": 902989.6315555556,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 49,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-01"
       },
-      "floatRotation": 36.780948496524594,
+      "floatRotation": 37.486331865215924,
       "daysUp": 0,
       "priorRunPct": 6962.937062937062,
       "extended": true,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "43.7%"
+          "detail": "37.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "17,953,844"
+          "detail": "18,298,162"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.94"
+          "detail": "$1.85"
         },
         {
           "name": "Float <10M",
@@ -128,158 +128,22 @@
       "quality": "medium"
     },
     {
-      "symbol": "CYPH",
-      "name": "Cypherpunk Technologies Inc.",
-      "legalName": "CYPHERPUNK TECHNOLOGIES INC.",
-      "business": "Finance Services",
-      "sector": "Health Care",
-      "preMarketPrice": 2.0196,
-      "preMarketChangePct": 16.07,
-      "prevClose": 1.739984492116826,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 684589,
-      "preMarketDollarVolume": 1382595.9444000002,
-      "relVolume": 0.11158961355566636,
-      "avgVolume50": 6134881,
-      "sharesOutstanding": 149041593,
-      "marketCap": 301004401.2228,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 56,
-      "float": {
-        "shares": 149041593,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.004593274845096429,
-      "daysUp": 2,
-      "priorRunPct": -3.4883720930232593,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "16.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "684,589"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.02"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "149.0M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "PFSA",
-      "name": "Profusa Inc.",
-      "legalName": "Profusa, Inc.",
-      "business": "Surgical & Medical Instruments & Apparatus",
-      "sector": "Health Care",
-      "preMarketPrice": 2.36,
-      "preMarketChangePct": 14.56,
-      "prevClose": 2.060055865921788,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:58 AM ET",
-      "preMarketVolume": 4410,
-      "preMarketDollarVolume": 10407.599999999999,
-      "relVolume": 0.002359515213255232,
-      "avgVolume50": 1869028,
-      "sharesOutstanding": 5681947,
-      "marketCap": 13409394.92,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 144,
-      "float": {
-        "shares": 5681947,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
-      },
-      "floatRotation": 0.0007761424032994324,
-      "daysUp": 2,
-      "priorRunPct": 609.1172214182346,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "subject": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-11-30"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "14.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,410"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.36"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.7M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
       "symbol": "MEDS",
       "name": "DataMeds AI Inc.",
       "legalName": "DataMeds AI, Inc.",
       "business": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
       "sector": "Health Care",
-      "preMarketPrice": 1.31,
-      "preMarketChangePct": 11.97,
-      "prevClose": 1.1699562382781103,
+      "preMarketPrice": 1.3102,
+      "preMarketChangePct": 11.98,
+      "prevClose": 1.170030362564744,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 8896973.489543,
-      "preMarketDollarVolume": 11655035.271301331,
-      "relVolume": 27.421117403979572,
+      "lastTradeAt": "Dec 1, 2026 8:20 AM ET",
+      "preMarketVolume": 9154017.746574,
+      "preMarketDollarVolume": 11993594.051561255,
+      "relVolume": 28.213346442129463,
       "avgVolume50": 324457,
       "sharesOutstanding": 5724857,
-      "marketCap": 7499562.67,
+      "marketCap": 7500707.6414,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 30,
       "float": {
@@ -287,7 +151,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-13"
       },
-      "floatRotation": 1.5540953231745351,
+      "floatRotation": 1.5989950048663224,
       "daysUp": 0,
       "priorRunPct": 119.87082588978977,
       "extended": true,
@@ -310,7 +174,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "8,896,973"
+          "detail": "9,154,018"
         },
         {
           "name": "News catalyst",
@@ -321,6 +185,74 @@
           "name": "Price $2–$20",
           "ok": false,
           "detail": "$1.31"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.7M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "PFSA",
+      "name": "Profusa Inc.",
+      "legalName": "Profusa, Inc.",
+      "business": "Surgical & Medical Instruments & Apparatus",
+      "sector": "Health Care",
+      "preMarketPrice": 2.3,
+      "preMarketChangePct": 11.65,
+      "prevClose": 2.0600089565606803,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 1, 2026 8:19 AM ET",
+      "preMarketVolume": 5313,
+      "preMarketDollarVolume": 12219.9,
+      "relVolume": 0.0028426540426360653,
+      "avgVolume50": 1869028,
+      "sharesOutstanding": 5681947,
+      "marketCap": 13068478.1,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 144,
+      "float": {
+        "shares": 5681947,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.0009350668001655067,
+      "daysUp": 2,
+      "priorRunPct": 609.1172214182346,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "subject": "Changed the rights of shareholders · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-11-30"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "5,313"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.30"
         },
         {
           "name": "Float <10M",
@@ -402,106 +334,38 @@
       "quality": "low"
     },
     {
-      "symbol": "GLAS",
-      "name": "Glass House Brands Inc. Subordinate Voting Shares",
-      "legalName": "Glass House Brands Inc.",
-      "business": "Medicinal Chemicals & Botanical Products",
+      "symbol": "CYPH",
+      "name": "Cypherpunk Technologies Inc.",
+      "legalName": "CYPHERPUNK TECHNOLOGIES INC.",
+      "business": "Finance Services",
       "sector": "Health Care",
-      "preMarketPrice": 1.39,
-      "preMarketChangePct": 17.8,
-      "prevClose": 1.1799660441426145,
+      "preMarketPrice": 1.9896,
+      "preMarketChangePct": 14.34,
+      "prevClose": 1.7400734651040757,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 945639,
-      "preMarketDollarVolume": 1314438.21,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 93850588.9361702,
-      "marketCap": 130452318.62127657,
+      "lastTradeAt": "Dec 1, 2026 8:20 AM ET",
+      "preMarketVolume": 872074,
+      "preMarketDollarVolume": 1735078.4304,
+      "relVolume": 0.1421501085351126,
+      "avgVolume50": 6134881,
+      "sharesOutstanding": 149041593,
+      "marketCap": 296533153.4328,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
+      "bestPriorSpikePct": 56,
       "float": {
-        "shares": 93850588.9361702,
+        "shares": 149041593,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-01"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.010076004964051416,
-      "daysUp": 0,
-      "priorRunPct": -4.149377593360999,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Glass House Brands Promotes Graham Farrar to Chief Executive Officer",
-        "subject": null,
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "17.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "945,639"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.39"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "93.9M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "BOLD",
-      "name": "Boundless Bio Inc.",
-      "legalName": "Boundless Bio, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.7,
-      "preMarketChangePct": 8,
-      "prevClose": 2.5,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 313509.73665,
-      "preMarketDollarVolume": 846476.288955,
-      "relVolume": 1.6403301311700134,
-      "avgVolume50": 191126,
-      "sharesOutstanding": 23611406,
-      "marketCap": 63750796.2,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 86,
-      "float": {
-        "shares": 23611406,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.013277893601507678,
-      "daysUp": 0,
-      "priorRunPct": 2.9411764705882475,
-      "extended": false,
+      "floatRotation": 0.005851212285418877,
+      "daysUp": 2,
+      "priorRunPct": -3.4883720930232593,
+      "extended": true,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
         "date": "2026-12-01"
       },
       "leads": [
@@ -510,13 +374,81 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.0%"
+          "ok": true,
+          "detail": "14.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "313,510"
+          "detail": "872,074"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.99"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "149.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "ABTC",
+      "name": "American Bitcoin Corp. Class A",
+      "legalName": "American Bitcoin Corp.",
+      "business": "Finance Services",
+      "sector": "Finance",
+      "preMarketPrice": 4.48,
+      "preMarketChangePct": 11.17,
+      "prevClose": 4.029864171988847,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 1, 2026 8:19 AM ET",
+      "preMarketVolume": 41301,
+      "preMarketDollarVolume": 185028.48,
+      "relVolume": 0.01237293335074889,
+      "avgVolume50": 3338012,
+      "sharesOutstanding": 82802406,
+      "marketCap": 370954778.88000005,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 19,
+      "float": {
+        "shares": 82802406,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-08-14"
+      },
+      "floatRotation": 0.0004987898540049669,
+      "daysUp": 2,
+      "priorRunPct": -0.781249999999995,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Regulation FD disclosure (company announcement)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Regulation FD disclosure (company announcement)",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "41,301"
         },
         {
           "name": "News catalyst",
@@ -526,12 +458,216 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.70"
+          "detail": "$4.48"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "23.6M"
+          "detail": "82.8M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "RETO",
+      "name": "ReTo Eco-Solutions Inc. Class A Shares",
+      "legalName": "ReTo Eco-Solutions, Inc.",
+      "business": "Abrasive, Asbestos & Misc Nonmetallic Mineral Prods",
+      "sector": "Industrials",
+      "preMarketPrice": 13.09,
+      "preMarketChangePct": 10.46,
+      "prevClose": 11.850443599493028,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 1, 2026 8:20 AM ET",
+      "preMarketVolume": 605640.288942,
+      "preMarketDollarVolume": 7927831.38225078,
+      "relVolume": 1.1230201761963745,
+      "avgVolume50": 539296,
+      "sharesOutstanding": 43398885,
+      "marketCap": 568091404.65,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 282,
+      "float": {
+        "shares": 43398885,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2022-12-31"
+      },
+      "floatRotation": 0.01395520389387884,
+      "daysUp": 1,
+      "priorRunPct": 19.130434782608713,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "605,640"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$13.09"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "43.4M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "SANA",
+      "name": "Sana Biotechnology Inc.",
+      "legalName": "Sana Biotechnology, Inc.",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 2.16,
+      "preMarketChangePct": 10.204081632653072,
+      "prevClose": 1.96,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 1, 2026 8:19 AM ET",
+      "preMarketVolume": 9136.540369,
+      "preMarketDollarVolume": 19734.92719704,
+      "relVolume": 0.003245677642205808,
+      "avgVolume50": 2814987,
+      "sharesOutstanding": 299634951,
+      "marketCap": 647211494.1600001,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 33,
+      "float": {
+        "shares": 299634951,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-29"
+      },
+      "floatRotation": 0.00003049223843382677,
+      "daysUp": 1,
+      "priorRunPct": 12.643678160919539,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "9,137"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.16"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "299.6M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "AIRI",
+      "name": "Air Industries Group",
+      "legalName": "AIR INDUSTRIES GROUP",
+      "business": "Aircraft Parts & Auxiliary Equipment, NEC",
+      "sector": "Industrials",
+      "preMarketPrice": 2.24,
+      "preMarketChangePct": 5.411764705882363,
+      "prevClose": 2.125,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
+      "preMarketVolume": 105,
+      "preMarketDollarVolume": 235.20000000000002,
+      "relVolume": 0.003307815896418108,
+      "avgVolume50": 31743,
+      "sharesOutstanding": 4856181,
+      "marketCap": 10877845.440000001,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 18,
+      "float": {
+        "shares": 4856181,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.000021621928836672274,
+      "daysUp": 2,
+      "priorRunPct": -5.555555555555555,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "105"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.24"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "4.9M"
         }
       ],
       "passed": 3,
@@ -606,142 +742,6 @@
       "quality": "low"
     },
     {
-      "symbol": "TTRX",
-      "name": "Turn Therapeutics Inc.",
-      "legalName": "Turn Therapeutics Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 8.96,
-      "preMarketChangePct": 9.135200974421437,
-      "prevClose": 8.21,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 1, 2026 7:10 AM ET",
-      "preMarketVolume": 25,
-      "preMarketDollarVolume": 224.00000000000003,
-      "relVolume": 0.00025043324952167247,
-      "avgVolume50": 99827,
-      "sharesOutstanding": 30572704,
-      "marketCap": 273931427.84000003,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 31,
-      "float": {
-        "shares": 30572704,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 8.17722894252337e-7,
-      "daysUp": 2,
-      "priorRunPct": -4.9768518518518485,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Shareholder vote results",
-        "subject": "Shareholder vote results",
-        "date": "2026-11-30"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "25"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$8.96"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "30.6M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ABTC",
-      "name": "American Bitcoin Corp. Class A",
-      "legalName": "American Bitcoin Corp.",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 4.38,
-      "preMarketChangePct": 8.68,
-      "prevClose": 4.0301803459698196,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 38912,
-      "preMarketDollarVolume": 170434.56,
-      "relVolume": 0.011657237900882321,
-      "avgVolume50": 3338012,
-      "sharesOutstanding": 82802406,
-      "marketCap": 362674538.28,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
-      "float": {
-        "shares": 82802406,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-08-14"
-      },
-      "floatRotation": 0.0004699380353754455,
-      "daysUp": 2,
-      "priorRunPct": -0.781249999999995,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Regulation FD disclosure (company announcement)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Regulation FD disclosure (company announcement)",
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "38,912"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$4.38"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "82.8M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "FAC",
       "name": "Factorial Energy Inc. Class A",
       "legalName": "Factorial Energy Inc.",
@@ -751,10 +751,10 @@
       "preMarketChangePct": 7.37,
       "prevClose": 3.5298500512247366,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:53 AM ET",
-      "preMarketVolume": 1964,
-      "preMarketDollarVolume": 7443.56,
-      "relVolume": 0.0053023758099352055,
+      "lastTradeAt": "Dec 1, 2026 8:08 AM ET",
+      "preMarketVolume": 3275,
+      "preMarketDollarVolume": 12412.25,
+      "relVolume": 0.008841792656587473,
       "avgVolume50": 370400,
       "sharesOutstanding": 107472333.99433428,
       "marketCap": 407320145.8385269,
@@ -765,19 +765,18 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-01"
       },
-      "floatRotation": 0.00001827447052655931,
+      "floatRotation": 0.00003047295874464447,
       "daysUp": 1,
       "priorRunPct": 1.0638297872340436,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "Factorial Signs Joint Development Agreement with Top 10 Global Automaker to Advance Solstice™ All-Solid-State Battery Technology",
-        "subject": "Contract or partnership",
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
         "date": "2026-12-01"
       },
       "leads": [
-        "GlobeNewswire",
         "8-K"
       ],
       "checks": [
@@ -789,12 +788,12 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,964"
+          "detail": "3,275"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
@@ -820,10 +819,10 @@
       "preMarketChangePct": 6.9,
       "prevClose": 2.3199251637043967,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 8:00 AM ET",
-      "preMarketVolume": 382420.280139,
-      "preMarketDollarVolume": 948402.29474472,
-      "relVolume": 0.047300546146261266,
+      "lastTradeAt": "Dec 1, 2026 8:20 AM ET",
+      "preMarketVolume": 436855.967953,
+      "preMarketDollarVolume": 1083402.80052344,
+      "relVolume": 0.05403355142127882,
       "avgVolume50": 8084902,
       "sharesOutstanding": 152956952,
       "marketCap": 379333240.96,
@@ -834,7 +833,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.0025001824051710964,
+      "floatRotation": 0.002856071347139553,
       "daysUp": 2,
       "priorRunPct": -3.092783505154642,
       "extended": true,
@@ -857,7 +856,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "382,420"
+          "detail": "436,856"
         },
         {
           "name": "News catalyst",
@@ -879,106 +878,38 @@
       "quality": "low"
     },
     {
-      "symbol": "ELAB",
-      "name": "PMGC Holdings Inc.",
-      "legalName": "PMGC Holdings Inc.",
+      "symbol": "TTRX",
+      "name": "Turn Therapeutics Inc.",
+      "legalName": "Turn Therapeutics Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 1.3,
-      "preMarketChangePct": 5.69,
-      "prevClose": 1.2300123001230012,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:57 AM ET",
-      "preMarketVolume": 6490,
-      "preMarketDollarVolume": 8437,
-      "relVolume": 0.003628891342941415,
-      "avgVolume50": 1788425,
-      "sharesOutstanding": 1168935,
-      "marketCap": 1519615.5,
+      "preMarketPrice": 8.76,
+      "preMarketChangePct": 6.699147381242374,
+      "prevClose": 8.21,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 1, 2026 8:18 AM ET",
+      "preMarketVolume": 27,
+      "preMarketDollarVolume": 236.51999999999998,
+      "relVolume": 0.00027046790948340627,
+      "avgVolume50": 99827,
+      "sharesOutstanding": 30572704,
+      "marketCap": 267816887.04,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 249,
+      "bestPriorSpikePct": 31,
       "float": {
-        "shares": 1168935,
+        "shares": 30572704,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-11"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 0.005552062347350366,
-      "daysUp": 1,
-      "priorRunPct": -5.511811023622052,
-      "extended": false,
+      "floatRotation": 8.831407257925239e-7,
+      "daysUp": 2,
+      "priorRunPct": -4.9768518518518485,
+      "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "SVM Machining, Inc. Achieves AS9100 Certification, Expanding Opportunities in Aerospace, Defense, and Space Manufacturing",
-        "subject": null,
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "6,490"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.30"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "1.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "TARA",
-      "name": "Protara Therapeutics Inc.",
-      "legalName": "Protara Therapeutics, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 3.25,
-      "preMarketChangePct": 5.52,
-      "prevClose": 3.079984836997726,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 1, 2026 7:50 AM ET",
-      "preMarketVolume": 12425,
-      "preMarketDollarVolume": 40381.25,
-      "relVolume": 0.029918347592205095,
-      "avgVolume50": 415297,
-      "sharesOutstanding": 61570351,
-      "marketCap": 200103640.75,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 21,
-      "float": {
-        "shares": 61570351,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-03"
-      },
-      "floatRotation": 0.00020180167561494007,
-      "daysUp": 1,
-      "priorRunPct": 14.16666666666668,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Protara Therapeutics, Inc. Reports Updated Interim Clinical Data for TARA-002 in NMIBC and Lymphatic Malformations",
-        "subject": "FDA / clinical",
+        "kind": "8-K",
+        "headline": "Shareholder vote results",
+        "subject": "Shareholder vote results",
         "date": "2026-11-30"
       },
       "leads": [
@@ -988,27 +919,27 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.5%"
+          "detail": "6.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "12,425"
+          "detail": "27"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.25"
+          "detail": "$8.76"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "61.6M"
+          "detail": "30.6M"
         }
       ],
       "passed": 2,
