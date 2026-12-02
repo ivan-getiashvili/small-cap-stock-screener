@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-02T11:20:43.889Z",
+  "generatedAt": "2026-12-02T11:40:35.013Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-01",
   "universeChecked": 6186,
   "smallCapsInBand": 2981,
-  "investigated": 80,
-  "liveQuotes": 44,
+  "investigated": 82,
+  "liveQuotes": 46,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-01T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 133,
+    "edgarFilings": 135,
     "leads": {
-      "8-K": 56,
-      "PR Newswire": 0,
-      "GlobeNewswire": 0,
+      "8-K": 57,
+      "PR Newswire": 1,
+      "GlobeNewswire": 3,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -35,15 +35,15 @@
       {
         "name": "GlobeNewswire",
         "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
-        "ok": false,
-        "items": 0,
-        "inWindow": 0
+        "ok": true,
+        "items": 20,
+        "inWindow": 20
       }
     ]
   },
   "fetch": {
-    "requested": 80,
-    "answered": 80,
+    "requested": 82,
+    "answered": 82,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "Sadot Group Inc.",
       "business": "Retail-Eating & Drinking Places",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.8951,
-      "preMarketChangePct": 11.61,
-      "prevClose": 3.4899202580413937,
+      "preMarketPrice": 3.9162,
+      "preMarketChangePct": 12.21,
+      "prevClose": 3.4900632742179836,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:20 AM ET",
-      "preMarketVolume": 4760799.29268,
-      "preMarketDollarVolume": 18543789.324917868,
-      "relVolume": 2.156892716988432,
+      "lastTradeAt": "Dec 2, 2026 6:40 AM ET",
+      "preMarketVolume": 4964219.29268,
+      "preMarketDollarVolume": 19440875.593993414,
+      "relVolume": 2.2490526862533406,
       "avgVolume50": 2207249,
       "sharesOutstanding": 1710966,
-      "marketCap": 6664383.666599999,
+      "marketCap": 6700485.0492,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 247,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 2.7825212731755045,
+      "floatRotation": 2.9014131740081335,
       "daysUp": 0,
       "priorRunPct": -14.417177914110423,
       "extended": false,
@@ -94,18 +94,19 @@
         "date": "2026-12-01"
       },
       "leads": [
+        "GlobeNewswire",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.6%"
+          "detail": "12.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "4,760,799"
+          "detail": "4,964,219"
         },
         {
           "name": "News catalyst",
@@ -115,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.90"
+          "detail": "$3.92"
         },
         {
           "name": "Float <10M",
@@ -203,17 +204,17 @@
       "legalName": "Cerence Inc.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 7.93,
-      "preMarketChangePct": 10.75,
-      "prevClose": 7.160270880361174,
+      "preMarketPrice": 7.99,
+      "preMarketChangePct": 11.59,
+      "prevClose": 7.160139797472893,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:20 AM ET",
-      "preMarketVolume": 8978.721628,
-      "preMarketDollarVolume": 71201.26251003999,
-      "relVolume": 0.012655087954108203,
+      "lastTradeAt": "Dec 2, 2026 6:37 AM ET",
+      "preMarketVolume": 9450.721628,
+      "preMarketDollarVolume": 75511.26580772,
+      "relVolume": 0.013320349865749582,
       "avgVolume50": 709495,
       "sharesOutstanding": 46500537,
-      "marketCap": 368749258.40999997,
+      "marketCap": 371539290.63,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 28,
       "float": {
@@ -221,7 +222,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-24"
       },
-      "floatRotation": 0.00019308855783751485,
+      "floatRotation": 0.00020323897825093933,
       "daysUp": 2,
       "priorRunPct": 10.76672104404568,
       "extended": true,
@@ -239,12 +240,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "10.8%"
+          "detail": "11.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "8,979"
+          "detail": "9,451"
         },
         {
           "name": "News catalyst",
@@ -254,7 +255,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.93"
+          "detail": "$7.99"
         },
         {
           "name": "Float <10M",
@@ -402,22 +403,90 @@
       "quality": "low"
     },
     {
+      "symbol": "POAS",
+      "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares",
+      "legalName": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
+      "business": "Industrial Instruments For Measurement, Display, and Control",
+      "sector": "Industrials",
+      "preMarketPrice": 2.7711,
+      "preMarketChangePct": 6.58,
+      "prevClose": 2.600018765246763,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 6:33 AM ET",
+      "preMarketVolume": 13367,
+      "preMarketDollarVolume": 37041.2937,
+      "relVolume": 0.0474899634064021,
+      "avgVolume50": 281470,
+      "sharesOutstanding": 2104800,
+      "marketCap": 5832611.28,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 33,
+      "float": {
+        "shares": 2104800,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-02"
+      },
+      "floatRotation": 0.006350722158874953,
+      "daysUp": 4,
+      "priorRunPct": 17.695473251028794,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution to Advance Next-Generation Light-Based Computing",
+        "subject": null,
+        "date": "2026-12-02"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "13,367"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.77"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.1M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "OOMA",
       "name": "Ooma Inc.",
       "legalName": "OOMA INC",
       "business": "Services-Computer Processing & Data Preparation",
       "sector": "Technology",
-      "preMarketPrice": 20.63,
-      "preMarketChangePct": 14.23,
-      "prevClose": 18.060054276459773,
+      "preMarketPrice": 20.8,
+      "preMarketChangePct": 15.17,
+      "prevClose": 18.060258747937834,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:12 AM ET",
-      "preMarketVolume": 4877.875196,
-      "preMarketDollarVolume": 100630.56529347999,
-      "relVolume": 0.01202299955633553,
+      "lastTradeAt": "Dec 2, 2026 6:33 AM ET",
+      "preMarketVolume": 4975.875196,
+      "preMarketDollarVolume": 103498.2040768,
+      "relVolume": 0.012264550212958946,
       "avgVolume50": 405712,
       "sharesOutstanding": 27600000,
-      "marketCap": 569388000,
+      "marketCap": 574080000,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 12,
       "float": {
@@ -425,7 +494,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-08-28"
       },
-      "floatRotation": 0.00017673460855072463,
+      "floatRotation": 0.0001802853331884058,
       "daysUp": 0,
       "priorRunPct": 4.677323860272345,
       "extended": false,
@@ -443,12 +512,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.2%"
+          "detail": "15.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,878"
+          "detail": "4,976"
         },
         {
           "name": "News catalyst",
@@ -458,12 +527,80 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$20.63"
+          "detail": "$20.80"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "27.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "UMAC",
+      "name": "Unusual Machines Inc.",
+      "legalName": "Unusual Machines, Inc.",
+      "business": "Radio & Tv Broadcasting & Communications Equipment",
+      "sector": "Technology",
+      "preMarketPrice": 11.54,
+      "preMarketChangePct": 5.1,
+      "prevClose": 10.980019029495718,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 6:40 AM ET",
+      "preMarketVolume": 31553.71559,
+      "preMarketDollarVolume": 364129.87790859997,
+      "relVolume": 0.007933022399664112,
+      "avgVolume50": 3977515,
+      "sharesOutstanding": 51911702,
+      "marketCap": 599061041.0799999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 57,
+      "float": {
+        "shares": 51911702,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.0006078343489874402,
+      "daysUp": 3,
+      "priorRunPct": 15.606936416184967,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Unusual Machines, Inc. Furnishes Investor Day Presentation",
+        "subject": null,
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "31,554"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$11.54"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "51.9M"
         }
       ],
       "passed": 2,
