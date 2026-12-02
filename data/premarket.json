@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-02T08:43:13.715Z",
-  "marketStatus": "Market Closed",
+  "generatedAt": "2026-12-02T11:00:37.596Z",
+  "marketStatus": "Pre Market",
   "prevSession": "2026-12-01",
   "universeChecked": 6186,
   "smallCapsInBand": 2981,
-  "investigated": 72,
-  "liveQuotes": 0,
-  "feedIsLive": false,
+  "investigated": 71,
+  "liveQuotes": 41,
+  "feedIsLive": true,
   "discovery": {
     "since": "2026-12-01T20:30:00.000Z",
     "edgarOk": true,
     "edgarFilings": 116,
     "leads": {
       "8-K": 46,
-      "PR Newswire": 1,
+      "PR Newswire": 0,
       "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 72,
-    "answered": 72,
+    "requested": 71,
+    "answered": 71,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,6 +58,552 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [],
-  "alsoRan": []
+  "watchlist": [
+    {
+      "symbol": "POAS",
+      "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares",
+      "legalName": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
+      "business": "Industrial Instruments For Measurement, Display, and Control",
+      "sector": "Industrials",
+      "preMarketPrice": 2.8717,
+      "preMarketChangePct": 10.45,
+      "prevClose": 2.6,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 5:59 AM ET",
+      "preMarketVolume": 12003,
+      "preMarketDollarVolume": 34469.015100000004,
+      "relVolume": 0.04264397626745301,
+      "avgVolume50": 281470,
+      "sharesOutstanding": 2104800,
+      "marketCap": 6044354.16,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 33,
+      "float": {
+        "shares": 2104800,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-02"
+      },
+      "floatRotation": 0.005702679589509692,
+      "daysUp": 4,
+      "priorRunPct": 17.695473251028794,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution to Advance Next-Generation Light-Based Computing",
+        "subject": null,
+        "date": "2026-12-02"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "12,003"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.87"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.1M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "SDOT",
+      "name": "Sadot Group Inc.",
+      "legalName": "Sadot Group Inc.",
+      "business": "Retail-Eating & Drinking Places",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 3.83,
+      "preMarketChangePct": 9.74,
+      "prevClose": 3.4900674321122658,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 6:00 AM ET",
+      "preMarketVolume": 4550879.29268,
+      "preMarketDollarVolume": 17429867.6909644,
+      "relVolume": 2.061787905524026,
+      "avgVolume50": 2207249,
+      "sharesOutstanding": 1710966,
+      "marketCap": 6552999.78,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 247,
+      "float": {
+        "shares": 1710966,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 2.659830348867248,
+      "daysUp": 0,
+      "priorRunPct": -14.417177914110423,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Sadot Group Inc. Announces Resignation of Chief Operating Officer and Deputy Chief Executive Officer Alex Jandov",
+        "subject": null,
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "4,550,879"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.83"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.7M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "NB",
+      "name": "NioCorp Developments Ltd.",
+      "legalName": "NIOCORP DEVELOPMENTS LTD",
+      "business": "Metal Mining",
+      "sector": "Basic Materials",
+      "preMarketPrice": 2.82,
+      "preMarketChangePct": 13.253012048192755,
+      "prevClose": 2.49,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 2, 2026 5:53 AM ET",
+      "preMarketVolume": 485,
+      "preMarketDollarVolume": 1367.6999999999998,
+      "relVolume": 0.00015064245122911816,
+      "avgVolume50": 3219544,
+      "sharesOutstanding": 146472789,
+      "marketCap": 413053264.97999996,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 22,
+      "float": {
+        "shares": 146472789,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.000003311195228214027,
+      "daysUp": 3,
+      "priorRunPct": 13.698630136986315,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "NioCorp Developments Ltd. Announces Executive Leadership Appointments",
+        "subject": null,
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "485"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.82"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "146.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "CRNC",
+      "name": "Cerence Inc.",
+      "legalName": "Cerence Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 7.93,
+      "preMarketChangePct": 10.75,
+      "prevClose": 7.160270880361174,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 5:58 AM ET",
+      "preMarketVolume": 7901.721628,
+      "preMarketDollarVolume": 62660.65251004,
+      "relVolume": 0.011137106854875652,
+      "avgVolume50": 709495,
+      "sharesOutstanding": 46500537,
+      "marketCap": 368749258.40999997,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 28,
+      "float": {
+        "shares": 46500537,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-24"
+      },
+      "floatRotation": 0.00016992753498739166,
+      "daysUp": 2,
+      "priorRunPct": 10.76672104404568,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Cerence Inc. Reports FY26 Revenue of $312 million and Provides FY27 Outlook",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "7,902"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$7.93"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "46.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "CABO",
+      "name": "Cable One Inc.",
+      "legalName": "Cable One, Inc.",
+      "business": "Cable & Other Pay Television Services",
+      "sector": "Telecommunications",
+      "preMarketPrice": 2.75,
+      "preMarketChangePct": 10,
+      "prevClose": 2.5,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 4:00 AM ET",
+      "preMarketVolume": 1,
+      "preMarketDollarVolume": 2.75,
+      "relVolume": 0.000004017484090763,
+      "avgVolume50": 248912,
+      "sharesOutstanding": 5680440,
+      "marketCap": 15621210,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 30,
+      "float": {
+        "shares": 5680440,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-30"
+      },
+      "floatRotation": 1.7604270091753455e-7,
+      "daysUp": 2,
+      "priorRunPct": 37.47228381374724,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.75"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.7M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "NXTT",
+      "name": "Next Technology Holding Inc. Ordinary Shares",
+      "legalName": "Next Technology Holding Inc.",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 5.73,
+      "preMarketChangePct": 9.142857142857151,
+      "prevClose": 5.25,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 2, 2026 4:00 AM ET",
+      "preMarketVolume": 70,
+      "preMarketDollarVolume": 401.1,
+      "relVolume": 0.000016973453760796026,
+      "avgVolume50": 4124087,
+      "sharesOutstanding": 2820947,
+      "marketCap": 16164026.31,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 77,
+      "float": {
+        "shares": 2820947,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 0.00002481436198553181,
+      "daysUp": 5,
+      "priorRunPct": 57.18562874251498,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Completed an acquisition or disposal of assets · Other material event (often FDA, clinical or contract news)",
+        "subject": "Completed an acquisition or disposal of assets · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "70"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.73"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.8M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "OOMA",
+      "name": "Ooma Inc.",
+      "legalName": "OOMA INC",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 20.9,
+      "preMarketChangePct": 15.73,
+      "prevClose": 18.059275900803595,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 5:55 AM ET",
+      "preMarketVolume": 3161.875196,
+      "preMarketDollarVolume": 66083.19159639999,
+      "relVolume": 0.007793398262807115,
+      "avgVolume50": 405712,
+      "sharesOutstanding": 27600000,
+      "marketCap": 576840000,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 12,
+      "float": {
+        "shares": 27600000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-08-28"
+      },
+      "floatRotation": 0.00011456069550724637,
+      "daysUp": 0,
+      "priorRunPct": 4.677323860272345,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Ooma, Inc. Reports Fiscal Third Quarter 2027 Revenue of $86.1 million",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "3,162"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$20.90"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "27.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "EPSM",
+      "name": "Epsium Enterprise Limited Class A Ordinary Shares",
+      "legalName": "Epsium Enterprise Ltd",
+      "business": "Wholesale-Beer, Wine & Distilled Alcoholic Beverages",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 0.98,
+      "preMarketChangePct": 5.38,
+      "prevClose": 0.9299677358132472,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 5:04 AM ET",
+      "preMarketVolume": 10906,
+      "preMarketDollarVolume": 10687.88,
+      "relVolume": 0.2963828572981493,
+      "avgVolume50": 36797,
+      "sharesOutstanding": 12000534,
+      "marketCap": 11760523.32,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 92,
+      "float": {
+        "shares": 12000534,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-12-31"
+      },
+      "floatRotation": 0.0009087928920496371,
+      "daysUp": 4,
+      "priorRunPct": 82.11033743974289,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "10,906"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$0.98"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "12.0M"
+        }
+      ],
+      "passed": 0,
+      "quality": "low"
+    }
+  ]
 }
