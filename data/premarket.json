@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-02T13:40:37.880Z",
+  "generatedAt": "2026-12-02T14:00:37.048Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-01",
-  "universeChecked": 6152,
-  "smallCapsInBand": 2958,
-  "investigated": 94,
-  "liveQuotes": 68,
+  "universeChecked": 6186,
+  "smallCapsInBand": 2981,
+  "investigated": 97,
+  "liveQuotes": 62,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-01T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 161,
+    "edgarFilings": 163,
     "leads": {
-      "8-K": 67,
+      "8-K": 69,
       "PR Newswire": 0,
-      "GlobeNewswire": 6,
+      "GlobeNewswire": 5,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,10 +42,10 @@
     ]
   },
   "fetch": {
-    "requested": 94,
-    "answered": 94,
-    "failed": 0,
-    "answerRatePct": 100,
+    "requested": 97,
+    "answered": 96,
+    "failed": 1,
+    "answerRatePct": 98.96907216494846,
     "reliable": true
   },
   "gate": {
@@ -64,17 +64,17 @@
       "legalName": "Sadot Group Inc.",
       "business": "Retail-Eating & Drinking Places",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.91,
-      "preMarketChangePct": 12.03,
-      "prevClose": 3.4901365705614564,
+      "preMarketPrice": 4.05,
+      "preMarketChangePct": 16.05,
+      "prevClose": 3.489875053856096,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 7435651.530132,
-      "preMarketDollarVolume": 29073397.482816122,
-      "relVolume": 3.368741601030061,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 7593011.437167,
+      "preMarketDollarVolume": 30751696.32052635,
+      "relVolume": 3.44003392329864,
       "avgVolume50": 2207249,
       "sharesOutstanding": 1710966,
-      "marketCap": 6689877.0600000005,
+      "marketCap": 6929412.3,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 247,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 4.345879187623834,
+      "floatRotation": 4.437850569308216,
       "daysUp": 0,
       "priorRunPct": -14.417177914110423,
       "extended": false,
@@ -100,12 +100,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.0%"
+          "detail": "16.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "7,435,652"
+          "detail": "7,593,011"
         },
         {
           "name": "News catalyst",
@@ -115,7 +115,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.91"
+          "detail": "$4.05"
         },
         {
           "name": "Float <10M",
@@ -129,90 +129,22 @@
   ],
   "watchlist": [
     {
-      "symbol": "TDIC",
-      "name": "Dreamland Limited Class A Ordinary Shares",
-      "legalName": "Dreamland Ltd",
-      "business": "Services-Management Services",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.07,
-      "preMarketChangePct": 15,
-      "prevClose": 1.8,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 2933561.170329,
-      "preMarketDollarVolume": 6072471.622581029,
-      "relVolume": 4.724904924572215,
-      "avgVolume50": 620872,
-      "sharesOutstanding": 28660000,
-      "marketCap": 59326199.99999999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 127,
-      "float": {
-        "shares": 28660000,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-03-31"
-      },
-      "floatRotation": 0.10235733322850663,
-      "daysUp": 0,
-      "priorRunPct": 2.2727272727272747,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings ",
-        "subject": null,
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "15.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "2,933,561"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.07"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "28.7M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
       "symbol": "SLE",
       "name": "Super League Enterprise Inc.",
       "legalName": "Superplanet, Inc.",
       "business": "Services-Computer Integrated Systems Design",
       "sector": "Technology",
-      "preMarketPrice": 4.77,
-      "preMarketChangePct": 13.30166270783847,
+      "preMarketPrice": 4.7936,
+      "preMarketChangePct": 13.862232779097381,
       "prevClose": 4.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 2, 2026 8:39 AM ET",
-      "preMarketVolume": 7785,
-      "preMarketDollarVolume": 37134.45,
-      "relVolume": 0.004821230506839211,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 13782,
+      "preMarketDollarVolume": 66065.3952,
+      "relVolume": 0.008535157205556584,
       "avgVolume50": 1614733,
       "sharesOutstanding": 3814299,
-      "marketCap": 18194206.229999997,
+      "marketCap": 18284223.6864,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 159,
       "float": {
@@ -220,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.0020410041268395583,
+      "floatRotation": 0.0036132458415032488,
       "daysUp": 3,
       "priorRunPct": 29.538461538461537,
       "extended": true,
@@ -238,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.3%"
+          "detail": "13.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "7,785"
+          "detail": "13,782"
         },
         {
           "name": "News catalyst",
@@ -253,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.77"
+          "detail": "$4.79"
         },
         {
           "name": "Float <10M",
@@ -265,191 +197,53 @@
       "quality": "medium"
     },
     {
-      "symbol": "BNAI",
-      "name": "Brand Engagement Network Inc.",
-      "legalName": "Brand Engagement Network Inc.",
-      "business": "Services-Computer Integrated Systems Design",
-      "sector": "Technology",
-      "preMarketPrice": 17.5186,
-      "preMarketChangePct": 6.24,
-      "prevClose": 16.48964608433735,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 1160286.244206,
-      "preMarketDollarVolume": 20326590.59774723,
-      "relVolume": 7.843852843749788,
-      "avgVolume50": 147923,
-      "sharesOutstanding": 7654882,
-      "marketCap": 134102815.8052,
+      "symbol": "AGPU",
+      "name": "Axe Compute Inc.",
+      "legalName": "AXE COMPUTE INC.",
+      "business": "Finance Services",
+      "sector": "Health Care",
+      "preMarketPrice": 8.14,
+      "preMarketChangePct": 13.212795549374132,
+      "prevClose": 7.19,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 90516,
+      "preMarketDollarVolume": 736800.2400000001,
+      "relVolume": 0.19706351072445594,
+      "avgVolume50": 459324,
+      "sharesOutstanding": 13650314,
+      "marketCap": 111113555.96000001,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 277,
+      "bestPriorSpikePct": 120,
       "float": {
-        "shares": 7654882,
+        "shares": 13650314,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
+        "asOf": "2026-11-13"
       },
-      "floatRotation": 0.15157467407152714,
-      "daysUp": 3,
-      "priorRunPct": 219.34523809523813,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract)",
-        "subject": "Entered a material agreement (deal, partnership or contract)",
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,160,286"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$17.52"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "7.7M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
-    {
-      "symbol": "TWG",
-      "name": "Top Wealth Group Holding Limited Class A Ordinary Shares",
-      "legalName": "Top Wealth Group Holding Ltd",
-      "business": "Miscellaneous Food Preparations & Kindred Products",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 5.61,
-      "preMarketChangePct": 255.06,
-      "prevClose": 1.580014645412043,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 38285473.384927,
-      "preMarketDollarVolume": 214781505.68944046,
-      "relVolume": 18.23210677159598,
-      "avgVolume50": 2099893,
-      "sharesOutstanding": 56000000,
-      "marketCap": 314160000,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 266,
-      "float": {
-        "shares": 56000000,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2024-12-31"
-      },
-      "floatRotation": 0.6836691675879821,
+      "floatRotation": 0.006631056252625398,
       "daysUp": 0,
-      "priorRunPct": -29.775280898876407,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "255.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "38,285,473"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.61"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "56.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "JEM",
-      "name": "707 Cayman Holdings Limited Ordinary Shares",
-      "legalName": "707 Cayman Holdings Ltd.",
-      "business": "Retail-Apparel & Accessory Stores",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 20.67,
-      "preMarketChangePct": 47.33,
-      "prevClose": 14.0297291793932,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 7574764.137809,
-      "preMarketDollarVolume": 156570374.72851205,
-      "relVolume": 2.896514223497408,
-      "avgVolume50": 2615131,
-      "sharesOutstanding": 26340000,
-      "marketCap": 544447800,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 268,
-      "float": {
-        "shares": 26340000,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
-      },
-      "floatRotation": 0.2875764668872058,
-      "daysUp": 0,
-      "priorRunPct": -20.940170940170933,
+      "priorRunPct": 25.919439579684774,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings ",
-        "subject": null,
-        "date": "2026-12-01"
+        "headline": "Axe Compute's 2,304-GPU NVIDIA B300 AI Factory in Georgia Is Live and Generating Revenue Under $352.6 Million Five-Year Contract",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-02"
       },
       "leads": [
-        "prior-session gainer"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "47.3%"
+          "detail": "13.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "7,574,764"
+          "detail": "90,516"
         },
         {
           "name": "News catalyst",
@@ -458,51 +252,51 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$20.67"
+          "ok": true,
+          "detail": "$8.14"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "26.3M"
+          "detail": "13.7M"
         }
       ],
-      "passed": 3,
-      "quality": "low"
+      "passed": 4,
+      "quality": "medium"
     },
     {
-      "symbol": "BSIN",
-      "name": "Big Sky Industrial Inc.",
-      "legalName": "BIG SKY INDUSTRIAL INC.",
-      "business": "Crude Petroleum & Natural Gas",
-      "sector": "Energy",
-      "preMarketPrice": 1.4485,
-      "preMarketChangePct": 37.95,
-      "prevClose": 1.050018122508155,
+      "symbol": "SIGA",
+      "name": "SIGA Technologies Inc.",
+      "legalName": "SIGA TECHNOLOGIES INC",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.9294,
+      "preMarketChangePct": 10.96,
+      "prevClose": 2.6400504686373467,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 5129777,
-      "preMarketDollarVolume": 7430481.984499999,
-      "relVolume": 3.529365182021334,
-      "avgVolume50": 1453456,
-      "sharesOutstanding": 52641343,
-      "marketCap": 76250985.3355,
+      "lastTradeAt": "Dec 2, 2026 8:58 AM ET",
+      "preMarketVolume": 190253.390033,
+      "preMarketDollarVolume": 557328.2807626702,
+      "relVolume": 0.26020688989991275,
+      "avgVolume50": 731162,
+      "sharesOutstanding": 71855015,
+      "marketCap": 210492080.94099998,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
+      "bestPriorSpikePct": 8,
       "float": {
-        "shares": 52641343,
+        "shares": 71855015,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
+        "asOf": "2026-10-26"
       },
-      "floatRotation": 0.09744768479785935,
+      "floatRotation": 0.002647739897250039,
       "daysUp": 2,
-      "priorRunPct": 10.752688172043008,
+      "priorRunPct": 12.50000000000001,
       "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "kind": "news",
+        "headline": "SIGA Technologies, Inc. Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX®",
+        "subject": "Contract or partnership",
         "date": "2026-12-02"
       },
       "leads": [
@@ -512,22 +306,160 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "38.0%"
+          "detail": "11.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "5,129,777"
+          "detail": "190,253"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.93"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "71.9M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "ISPC",
+      "name": "iSpecimen Inc.",
+      "legalName": "iSpecimen Inc.",
+      "business": "Services-Commercial Physical & Biological Research",
+      "sector": "Health Care",
+      "preMarketPrice": 3.13,
+      "preMarketChangePct": 10.6,
+      "prevClose": 2.83001808318264,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 8:41 AM ET",
+      "preMarketVolume": 301,
+      "preMarketDollarVolume": 942.13,
+      "relVolume": 0.00042009476556339456,
+      "avgVolume50": 716505,
+      "sharesOutstanding": 5789013,
+      "marketCap": 18119610.689999998,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 48,
+      "float": {
+        "shares": 5789013,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-16"
+      },
+      "floatRotation": 0.00005199504647856206,
+      "daysUp": 5,
+      "priorRunPct": 640.7407407407408,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "iSpecimen Inc. Enters Into Consulting Agreement with IR Agency LLC",
+        "subject": "Contract or partnership",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "301"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.13"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.8M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "BSIN",
+      "name": "Big Sky Industrial Inc.",
+      "legalName": "BIG SKY INDUSTRIAL INC.",
+      "business": "Crude Petroleum & Natural Gas",
+      "sector": "Energy",
+      "preMarketPrice": 1.36,
+      "preMarketChangePct": 29.52,
+      "prevClose": 1.0500308832612726,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 14773304,
+      "preMarketDollarVolume": 20091693.44,
+      "relVolume": 10.16425953038826,
+      "avgVolume50": 1453456,
+      "sharesOutstanding": 52641343,
+      "marketCap": 71592226.48,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 18,
+      "float": {
+        "shares": 52641343,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.280640712376962,
+      "daysUp": 2,
+      "priorRunPct": 10.752688172043008,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Big Sky Industrial Announces EPA Approval of Montana’s First MRV Plan for Carbon Sequestration at the Wolf Gas Plant",
+        "subject": "FDA / clinical",
+        "date": "2026-12-02"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "29.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "14,773,304"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.45"
+          "detail": "$1.36"
         },
         {
           "name": "Float <10M",
@@ -539,22 +471,90 @@
       "quality": "low"
     },
     {
+      "symbol": "EXYN",
+      "name": "Exyn Technologies Inc.",
+      "legalName": "Exyn Technologies, Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 0.7979,
+      "preMarketChangePct": 13.64,
+      "prevClose": 0.7021295318549806,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 15398,
+      "preMarketDollarVolume": 12286.0642,
+      "relVolume": 0.019140956650046677,
+      "avgVolume50": 804453,
+      "sharesOutstanding": 7953957,
+      "marketCap": 6346462.2903,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 40,
+      "float": {
+        "shares": 7953957,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 0.0019358917831715711,
+      "daysUp": 0,
+      "priorRunPct": -30.3921568627451,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Exyn Technologies Expands Commercial and Government Market Opportunities with Integration of Ouster's REV8 Native Color Lidar into Nexys Platform",
+        "subject": null,
+        "date": "2026-12-02"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "15,398"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$0.80"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "8.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "CRNC",
       "name": "Cerence Inc.",
       "legalName": "Cerence Inc.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 7.96,
-      "preMarketChangePct": 11.17,
-      "prevClose": 7.160205091301611,
+      "preMarketPrice": 8.03,
+      "preMarketChangePct": 12.15,
+      "prevClose": 7.160053499777084,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:39 AM ET",
-      "preMarketVolume": 20627.721628,
-      "preMarketDollarVolume": 164196.66415887998,
-      "relVolume": 0.029073808311545535,
+      "lastTradeAt": "Dec 2, 2026 8:59 AM ET",
+      "preMarketVolume": 21570.514974,
+      "preMarketDollarVolume": 173211.23524122,
+      "relVolume": 0.03040263141248353,
       "avgVolume50": 709495,
       "sharesOutstanding": 46500537,
-      "marketCap": 370144274.52,
+      "marketCap": 373399312.10999995,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 28,
       "float": {
@@ -562,7 +562,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-24"
       },
-      "floatRotation": 0.00044360179384595063,
+      "floatRotation": 0.0004638766854240845,
       "daysUp": 2,
       "priorRunPct": 10.76672104404568,
       "extended": true,
@@ -580,12 +580,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.2%"
+          "detail": "12.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "20,628"
+          "detail": "21,571"
         },
         {
           "name": "News catalyst",
@@ -595,7 +595,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.96"
+          "detail": "$8.03"
         },
         {
           "name": "Float <10M",
@@ -608,7 +608,7 @@
     },
     {
       "symbol": "OPHI",
-      "name": "OptiPhi Computing Ltd. Ordinary Shares",
+      "name": "CollPlant Biotechnologies Ltd Ordinary Shares",
       "legalName": "OptiPhi Computing Ltd.",
       "business": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
       "sector": "Health Care",
@@ -669,74 +669,6 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "12.8M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SIGA",
-      "name": "SIGA Technologies Inc.",
-      "legalName": "SIGA TECHNOLOGIES INC",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.9,
-      "preMarketChangePct": 9.85,
-      "prevClose": 2.6399635867091487,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:39 AM ET",
-      "preMarketVolume": 177329.390033,
-      "preMarketDollarVolume": 514255.2310957,
-      "relVolume": 0.24253091658620116,
-      "avgVolume50": 731162,
-      "sharesOutstanding": 71855015,
-      "marketCap": 208379543.5,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 8,
-      "float": {
-        "shares": 71855015,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-26"
-      },
-      "floatRotation": 0.0024678777122654556,
-      "daysUp": 2,
-      "priorRunPct": 12.50000000000001,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "SIGA Technologies, Inc. Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX®",
-        "subject": "Contract or partnership",
-        "date": "2026-12-02"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "177,329"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.90"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "71.9M"
         }
       ],
       "passed": 3,
@@ -816,17 +748,17 @@
       "legalName": "Unusual Machines, Inc.",
       "business": "Radio & Tv Broadcasting & Communications Equipment",
       "sector": "Technology",
-      "preMarketPrice": 11.77,
-      "preMarketChangePct": 7.19,
-      "prevClose": 10.980501912491835,
+      "preMarketPrice": 11.76,
+      "preMarketChangePct": 7.1,
+      "prevClose": 10.980392156862745,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:40 AM ET",
-      "preMarketVolume": 153865.061038,
-      "preMarketDollarVolume": 1810991.7684172601,
-      "relVolume": 0.03868371609861937,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 165610.927796,
+      "preMarketDollarVolume": 1947584.51088096,
+      "relVolume": 0.04163678271383012,
       "avgVolume50": 3977515,
       "sharesOutstanding": 51911702,
-      "marketCap": 611000732.54,
+      "marketCap": 610481615.52,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 57,
       "float": {
@@ -834,7 +766,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.0029639764274729426,
+      "floatRotation": 0.00319024268932658,
       "daysUp": 3,
       "priorRunPct": 15.606936416184967,
       "extended": true,
@@ -852,12 +784,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.2%"
+          "detail": "7.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "153,865"
+          "detail": "165,611"
         },
         {
           "name": "News catalyst",
@@ -867,7 +799,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$11.77"
+          "detail": "$11.76"
         },
         {
           "name": "Float <10M",
@@ -879,38 +811,38 @@
       "quality": "low"
     },
     {
-      "symbol": "ISPC",
-      "name": "iSpecimen Inc.",
-      "legalName": "iSpecimen Inc.",
-      "business": "Services-Commercial Physical & Biological Research",
-      "sector": "Health Care",
-      "preMarketPrice": 3,
-      "preMarketChangePct": 6.01,
-      "prevClose": 2.829921705499481,
+      "symbol": "OOMA",
+      "name": "Ooma Inc.",
+      "legalName": "OOMA INC",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 20.07,
+      "preMarketChangePct": 11.13,
+      "prevClose": 18.059929811931973,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 8:37 AM ET",
-      "preMarketVolume": 300,
-      "preMarketDollarVolume": 900,
-      "relVolume": 0.00041869910189042646,
-      "avgVolume50": 716505,
-      "sharesOutstanding": 5789013,
-      "marketCap": 17367039,
+      "lastTradeAt": "Dec 2, 2026 8:57 AM ET",
+      "preMarketVolume": 12619.051981,
+      "preMarketDollarVolume": 253264.37325867,
+      "relVolume": 0.031103472367097845,
+      "avgVolume50": 405712,
+      "sharesOutstanding": 27600000,
+      "marketCap": 553932000,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 48,
+      "bestPriorSpikePct": 12,
       "float": {
-        "shares": 5789013,
+        "shares": 27600000,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
+        "asOf": "2026-08-28"
       },
-      "floatRotation": 0.00005182230546036086,
-      "daysUp": 5,
-      "priorRunPct": 640.7407407407408,
-      "extended": true,
+      "floatRotation": 0.00045721202829710145,
+      "daysUp": 0,
+      "priorRunPct": 4.677323860272345,
+      "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "iSpecimen Inc. Enters Into Consulting Agreement with IR Agency LLC",
-        "subject": "Contract or partnership",
+        "headline": "Ooma, Inc. Reports Fiscal Third Quarter 2027 Revenue of $86.1 million",
+        "subject": "Earnings or guidance",
         "date": "2026-12-01"
       },
       "leads": [
@@ -919,13 +851,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.0%"
+          "ok": true,
+          "detail": "11.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "300"
+          "detail": "12,619"
         },
         {
           "name": "News catalyst",
@@ -934,45 +866,45 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.00"
+          "ok": false,
+          "detail": "$20.07"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "5.8M"
+          "ok": false,
+          "detail": "27.6M"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "DRUG",
-      "name": "Bright Minds Biosciences Inc.",
-      "legalName": "BRIGHT MINDS BIOSCIENCES INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 31.51,
-      "preMarketChangePct": 32.00670297444491,
-      "prevClose": 23.87,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 2, 2026 7:47 AM ET",
-      "preMarketVolume": 480.294293,
-      "preMarketDollarVolume": 15134.07317243,
-      "relVolume": 0.002682234345070226,
-      "avgVolume50": 179065,
-      "sharesOutstanding": 4524087,
-      "marketCap": 142553981.37,
+      "symbol": "CABO",
+      "name": "Cable One Inc.",
+      "legalName": "Cable One, Inc.",
+      "business": "Cable & Other Pay Television Services",
+      "sector": "Telecommunications",
+      "preMarketPrice": 2.72,
+      "preMarketChangePct": 8.8,
+      "prevClose": 2.5,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 8:57 AM ET",
+      "preMarketVolume": 2321,
+      "preMarketDollarVolume": 6313.120000000001,
+      "relVolume": 0.009324580574660924,
+      "avgVolume50": 248912,
+      "sharesOutstanding": 5680440,
+      "marketCap": 15450796.8,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 16,
+      "bestPriorSpikePct": 30,
       "float": {
-        "shares": 4524087,
+        "shares": 5680440,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2024-09-30"
+        "asOf": "2026-10-30"
       },
-      "floatRotation": 0.0001061638056474157,
-      "daysUp": 4,
-      "priorRunPct": 17.00980392156864,
+      "floatRotation": 0.0004085951088295977,
+      "daysUp": 2,
+      "priorRunPct": 37.47228381374724,
       "extended": true,
       "catalyst": {
         "found": false,
@@ -987,13 +919,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "32.0%"
+          "ok": false,
+          "detail": "8.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "480"
+          "detail": "2,321"
         },
         {
           "name": "News catalyst",
@@ -1002,13 +934,149 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$31.51"
+          "ok": true,
+          "detail": "$2.72"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "4.5M"
+          "detail": "5.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "PEW",
+      "name": "GrabAGun Digital Holdings Inc.",
+      "legalName": "GrabAGun Digital Holdings Inc.",
+      "business": "Retail-Miscellaneous Shopping Goods Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.43,
+      "preMarketChangePct": 8.33,
+      "prevClose": 1.320040616634358,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 8:59 AM ET",
+      "preMarketVolume": 131121,
+      "preMarketDollarVolume": 187503.03,
+      "relVolume": 0.21875521358167221,
+      "avgVolume50": 599396,
+      "sharesOutstanding": 29592652,
+      "marketCap": 42317492.36,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 21,
+      "float": {
+        "shares": 29592652,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-10"
+      },
+      "floatRotation": 0.004430863445425574,
+      "daysUp": 3,
+      "priorRunPct": 7.031250000000005,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-02"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "131,121"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.43"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "29.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "RETO",
+      "name": "ReTo Eco-Solutions Inc. Class A Shares",
+      "legalName": "ReTo Eco-Solutions, Inc.",
+      "business": "Abrasive, Asbestos & Misc Nonmetallic Mineral Prods",
+      "sector": "Industrials",
+      "preMarketPrice": 11.8614,
+      "preMarketChangePct": 6,
+      "prevClose": 11.19,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 9:00 AM ET",
+      "preMarketVolume": 143703,
+      "preMarketDollarVolume": 1704518.7641999999,
+      "relVolume": 0.2664640568444787,
+      "avgVolume50": 539296,
+      "sharesOutstanding": 43398885,
+      "marketCap": 514771534.539,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 282,
+      "float": {
+        "shares": 43398885,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2022-12-31"
+      },
+      "floatRotation": 0.003311214101468275,
+      "daysUp": 2,
+      "priorRunPct": 194.0446650124069,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "143,703"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$11.86"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "43.4M"
         }
       ],
       "passed": 2,
