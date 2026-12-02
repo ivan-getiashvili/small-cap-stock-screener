@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-02T11:40:35.013Z",
+  "generatedAt": "2026-12-02T12:00:40.073Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-01",
-  "universeChecked": 6186,
-  "smallCapsInBand": 2981,
-  "investigated": 82,
-  "liveQuotes": 46,
+  "universeChecked": 6152,
+  "smallCapsInBand": 2958,
+  "investigated": 80,
+  "liveQuotes": 51,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-01T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 135,
+    "edgarFilings": 137,
     "leads": {
-      "8-K": 57,
+      "8-K": 56,
       "PR Newswire": 1,
-      "GlobeNewswire": 3,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 82,
-    "answered": 82,
+    "requested": 80,
+    "answered": 80,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,22 +59,229 @@
   },
   "shortlist": [
     {
+      "symbol": "BNAI",
+      "name": "Brand Engagement Network Inc.",
+      "legalName": "Brand Engagement Network Inc.",
+      "business": "Services-Computer Integrated Systems Design",
+      "sector": "Technology",
+      "preMarketPrice": 18.6,
+      "preMarketChangePct": 12.8,
+      "prevClose": 16.48936170212766,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 509649.032241,
+      "preMarketDollarVolume": 9479471.9996826,
+      "relVolume": 3.445367064222602,
+      "avgVolume50": 147923,
+      "sharesOutstanding": 7654882,
+      "marketCap": 142380805.20000002,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 277,
+      "float": {
+        "shares": 7654882,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-16"
+      },
+      "floatRotation": 0.06657830025871071,
+      "daysUp": 3,
+      "priorRunPct": 219.34523809523813,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "509,649"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$18.60"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "7.7M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "AIRI",
+      "name": "Air Industries Group",
+      "legalName": "AIR INDUSTRIES GROUP",
+      "business": "Aircraft Parts & Auxiliary Equipment, NEC",
+      "sector": "Industrials",
+      "preMarketPrice": 2.96,
+      "preMarketChangePct": 33.03370786516853,
+      "prevClose": 2.225,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 418,
+      "preMarketDollarVolume": 1237.28,
+      "relVolume": 0.013168257568597802,
+      "avgVolume50": 31743,
+      "sharesOutstanding": 4856181,
+      "marketCap": 14374295.76,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 18,
+      "float": {
+        "shares": 4856181,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.00008607586908313344,
+      "daysUp": 3,
+      "priorRunPct": 6.714628297362116,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Air Industries Group Announces Postponement of Special Meeting of Stockholders",
+        "subject": null,
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "8-K",
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "33.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "418"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.96"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "4.9M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "TDIC",
+      "name": "Dreamland Limited Class A Ordinary Shares",
+      "legalName": "Dreamland Ltd",
+      "business": "Services-Management Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.2104,
+      "preMarketChangePct": 22.8,
+      "prevClose": 1.8,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 2132706.170329,
+      "preMarketDollarVolume": 4714133.718895221,
+      "relVolume": 3.4350174759515646,
+      "avgVolume50": 620872,
+      "sharesOutstanding": 28660000,
+      "marketCap": 63350064,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 127,
+      "float": {
+        "shares": 28660000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-03-31"
+      },
+      "floatRotation": 0.07441403246088625,
+      "daysUp": 0,
+      "priorRunPct": 2.2727272727272747,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings ",
+        "subject": null,
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "22.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "2,132,706"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.21"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "28.7M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
       "symbol": "SDOT",
       "name": "Sadot Group Inc.",
       "legalName": "Sadot Group Inc.",
       "business": "Retail-Eating & Drinking Places",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.9162,
-      "preMarketChangePct": 12.21,
-      "prevClose": 3.4900632742179836,
+      "preMarketPrice": 3.835,
+      "preMarketChangePct": 9.89,
+      "prevClose": 3.48985348985349,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:40 AM ET",
-      "preMarketVolume": 4964219.29268,
-      "preMarketDollarVolume": 19440875.593993414,
-      "relVolume": 2.2490526862533406,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 5143692.377731,
+      "preMarketDollarVolume": 19726060.268598385,
+      "relVolume": 2.3303634423352326,
       "avgVolume50": 2207249,
       "sharesOutstanding": 1710966,
-      "marketCap": 6700485.0492,
+      "marketCap": 6561554.61,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 247,
       "float": {
@@ -82,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 2.9014131740081335,
+      "floatRotation": 3.006308937600747,
       "daysUp": 0,
       "priorRunPct": -14.417177914110423,
       "extended": false,
@@ -100,13 +307,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.2%"
+          "ok": false,
+          "detail": "9.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "4,964,219"
+          "detail": "5,143,692"
         },
         {
           "name": "News catalyst",
@@ -116,7 +323,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.92"
+          "detail": "$3.83"
         },
         {
           "name": "Float <10M",
@@ -124,60 +331,127 @@
           "detail": "1.7M"
         }
       ],
-      "passed": 5,
-      "quality": "high"
+      "passed": 4,
+      "quality": "medium"
     }
   ],
-  "watchlist": [],
   "alsoRan": [
     {
-      "symbol": "NB",
-      "name": "NioCorp Developments Ltd.",
-      "legalName": "NIOCORP DEVELOPMENTS LTD",
-      "business": "Metal Mining",
-      "sector": "Basic Materials",
-      "preMarketPrice": 2.82,
-      "preMarketChangePct": 13.253012048192755,
-      "prevClose": 2.49,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 2, 2026 6:13 AM ET",
-      "preMarketVolume": 494,
-      "preMarketDollarVolume": 1393.08,
-      "relVolume": 0.00015343787815914303,
-      "avgVolume50": 3219544,
-      "sharesOutstanding": 146472789,
-      "marketCap": 413053264.97999996,
+      "symbol": "TWG",
+      "name": "Top Wealth Group Holding Limited Class A Ordinary Shares",
+      "legalName": "Top Wealth Group Holding Ltd",
+      "business": "Miscellaneous Food Preparations & Kindred Products",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 4.87,
+      "preMarketChangePct": 208.23,
+      "prevClose": 1.57998896927619,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 15795938.653747,
+      "preMarketDollarVolume": 76926221.24374789,
+      "relVolume": 7.5222588264006784,
+      "avgVolume50": 2099893,
+      "sharesOutstanding": 56000000,
+      "marketCap": 272720000,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
+      "bestPriorSpikePct": 266,
       "float": {
-        "shares": 146472789,
+        "shares": 56000000,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
+        "asOf": "2024-12-31"
       },
-      "floatRotation": 0.0000033726400881190296,
-      "daysUp": 3,
-      "priorRunPct": 13.698630136986315,
-      "extended": true,
+      "floatRotation": 0.28207033310262497,
+      "daysUp": 0,
+      "priorRunPct": -29.775280898876407,
+      "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "NioCorp Developments Ltd. Announces Executive Leadership Appointments",
+        "found": false,
+        "kind": null,
+        "headline": null,
         "subject": null,
-        "date": "2026-12-01"
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.3%"
+          "detail": "208.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "15,795,939"
+        },
+        {
+          "name": "News catalyst",
           "ok": false,
-          "detail": "494"
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.87"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "56.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "JEM",
+      "name": "707 Cayman Holdings Limited Ordinary Shares",
+      "legalName": "707 Cayman Holdings Ltd.",
+      "business": "Retail-Apparel & Accessory Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 26.25,
+      "preMarketChangePct": 87.1,
+      "prevClose": 14.029930518439338,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 5840718.998515,
+      "preMarketDollarVolume": 153318873.71101874,
+      "relVolume": 2.2334326649468035,
+      "avgVolume50": 2615131,
+      "sharesOutstanding": 26340000,
+      "marketCap": 691425000,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 268,
+      "float": {
+        "shares": 26340000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-09-30"
+      },
+      "floatRotation": 0.22174331809092634,
+      "daysUp": 0,
+      "priorRunPct": -20.940170940170933,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings ",
+        "subject": null,
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "87.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "5,840,719"
         },
         {
           "name": "News catalyst",
@@ -186,13 +460,13 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.82"
+          "ok": false,
+          "detail": "$26.25"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "146.5M"
+          "detail": "26.3M"
         }
       ],
       "passed": 3,
@@ -204,17 +478,17 @@
       "legalName": "Cerence Inc.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 7.99,
-      "preMarketChangePct": 11.59,
-      "prevClose": 7.160139797472893,
+      "preMarketPrice": 7.9439,
+      "preMarketChangePct": 10.95,
+      "prevClose": 7.159891843172601,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:37 AM ET",
-      "preMarketVolume": 9450.721628,
-      "preMarketDollarVolume": 75511.26580772,
-      "relVolume": 0.013320349865749582,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 12036.721628,
+      "preMarketDollarVolume": 95618.5129406692,
+      "relVolume": 0.016965195847750865,
       "avgVolume50": 709495,
       "sharesOutstanding": 46500537,
-      "marketCap": 371539290.63,
+      "marketCap": 369395615.8743,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 28,
       "float": {
@@ -222,7 +496,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-24"
       },
-      "floatRotation": 0.00020323897825093933,
+      "floatRotation": 0.0002588512392448285,
       "daysUp": 2,
       "priorRunPct": 10.76672104404568,
       "extended": true,
@@ -240,12 +514,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.6%"
+          "detail": "10.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "9,451"
+          "detail": "12,037"
         },
         {
           "name": "News catalyst",
@@ -255,80 +529,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.99"
+          "detail": "$7.94"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "46.5M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "CABO",
-      "name": "Cable One Inc.",
-      "legalName": "Cable One, Inc.",
-      "business": "Cable & Other Pay Television Services",
-      "sector": "Telecommunications",
-      "preMarketPrice": 2.75,
-      "preMarketChangePct": 10,
-      "prevClose": 2.5,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 4:00 AM ET",
-      "preMarketVolume": 1,
-      "preMarketDollarVolume": 2.75,
-      "relVolume": 0.000004017484090763,
-      "avgVolume50": 248912,
-      "sharesOutstanding": 5680440,
-      "marketCap": 15621210,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 30,
-      "float": {
-        "shares": 5680440,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 1.7604270091753455e-7,
-      "daysUp": 2,
-      "priorRunPct": 37.47228381374724,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.75"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.7M"
         }
       ],
       "passed": 3,
@@ -403,90 +609,22 @@
       "quality": "low"
     },
     {
-      "symbol": "POAS",
-      "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares",
-      "legalName": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
-      "business": "Industrial Instruments For Measurement, Display, and Control",
-      "sector": "Industrials",
-      "preMarketPrice": 2.7711,
-      "preMarketChangePct": 6.58,
-      "prevClose": 2.600018765246763,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:33 AM ET",
-      "preMarketVolume": 13367,
-      "preMarketDollarVolume": 37041.2937,
-      "relVolume": 0.0474899634064021,
-      "avgVolume50": 281470,
-      "sharesOutstanding": 2104800,
-      "marketCap": 5832611.28,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 33,
-      "float": {
-        "shares": 2104800,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-02"
-      },
-      "floatRotation": 0.006350722158874953,
-      "daysUp": 4,
-      "priorRunPct": 17.695473251028794,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution to Advance Next-Generation Light-Based Computing",
-        "subject": null,
-        "date": "2026-12-02"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "13,367"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.77"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "2.1M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
       "symbol": "OOMA",
       "name": "Ooma Inc.",
       "legalName": "OOMA INC",
       "business": "Services-Computer Processing & Data Preparation",
       "sector": "Technology",
-      "preMarketPrice": 20.8,
-      "preMarketChangePct": 15.17,
-      "prevClose": 18.060258747937834,
+      "preMarketPrice": 20.9,
+      "preMarketChangePct": 15.73,
+      "prevClose": 18.059275900803595,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:33 AM ET",
-      "preMarketVolume": 4975.875196,
-      "preMarketDollarVolume": 103498.2040768,
-      "relVolume": 0.012264550212958946,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 6582.875196,
+      "preMarketDollarVolume": 137582.0915964,
+      "relVolume": 0.016225488021059272,
       "avgVolume50": 405712,
       "sharesOutstanding": 27600000,
-      "marketCap": 574080000,
+      "marketCap": 576840000,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 12,
       "float": {
@@ -494,7 +632,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-08-28"
       },
-      "floatRotation": 0.0001802853331884058,
+      "floatRotation": 0.00023850997086956522,
       "daysUp": 0,
       "priorRunPct": 4.677323860272345,
       "extended": false,
@@ -512,12 +650,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "15.2%"
+          "detail": "15.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,976"
+          "detail": "6,583"
         },
         {
           "name": "News catalyst",
@@ -527,7 +665,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$20.80"
+          "detail": "$20.90"
         },
         {
           "name": "Float <10M",
@@ -544,17 +682,17 @@
       "legalName": "Unusual Machines, Inc.",
       "business": "Radio & Tv Broadcasting & Communications Equipment",
       "sector": "Technology",
-      "preMarketPrice": 11.54,
-      "preMarketChangePct": 5.1,
-      "prevClose": 10.980019029495718,
+      "preMarketPrice": 11.6,
+      "preMarketChangePct": 5.65,
+      "prevClose": 10.979649787032654,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 6:40 AM ET",
-      "preMarketVolume": 31553.71559,
-      "preMarketDollarVolume": 364129.87790859997,
-      "relVolume": 0.007933022399664112,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 43765.71559,
+      "preMarketDollarVolume": 507682.30084399995,
+      "relVolume": 0.011003281091334666,
       "avgVolume50": 3977515,
       "sharesOutstanding": 51911702,
-      "marketCap": 599061041.0799999,
+      "marketCap": 602175743.1999999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 57,
       "float": {
@@ -562,7 +700,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.0006078343489874402,
+      "floatRotation": 0.0008430799589271798,
       "daysUp": 3,
       "priorRunPct": 15.606936416184967,
       "extended": true,
@@ -580,12 +718,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.1%"
+          "detail": "5.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "31,554"
+          "detail": "43,766"
         },
         {
           "name": "News catalyst",
@@ -595,7 +733,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$11.54"
+          "detail": "$11.60"
         },
         {
           "name": "Float <10M",
@@ -607,71 +745,71 @@
       "quality": "low"
     },
     {
-      "symbol": "EPSM",
-      "name": "Epsium Enterprise Limited Class A Ordinary Shares",
-      "legalName": "Epsium Enterprise Ltd",
-      "business": "Wholesale-Beer, Wine & Distilled Alcoholic Beverages",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 0.98,
-      "preMarketChangePct": 5.38,
-      "prevClose": 0.9299677358132472,
+      "symbol": "PINE",
+      "name": "Alpine Income Property Trust Inc.",
+      "legalName": "Alpine Income Property Trust, Inc.",
+      "business": "Real Estate Investment Trusts",
+      "sector": "Real Estate",
+      "preMarketPrice": 17.25,
+      "preMarketChangePct": 5.63,
+      "prevClose": 16.330587901164442,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 2, 2026 5:04 AM ET",
-      "preMarketVolume": 10906,
-      "preMarketDollarVolume": 10687.88,
-      "relVolume": 0.2963828572981493,
-      "avgVolume50": 36797,
-      "sharesOutstanding": 12000534,
-      "marketCap": 11760523.32,
+      "lastTradeAt": "Dec 2, 2026 7:00 AM ET",
+      "preMarketVolume": 10,
+      "preMarketDollarVolume": 172.5,
+      "relVolume": 0.00007652104711400871,
+      "avgVolume50": 130683,
+      "sharesOutstanding": 17940667,
+      "marketCap": 309476505.75,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 92,
+      "bestPriorSpikePct": 6,
       "float": {
-        "shares": 12000534,
+        "shares": 17940667,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2024-12-31"
+        "asOf": "2026-10-17"
       },
-      "floatRotation": 0.0009087928920496371,
-      "daysUp": 4,
-      "priorRunPct": 82.11033743974289,
-      "extended": true,
+      "floatRotation": 5.573928773105258e-7,
+      "daysUp": 0,
+      "priorRunPct": 3.4461538461538384,
+      "extended": false,
       "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
+        "found": true,
+        "kind": "news",
+        "headline": "Alpine Income Property Trust Acquires Retail Asset in San Francisco, California for $31.6 Million",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-02"
       },
       "leads": [
-        "prior-session gainer"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.4%"
+          "detail": "5.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "10,906"
+          "detail": "10"
         },
         {
           "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
+          "ok": true,
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$0.98"
+          "ok": true,
+          "detail": "$17.25"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "12.0M"
+          "detail": "17.9M"
         }
       ],
-      "passed": 0,
+      "passed": 2,
       "quality": "low"
     }
   ]
