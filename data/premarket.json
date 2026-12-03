@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T11:00:35.212Z",
+  "generatedAt": "2026-12-03T11:20:35.397Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-02",
-  "universeChecked": 6152,
-  "smallCapsInBand": 2960,
-  "investigated": 65,
-  "liveQuotes": 40,
+  "universeChecked": 6156,
+  "smallCapsInBand": 2959,
+  "investigated": 67,
+  "liveQuotes": 47,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-02T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 93,
+    "edgarFilings": 104,
     "leads": {
       "8-K": 40,
-      "PR Newswire": 0,
-      "GlobeNewswire": 1,
+      "PR Newswire": 1,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 65,
-    "answered": 65,
+    "requested": 67,
+    "answered": 67,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,176 +57,41 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
+  "shortlist": [],
+  "watchlist": [
     {
-      "symbol": "LICN",
-      "name": "Lichen International Limited Class A Ordinary Shares",
-      "legalName": "Lichen International Ltd",
-      "business": "Services-Management Consulting Services",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.39,
-      "preMarketChangePct": 77.04,
-      "prevClose": 1.349977406235879,
+      "symbol": "LAES",
+      "name": "SEALSQ Corp Ordinary Shares",
+      "legalName": "SEALSQ Corp",
+      "business": "Semiconductors & Related Devices",
+      "sector": "Technology",
+      "preMarketPrice": 4.1381,
+      "preMarketChangePct": 37.48,
+      "prevClose": 3.009965085830666,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 5:59 AM ET",
-      "preMarketVolume": 10917525.128076,
-      "preMarketDollarVolume": 26092885.056101643,
-      "relVolume": 16.38788211871299,
-      "avgVolume50": 666195,
-      "sharesOutstanding": 488129.0502793296,
-      "marketCap": 1166628.4301675977,
+      "lastTradeAt": "Dec 3, 2026 6:20 AM ET",
+      "preMarketVolume": 25993230.662983,
+      "preMarketDollarVolume": 107562587.80648994,
+      "relVolume": 2.3803865383557246,
+      "avgVolume50": 10919752,
+      "sharesOutstanding": 191525129,
+      "marketCap": 792550136.3148999,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 49,
+      "bestPriorSpikePct": 40,
       "float": {
-        "shares": 488129.0502793296,
+        "shares": 191525129,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-03"
+        "asOf": "2025-12-31"
       },
-      "floatRotation": 22.366063076615696,
-      "daysUp": 2,
-      "priorRunPct": 50.4201680672269,
+      "floatRotation": 0.13571707691152632,
+      "daysUp": 4,
+      "priorRunPct": 118.71921182266014,
       "extended": true,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings ",
-        "subject": null,
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "77.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "10,917,525"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.39"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.5M"
-        }
-      ],
-      "passed": 5,
-      "quality": "high"
-    },
-    {
-      "symbol": "SLXN",
-      "name": "Silexion Therapeutics Corp Ordinary Shares",
-      "legalName": "Silexion Therapeutics Corp",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 2.13,
-      "preMarketChangePct": 12.7,
-      "prevClose": 1.8899733806566104,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 5:58 AM ET",
-      "preMarketVolume": 568209,
-      "preMarketDollarVolume": 1210285.17,
-      "relVolume": 0.20824233717352703,
-      "avgVolume50": 2728595,
-      "sharesOutstanding": 649528,
-      "marketCap": 1383494.64,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 97,
-      "float": {
-        "shares": 649528,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.8748029338227143,
-      "daysUp": 5,
-      "priorRunPct": 60.00000000000002,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Tuesday's Biotech And Small-Cap Stock Movers: GLAS +95%, BIAF +78%, TPST +60%, ARAY +51%, SLXN +49% ",
-        "subject": null,
-        "date": "2026-12-01"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "568,209"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.13"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.6M"
-        }
-      ],
-      "passed": 5,
-      "quality": "high"
-    },
-    {
-      "symbol": "BIAF",
-      "name": "bioAffinity Technologies Inc.",
-      "legalName": "bioAffinity Technologies, Inc.",
-      "business": "Services-Commercial Physical & Biological Research",
-      "sector": "Health Care",
-      "preMarketPrice": 2.38,
-      "preMarketChangePct": 10.19,
-      "prevClose": 2.159905617569652,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 6:00 AM ET",
-      "preMarketVolume": 55951.791304,
-      "preMarketDollarVolume": 133165.26330351998,
-      "relVolume": 0.008283737316664333,
-      "avgVolume50": 6754414,
-      "sharesOutstanding": 1820006,
-      "marketCap": 4331614.28,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 98,
-      "float": {
-        "shares": 1820006,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
-      },
-      "floatRotation": 0.030742641125358926,
-      "daysUp": 2,
-      "priorRunPct": 75.49668874172185,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "BIAF Stock Plunges Nearly 89% in a Year: Is It Time to Hold or Sell?",
-        "subject": null,
+        "headline": "SEALSQ Corp Announces First Amendment to Agreement and Plan of Merger",
+        "subject": "Merger or acquisition",
         "date": "2026-12-02"
       },
       "leads": [
@@ -236,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "10.2%"
+          "detail": "37.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "55,952"
+          "detail": "25,993,231"
         },
         {
           "name": "News catalyst",
@@ -251,19 +116,18 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.38"
+          "detail": "$4.14"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "1.8M"
+          "ok": false,
+          "detail": "191.5M"
         }
       ],
-      "passed": 5,
+      "passed": 4,
       "quality": "medium"
     }
   ],
-  "watchlist": [],
   "alsoRan": [
     {
       "symbol": "AOUT",
@@ -275,10 +139,10 @@
       "preMarketChangePct": 12.020173718128326,
       "prevClose": 17.845,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 3, 2026 5:27 AM ET",
-      "preMarketVolume": 279,
-      "preMarketDollarVolume": 5577.209999999999,
-      "relVolume": 0.0015238989966299438,
+      "lastTradeAt": "Dec 3, 2026 6:06 AM ET",
+      "preMarketVolume": 297,
+      "preMarketDollarVolume": 5937.03,
+      "relVolume": 0.00162221506092865,
       "avgVolume50": 183083,
       "sharesOutstanding": 12674786,
       "marketCap": 253368972.14,
@@ -289,7 +153,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-27"
       },
-      "floatRotation": 0.00002201220596544983,
+      "floatRotation": 0.000023432348285801433,
       "daysUp": 1,
       "priorRunPct": -5.681818181818196,
       "extended": false,
@@ -312,7 +176,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "279"
+          "detail": "297"
         },
         {
           "name": "News catalyst",
@@ -334,39 +198,175 @@
       "quality": "low"
     },
     {
-      "symbol": "FNUC",
-      "name": "Frontier Nuclear and Minerals Inc. Common Shares",
-      "legalName": "Frontier Nuclear & Minerals Inc.",
-      "business": "Miscellaneous Metal Ores",
-      "sector": "Basic Materials",
-      "preMarketPrice": 8.56,
-      "preMarketChangePct": 7.133917396745935,
-      "prevClose": 7.99,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 3, 2026 5:50 AM ET",
-      "preMarketVolume": 569.051282,
-      "preMarketDollarVolume": 4871.078973920001,
-      "relVolume": 0.001990796568721772,
-      "avgVolume50": 285841,
-      "sharesOutstanding": 8748167,
-      "marketCap": 74884309.52000001,
+      "symbol": "BTQ",
+      "name": "BTQ Technologies Corp.",
+      "legalName": "BTQ Technologies Corp.",
+      "business": "Services-Computer Programming, Data Processing, Etc.",
+      "sector": null,
+      "preMarketPrice": 3.0516,
+      "preMarketChangePct": 11.37,
+      "prevClose": 2.740055670288229,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 6:20 AM ET",
+      "preMarketVolume": 2687123.476804,
+      "preMarketDollarVolume": 8200026.001815086,
+      "relVolume": 1.356927474021108,
+      "avgVolume50": 1980300,
+      "sharesOutstanding": 151782328.83211678,
+      "marketCap": 463178954.6640876,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 39,
+      "bestPriorSpikePct": 52,
       "float": {
-        "shares": 8748167,
+        "shares": 151782328.83211678,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-06-30"
+        "asOf": "2026-12-03"
       },
-      "floatRotation": 0.00006504805886764622,
-      "daysUp": 2,
-      "priorRunPct": 2562.4458513828727,
+      "floatRotation": 0.017703796597930515,
+      "daysUp": 4,
+      "priorRunPct": 73.94957983193277,
       "extended": true,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings ",
+        "found": false,
+        "kind": null,
+        "headline": null,
         "subject": null,
-        "date": "2026-12-01"
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "2,687,123"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.05"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "151.8M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "QNC",
+      "name": "Quantum eMotion Corp. Common Shares",
+      "legalName": "Quantum eMotion Corp",
+      "business": "Services-Prepackaged Software",
+      "sector": null,
+      "preMarketPrice": 1.8197,
+      "preMarketChangePct": 26.37,
+      "prevClose": 1.4399778428424468,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 6:17 AM ET",
+      "preMarketVolume": 393602.537637,
+      "preMarketDollarVolume": 716238.5377380489,
+      "relVolume": 0.635292630809557,
+      "avgVolume50": 619561,
+      "sharesOutstanding": 218588670,
+      "marketCap": 397765802.799,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 15,
+      "float": {
+        "shares": 218588670,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.001800653884014208,
+      "daysUp": 2,
+      "priorRunPct": 44.12833688432132,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "26.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "393,603"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.82"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "218.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "EDBL",
+      "name": "Edible Garden AG Incorporated",
+      "legalName": "Edible Garden AG Inc",
+      "business": "Agricultural Production-Crops",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 2.5408,
+      "preMarketChangePct": 7.66,
+      "prevClose": 2.3600222924020064,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 6:08 AM ET",
+      "preMarketVolume": 12627.017159,
+      "preMarketDollarVolume": 32082.725197587202,
+      "relVolume": 0.0007999539527567236,
+      "avgVolume50": 15784680,
+      "sharesOutstanding": 504135,
+      "marketCap": 1280906.2079999999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 34,
+      "float": {
+        "shares": 504135,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-04"
+      },
+      "floatRotation": 0.025046896484076688,
+      "daysUp": 1,
+      "priorRunPct": -11.84834123222748,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
         "prior-session gainer"
@@ -375,12 +375,80 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.1%"
+          "detail": "7.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "569"
+          "detail": "12,627"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.54"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "0.5M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "JBDI",
+      "name": "JBDI Holdings Limited Class A Ordinary Shares",
+      "legalName": "JBDI Holdings Ltd",
+      "business": "Metal Shipping Barrels, Drums, Kegs & Pails",
+      "sector": null,
+      "preMarketPrice": 2.5656,
+      "preMarketChangePct": 7.3472803347280236,
+      "prevClose": 2.39,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 3, 2026 6:19 AM ET",
+      "preMarketVolume": 1946,
+      "preMarketDollarVolume": 4992.6576,
+      "relVolume": 0.049947383280716615,
+      "avgVolume50": 38961,
+      "sharesOutstanding": 19029064,
+      "marketCap": 48820966.5984,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 116,
+      "float": {
+        "shares": 19029064,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-05-31"
+      },
+      "floatRotation": 0.0001022646200569823,
+      "daysUp": 1,
+      "priorRunPct": -6.274509803921557,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "JBDI Holdings Announces Change of Trading Symbol",
+        "subject": null,
+        "date": "2026-12-03"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,946"
         },
         {
           "name": "News catalyst",
@@ -390,15 +458,15 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$8.56"
+          "detail": "$2.57"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "8.7M"
+          "ok": false,
+          "detail": "19.0M"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -407,17 +475,17 @@
       "legalName": "AMC Robotics Corp",
       "business": "Retail-Home Furniture, Furnishings & Equipment Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.2586,
-      "preMarketChangePct": 13.39,
-      "prevClose": 1.1099744245524295,
+      "preMarketPrice": 1.19,
+      "preMarketChangePct": 7.21,
+      "prevClose": 1.109971084786867,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 5:19 AM ET",
-      "preMarketVolume": 635,
-      "preMarketDollarVolume": 799.211,
-      "relVolume": 0.0036356141325195666,
+      "lastTradeAt": "Dec 3, 2026 6:16 AM ET",
+      "preMarketVolume": 2078,
+      "preMarketDollarVolume": 2472.8199999999997,
+      "relVolume": 0.011897332547048282,
       "avgVolume50": 174661,
       "sharesOutstanding": 23889661,
-      "marketCap": 30067527.334599998,
+      "marketCap": 28428696.59,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 168,
       "float": {
@@ -425,7 +493,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-13"
       },
-      "floatRotation": 0.000026580536241179814,
+      "floatRotation": 0.00008698323513255379,
       "daysUp": 2,
       "priorRunPct": 12.745098039215675,
       "extended": true,
@@ -442,13 +510,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "13.4%"
+          "ok": false,
+          "detail": "7.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "635"
+          "detail": "2,078"
         },
         {
           "name": "News catalyst",
@@ -458,7 +526,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.26"
+          "detail": "$1.19"
         },
         {
           "name": "Float <10M",
@@ -466,75 +534,7 @@
           "detail": "23.9M"
         }
       ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "SLSN",
-      "name": "Solesence Inc.",
-      "legalName": "SOLESENCE, INC.",
-      "business": "Perfumes, Cosmetics & Other Toilet Preparations",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.2,
-      "preMarketChangePct": 8.37,
-      "prevClose": 2.030082126049645,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 5:30 AM ET",
-      "preMarketVolume": 42574,
-      "preMarketDollarVolume": 93662.8,
-      "relVolume": 0.6556907438780225,
-      "avgVolume50": 64930,
-      "sharesOutstanding": 70647045,
-      "marketCap": 155423499,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 35,
-      "float": {
-        "shares": 70647045,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.0006026295933538339,
-      "daysUp": 0,
-      "priorRunPct": 36.36363636363637,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Solesence, Inc. Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-        "subject": null,
-        "date": "2026-12-02"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "42,574"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.20"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "70.6M"
-        }
-      ],
-      "passed": 2,
+      "passed": 1,
       "quality": "low"
     }
   ]
