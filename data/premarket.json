@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T13:20:45.667Z",
+  "generatedAt": "2026-12-03T13:40:34.862Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-02",
   "universeChecked": 6151,
   "smallCapsInBand": 2956,
-  "investigated": 75,
-  "liveQuotes": 58,
+  "investigated": 88,
+  "liveQuotes": 71,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-02T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 138,
+    "edgarFilings": 146,
     "leads": {
-      "8-K": 51,
-      "PR Newswire": 1,
-      "GlobeNewswire": 0,
+      "8-K": 54,
+      "PR Newswire": 0,
+      "GlobeNewswire": 13,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -35,15 +35,15 @@
       {
         "name": "GlobeNewswire",
         "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
-        "ok": false,
-        "items": 0,
-        "inWindow": 0
+        "ok": true,
+        "items": 20,
+        "inWindow": 20
       }
     ]
   },
   "fetch": {
-    "requested": 75,
-    "answered": 75,
+    "requested": 88,
+    "answered": 88,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "SEALSQ Corp",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 4.23,
-      "preMarketChangePct": 40.53,
-      "prevClose": 3.0100334448160537,
+      "preMarketPrice": 4.15,
+      "preMarketChangePct": 37.87,
+      "prevClose": 3.0100819612678613,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 8:20 AM ET",
-      "preMarketVolume": 46014785.053721,
-      "preMarketDollarVolume": 194642540.77723986,
-      "relVolume": 4.213903855483257,
+      "lastTradeAt": "Dec 3, 2026 8:40 AM ET",
+      "preMarketVolume": 48331403.225351,
+      "preMarketDollarVolume": 200575323.38520667,
+      "relVolume": 4.4260531947383965,
       "avgVolume50": 10919752,
       "sharesOutstanding": 191525129,
-      "marketCap": 810151295.6700001,
+      "marketCap": 794829285.35,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 40,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.24025455716425076,
+      "floatRotation": 0.2523501927799302,
       "daysUp": 4,
       "priorRunPct": 118.71921182266014,
       "extended": true,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "40.5%"
+          "detail": "37.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "46,014,785"
+          "detail": "48,331,403"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.23"
+          "detail": "$4.15"
         },
         {
           "name": "Float <10M",
@@ -128,53 +128,53 @@
       "quality": "medium"
     },
     {
-      "symbol": "SLSN",
-      "name": "Solesence Inc.",
-      "legalName": "SOLESENCE, INC.",
-      "business": "Perfumes, Cosmetics & Other Toilet Preparations",
+      "symbol": "LIVE",
+      "name": "Live Ventures Incorporated",
+      "legalName": "LIVE VENTURES Inc",
+      "business": "Retail-Miscellaneous Retail",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.35,
-      "preMarketChangePct": 15.76,
-      "prevClose": 2.0300621976503113,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 8:20 AM ET",
-      "preMarketVolume": 84855,
-      "preMarketDollarVolume": 199409.25,
-      "relVolume": 1.3068689357769907,
-      "avgVolume50": 64930,
-      "sharesOutstanding": 70647045,
-      "marketCap": 166020555.75,
+      "preMarketPrice": 7.738,
+      "preMarketChangePct": 10.227920227920242,
+      "prevClose": 7.02,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 3, 2026 8:37 AM ET",
+      "preMarketVolume": 125,
+      "preMarketDollarVolume": 967.25,
+      "relVolume": 0.01089894498212573,
+      "avgVolume50": 11469,
+      "sharesOutstanding": 3071656,
+      "marketCap": 23768474.128000002,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 35,
+      "bestPriorSpikePct": 20,
       "float": {
-        "shares": 70647045,
+        "shares": 3071656,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
+        "asOf": "2026-08-13"
       },
-      "floatRotation": 0.0012011118087104705,
+      "floatRotation": 0.000040694661120906765,
       "daysUp": 0,
-      "priorRunPct": 36.36363636363637,
+      "priorRunPct": -1.6806722689075646,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Solesence, Inc. Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-        "subject": null,
-        "date": "2026-12-02"
+        "headline": "Live Ventures to Issue Fiscal Year 2026 Financial Results and Hold Earnings Conference Call on Thursday, December 10, 2026",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-03"
       },
       "leads": [
-        "8-K"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "15.8%"
+          "detail": "10.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "84,855"
+          "ok": false,
+          "detail": "125"
         },
         {
           "name": "News catalyst",
@@ -184,12 +184,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.35"
+          "detail": "$7.74"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "70.6M"
+          "ok": true,
+          "detail": "3.1M"
         }
       ],
       "passed": 4,
@@ -203,17 +203,17 @@
       "legalName": "BTQ Technologies Corp.",
       "business": "Services-Computer Programming, Data Processing, Etc.",
       "sector": null,
-      "preMarketPrice": 3.47,
-      "preMarketChangePct": 26.64,
-      "prevClose": 2.740050536955149,
+      "preMarketPrice": 3.3881,
+      "preMarketChangePct": 23.65,
+      "prevClose": 2.74007278608977,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 8:20 AM ET",
-      "preMarketVolume": 8212211.476804,
-      "preMarketDollarVolume": 28496373.82450988,
-      "relVolume": 4.146953227694794,
+      "lastTradeAt": "Dec 3, 2026 8:40 AM ET",
+      "preMarketVolume": 8638492.476804,
+      "preMarketDollarVolume": 29268076.360659633,
+      "relVolume": 4.362214046762611,
       "avgVolume50": 1980300,
       "sharesOutstanding": 151782328.83211678,
-      "marketCap": 526684681.04744524,
+      "marketCap": 514253708.3160949,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 52,
       "float": {
@@ -221,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-03"
       },
-      "floatRotation": 0.05410518826527792,
+      "floatRotation": 0.05691369043598516,
       "daysUp": 4,
       "priorRunPct": 73.94957983193277,
       "extended": true,
@@ -239,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "26.6%"
+          "detail": "23.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "8,212,211"
+          "detail": "8,638,492"
         },
         {
           "name": "News catalyst",
@@ -254,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.47"
+          "detail": "$3.39"
         },
         {
           "name": "Float <10M",
@@ -266,39 +266,176 @@
       "quality": "low"
     },
     {
-      "symbol": "EDBL",
-      "name": "Edible Garden AG Incorporated",
-      "legalName": "Edible Garden AG Inc",
-      "business": "Agricultural Production-Crops",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 2.69,
-      "preMarketChangePct": 13.98,
-      "prevClose": 2.3600631689770135,
+      "symbol": "MBRX",
+      "name": "Moleculin Biotech Inc.",
+      "legalName": "Moleculin Biotech, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 7.97,
+      "preMarketChangePct": 8.58,
+      "prevClose": 7.34020998342236,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 8:18 AM ET",
-      "preMarketVolume": 29880.017159,
-      "preMarketDollarVolume": 80377.24615770999,
-      "relVolume": 0.001892975794187782,
-      "avgVolume50": 15784680,
-      "sharesOutstanding": 504135,
-      "marketCap": 1356123.15,
+      "lastTradeAt": "Dec 3, 2026 8:39 AM ET",
+      "preMarketVolume": 7645,
+      "preMarketDollarVolume": 60930.65,
+      "relVolume": 0.0062839472888199166,
+      "avgVolume50": 1216592,
+      "sharesOutstanding": 1061533,
+      "marketCap": 8460418.01,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 34,
+      "bestPriorSpikePct": 17,
       "float": {
-        "shares": 504135,
+        "shares": 1061533,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 0.059269872472651176,
-      "daysUp": 1,
-      "priorRunPct": -11.84834123222748,
+      "floatRotation": 0.007201848647192316,
+      "daysUp": 0,
+      "priorRunPct": -4.779411764705889,
       "extended": false,
       "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
+        "found": true,
+        "kind": "news",
+        "headline": "Moleculin Biotech (MBRX) Prepares For Q1 2027 MIRACLE Readout As Survey Shows Annamycin Interest ",
         "subject": null,
-        "date": null
+        "date": "2026-12-01"
+      },
+      "leads": [
+        "GlobeNewswire",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "7,645"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$7.97"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.1M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "SLSN",
+      "name": "Solesence Inc.",
+      "legalName": "SOLESENCE, INC.",
+      "business": "Perfumes, Cosmetics & Other Toilet Preparations",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.2003,
+      "preMarketChangePct": 8.39,
+      "prevClose": 2.0299843158963,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 8:40 AM ET",
+      "preMarketVolume": 98700,
+      "preMarketDollarVolume": 217169.61,
+      "relVolume": 1.5200985676882797,
+      "avgVolume50": 64930,
+      "sharesOutstanding": 70647045,
+      "marketCap": 155444693.1135,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 35,
+      "float": {
+        "shares": 70647045,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.001397086035233321,
+      "daysUp": 0,
+      "priorRunPct": 36.36363636363637,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Solesence, Inc. Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+        "subject": null,
+        "date": "2026-12-02"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "98,700"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.20"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "70.6M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "GOVX",
+      "name": "GeoVax Labs Inc.",
+      "legalName": "GeoVax Labs, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 4.43,
+      "preMarketChangePct": 8.31,
+      "prevClose": 4.090111716369679,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 8:38 AM ET",
+      "preMarketVolume": 7858,
+      "preMarketDollarVolume": 34810.939999999995,
+      "relVolume": 0.01202406036206836,
+      "avgVolume50": 653523,
+      "sharesOutstanding": 544453,
+      "marketCap": 2411926.79,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 80,
+      "float": {
+        "shares": 544453,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.01443283442280601,
+      "daysUp": 4,
+      "priorRunPct": 65.69767441860466,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Delisting notice or listing-rule failure · Executive or board change",
+        "subject": "Delisting notice or listing-rule failure · Executive or board change",
+        "date": "2026-11-30"
       },
       "leads": [
         "prior-session gainer"
@@ -306,28 +443,96 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "14.0%"
+          "ok": false,
+          "detail": "8.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "29,880"
+          "detail": "7,858"
         },
         {
           "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
+          "ok": true,
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.69"
+          "detail": "$4.43"
         },
         {
           "name": "Float <10M",
           "ok": true,
           "detail": "0.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "ARDX",
+      "name": "Ardelyx Inc.",
+      "legalName": "ARDELYX, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.52,
+      "preMarketChangePct": 5.07,
+      "prevClose": 3.3501475207004856,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 8:39 AM ET",
+      "preMarketVolume": 115048.612368,
+      "preMarketDollarVolume": 404971.11553536,
+      "relVolume": 0.029119094957995105,
+      "avgVolume50": 3950968,
+      "sharesOutstanding": 251372553,
+      "marketCap": 884831386.5600001,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 21,
+      "float": {
+        "shares": 251372553,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-27"
+      },
+      "floatRotation": 0.0004576816800201731,
+      "daysUp": 3,
+      "priorRunPct": 4.854368932038847,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Ardelyx Unveils Restructuring Plan, Cuts Workforce To Focus On Growth Opportunities ",
+        "subject": null,
+        "date": "2026-12-03"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "115,049"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.52"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "251.4M"
         }
       ],
       "passed": 3,
@@ -402,6 +607,74 @@
       "quality": "low"
     },
     {
+      "symbol": "QNC",
+      "name": "Quantum eMotion Corp. Common Shares",
+      "legalName": "Quantum eMotion Corp",
+      "business": "Services-Prepackaged Software",
+      "sector": null,
+      "preMarketPrice": 1.93,
+      "preMarketChangePct": 34.03,
+      "prevClose": 1.4399761247481906,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 3, 2026 8:40 AM ET",
+      "preMarketVolume": 1234385.376471,
+      "preMarketDollarVolume": 2382363.77658903,
+      "relVolume": 1.9923548713863526,
+      "avgVolume50": 619561,
+      "sharesOutstanding": 218588670,
+      "marketCap": 421876133.09999996,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 15,
+      "float": {
+        "shares": 218588670,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.005647069340194988,
+      "daysUp": 2,
+      "priorRunPct": 44.12833688432132,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "34.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,234,385"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.93"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "218.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "PAVM",
       "name": "PAVmed Inc.",
       "legalName": "PAVmed Inc.",
@@ -470,90 +743,22 @@
       "quality": "low"
     },
     {
-      "symbol": "QNC",
-      "name": "Quantum eMotion Corp. Common Shares",
-      "legalName": "Quantum eMotion Corp",
-      "business": "Services-Prepackaged Software",
-      "sector": null,
-      "preMarketPrice": 1.85,
-      "preMarketChangePct": 28.47,
-      "prevClose": 1.4400249085389587,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 8:20 AM ET",
-      "preMarketVolume": 1061593.376471,
-      "preMarketDollarVolume": 1963947.74647135,
-      "relVolume": 1.7134606220711117,
-      "avgVolume50": 619561,
-      "sharesOutstanding": 218588670,
-      "marketCap": 404389039.5,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 15,
-      "float": {
-        "shares": 218588670,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
-      },
-      "floatRotation": 0.00485658006186231,
-      "daysUp": 2,
-      "priorRunPct": 44.12833688432132,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "28.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,061,593"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.85"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "218.6M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "AOUT",
       "name": "American Outdoor Brands Inc. Common Stock",
       "legalName": "American Outdoor Brands, Inc.",
       "business": "Sporting & Athletic Goods, NEC",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 20.3975,
-      "preMarketChangePct": 14.303726534043163,
+      "preMarketPrice": 20.51,
+      "preMarketChangePct": 14.934155225553392,
       "prevClose": 17.845,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 3, 2026 7:36 AM ET",
-      "preMarketVolume": 492,
-      "preMarketDollarVolume": 10035.57,
-      "relVolume": 0.0026873057574979655,
+      "lastTradeAt": "Dec 3, 2026 8:24 AM ET",
+      "preMarketVolume": 499,
+      "preMarketDollarVolume": 10234.490000000002,
+      "relVolume": 0.0027255397825030176,
       "avgVolume50": 183083,
       "sharesOutstanding": 12674786,
-      "marketCap": 258533947.435,
+      "marketCap": 259959860.86,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 45,
       "float": {
@@ -561,7 +766,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-27"
       },
-      "floatRotation": 0.000038817223422943786,
+      "floatRotation": 0.00003936950099196941,
       "daysUp": 1,
       "priorRunPct": -5.681818181818196,
       "extended": false,
@@ -579,12 +784,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.3%"
+          "detail": "14.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "492"
+          "detail": "499"
         },
         {
           "name": "News catalyst",
@@ -594,7 +799,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$20.40"
+          "detail": "$20.51"
         },
         {
           "name": "Float <10M",
@@ -606,136 +811,68 @@
       "quality": "low"
     },
     {
-      "symbol": "NTHI",
-      "name": "NeOnc Technologies Holdings Inc.",
-      "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 3.32,
-      "preMarketChangePct": 6.070287539936101,
-      "prevClose": 3.13,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 3, 2026 8:18 AM ET",
-      "preMarketVolume": 16,
-      "preMarketDollarVolume": 53.12,
-      "relVolume": 0.00009064282760300707,
-      "avgVolume50": 176517,
-      "sharesOutstanding": 28850588,
-      "marketCap": 95783952.16,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 31,
-      "float": {
-        "shares": 28850588,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
-      },
-      "floatRotation": 5.545814178899924e-7,
-      "daysUp": 0,
-      "priorRunPct": -5.15151515151515,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
-        "date": "2026-12-02"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "16"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.32"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "28.9M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ARVN",
-      "name": "Arvinas Inc.",
-      "legalName": "ARVINAS, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 7.95,
-      "preMarketChangePct": 5.02,
-      "prevClose": 7.569986669205866,
+      "symbol": "EDBL",
+      "name": "Edible Garden AG Incorporated",
+      "legalName": "Edible Garden AG Inc",
+      "business": "Agricultural Production-Crops",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 2.5091,
+      "preMarketChangePct": 6.32,
+      "prevClose": 2.3599510910458994,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 3, 2026 8:16 AM ET",
-      "preMarketVolume": 39409.254579,
-      "preMarketDollarVolume": 313303.57390305,
-      "relVolume": 0.05430052080296296,
-      "avgVolume50": 725762,
-      "sharesOutstanding": 65485006,
-      "marketCap": 520605797.7,
+      "lastTradeAt": "Dec 3, 2026 8:38 AM ET",
+      "preMarketVolume": 31136.017159,
+      "preMarketDollarVolume": 78123.3806536469,
+      "relVolume": 0.001972546618556727,
+      "avgVolume50": 15784680,
+      "sharesOutstanding": 504135,
+      "marketCap": 1264925.1285,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
+      "bestPriorSpikePct": 34,
       "float": {
-        "shares": 65485006,
+        "shares": 504135,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
+        "asOf": "2026-11-04"
       },
-      "floatRotation": 0.0006018057718281342,
-      "daysUp": 0,
-      "priorRunPct": 3.708987161198285,
+      "floatRotation": 0.06176126862645918,
+      "daysUp": 1,
+      "priorRunPct": -11.84834123222748,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Arvinas, Inc. Announces Election of Alfred Sandrock, M.D., Ph.D. to Board of Directors",
+        "found": false,
+        "kind": null,
+        "headline": null,
         "subject": null,
-        "date": "2026-12-02"
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.0%"
+          "detail": "6.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "39,409"
+          "detail": "31,136"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.95"
+          "detail": "$2.51"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "65.5M"
+          "ok": true,
+          "detail": "0.5M"
         }
       ],
       "passed": 2,
