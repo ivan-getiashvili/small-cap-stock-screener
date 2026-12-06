@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-04T08:19:16.375Z",
-  "marketStatus": "After Hours",
-  "prevSession": "2026-12-03",
-  "universeChecked": 6154,
-  "smallCapsInBand": 2960,
-  "investigated": 80,
+  "generatedAt": "2026-12-06T11:00:35.642Z",
+  "marketStatus": "Market Closed",
+  "prevSession": "2026-12-04",
+  "universeChecked": 6150,
+  "smallCapsInBand": 2973,
+  "investigated": 72,
   "liveQuotes": 0,
   "feedIsLive": false,
   "discovery": {
-    "since": "2026-12-03T20:30:00.000Z",
+    "since": "2026-12-04T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 127,
+    "edgarFilings": 147,
     "leads": {
-      "8-K": 55,
-      "PR Newswire": 0,
-      "GlobeNewswire": 1,
+      "8-K": 46,
+      "PR Newswire": 2,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,20 +30,20 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 20
+        "inWindow": 15
       },
       {
         "name": "GlobeNewswire",
         "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
-        "ok": true,
-        "items": 20,
-        "inWindow": 20
+        "ok": false,
+        "items": 0,
+        "inWindow": 0
       }
     ]
   },
   "fetch": {
-    "requested": 80,
-    "answered": 80,
+    "requested": 72,
+    "answered": 72,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,6 +59,5 @@
   },
   "shortlist": [],
   "watchlist": [],
-  "alsoRan": [],
-  "frozenAfterPreMarket": true
+  "alsoRan": []
 }
