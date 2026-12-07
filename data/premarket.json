@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T14:00:39.401Z",
+  "generatedAt": "2026-12-07T14:20:35.317Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-04",
   "universeChecked": 6151,
   "smallCapsInBand": 2984,
-  "investigated": 107,
-  "liveQuotes": 86,
+  "investigated": 111,
+  "liveQuotes": 85,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-04T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 223,
+    "edgarFilings": 230,
     "leads": {
-      "8-K": 77,
+      "8-K": 81,
       "PR Newswire": 1,
-      "GlobeNewswire": 9,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 107,
-    "answered": 107,
+    "requested": 111,
+    "answered": 111,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.33,
-      "preMarketChangePct": 17.09,
-      "prevClose": 1.989922282005295,
+      "preMarketPrice": 2.3474,
+      "preMarketChangePct": 17.96,
+      "prevClose": 1.9899966090200067,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 9:00 AM ET",
-      "preMarketVolume": 1227965.0324,
-      "preMarketDollarVolume": 2861158.525492,
-      "relVolume": 6.956638920897137,
+      "lastTradeAt": "Dec 7, 2026 9:20 AM ET",
+      "preMarketVolume": 1261650.6924,
+      "preMarketDollarVolume": 2961598.83533976,
+      "relVolume": 7.147474137901733,
       "avgVolume50": 176517,
       "sharesOutstanding": 28850588,
-      "marketCap": 67221870.04,
+      "marketCap": 67723870.2712,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 31,
       "float": {
@@ -83,41 +83,40 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.04256291179923265,
+      "floatRotation": 0.043730501867067666,
       "daysUp": 2,
       "priorRunPct": 2.9275808936825807,
       "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "NeOnc Insider Buying and New Israel Trial Clearances Put Focus on Upcoming Catalysts, as FDA Meeting Approaches",
-        "subject": "FDA / clinical",
-        "date": "2026-12-07"
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-04"
       },
       "leads": [
-        "GlobeNewswire",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "17.1%"
+          "detail": "18.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,227,965"
+          "detail": "1,261,651"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.33"
+          "detail": "$2.35"
         },
         {
           "name": "Float <10M",
@@ -131,39 +130,39 @@
   ],
   "alsoRan": [
     {
-      "symbol": "SXTP",
-      "name": "60 Degrees Pharmaceuticals Inc.",
-      "legalName": "60 DEGREES PHARMACEUTICALS, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 3.7497,
-      "preMarketChangePct": 5.92,
-      "prevClose": 3.5401246223564957,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 8:59 AM ET",
-      "preMarketVolume": 11008,
-      "preMarketDollarVolume": 41276.6976,
-      "relVolume": 0.12608093094640874,
-      "avgVolume50": 87309,
-      "sharesOutstanding": 4484622,
-      "marketCap": 16815987.113399997,
+      "symbol": "BHFAL",
+      "name": "Brighthouse Financial Inc. 6.25% Junior Subordinated Debentures due 2058",
+      "legalName": "Brighthouse Financial, Inc.",
+      "business": "Life Insurance",
+      "sector": "Finance",
+      "preMarketPrice": 14.84,
+      "preMarketChangePct": 5.999999999999999,
+      "prevClose": 14,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 7, 2026 9:20 AM ET",
+      "preMarketVolume": 1361,
+      "preMarketDollarVolume": 20197.24,
+      "relVolume": 0.05075706720369956,
+      "avgVolume50": 26814,
+      "sharesOutstanding": 57512254,
+      "marketCap": 853481849.36,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 230,
+      "bestPriorSpikePct": 5,
       "float": {
-        "shares": 4484622,
+        "shares": 57512254,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
+        "asOf": "2026-10-30"
       },
-      "floatRotation": 0.0024546104443139245,
+      "floatRotation": 0.00002366452199908562,
       "daysUp": 0,
-      "priorRunPct": 1031.9612590799031,
-      "extended": true,
+      "priorRunPct": -3.5148173673328724,
+      "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Changed the rights of shareholders · Amended the charter or bylaws",
-        "subject": "Changed the rights of shareholders · Amended the charter or bylaws",
-        "date": "2026-12-04"
+        "headline": "Terminated a material agreement · Regulation FD disclosure (company announcement)",
+        "subject": "Terminated a material agreement · Regulation FD disclosure (company announcement)",
+        "date": "2026-12-07"
       },
       "leads": [
         "8-K"
@@ -172,12 +171,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.9%"
+          "detail": "6.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,008"
+          "detail": "1,361"
         },
         {
           "name": "News catalyst",
@@ -187,80 +186,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.75"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "4.5M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "PLYX",
-      "name": "Polaryx Therapeutics Inc.",
-      "legalName": "Polaryx Therapeutics, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.56,
-      "preMarketChangePct": 13.04,
-      "prevClose": 1.3800424628450105,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 8:45 AM ET",
-      "preMarketVolume": 519,
-      "preMarketDollarVolume": 809.64,
-      "relVolume": 0.0054414493756487275,
-      "avgVolume50": 95379,
-      "sharesOutstanding": 49845993,
-      "marketCap": 77759749.08,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 70,
-      "float": {
-        "shares": 49845993,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-31"
-      },
-      "floatRotation": 0.000010412070635246448,
-      "daysUp": 3,
-      "priorRunPct": 0,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Polaryx Therapeutics to Participate in Raymond James BioPharma CEO Strategy Series",
-        "subject": null,
-        "date": "2026-12-07"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "13.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "519"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.56"
+          "detail": "$14.84"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "49.8M"
+          "detail": "57.5M"
         }
       ],
       "passed": 2,
@@ -272,17 +203,17 @@
       "legalName": "Rigetti Computing, Inc.",
       "business": "Services-Computer Programming Services",
       "sector": "Technology",
-      "preMarketPrice": 2.1,
-      "preMarketChangePct": 8.25,
-      "prevClose": 1.9399538106235565,
+      "preMarketPrice": 2.0418,
+      "preMarketChangePct": 5.25,
+      "prevClose": 1.9399524940617576,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 8:36 AM ET",
-      "preMarketVolume": 11220,
-      "preMarketDollarVolume": 23562,
-      "relVolume": 0.1502993931762468,
+      "lastTradeAt": "Dec 7, 2026 9:16 AM ET",
+      "preMarketVolume": 11721,
+      "preMarketDollarVolume": 23931.9378,
+      "relVolume": 0.15701062276459793,
       "avgVolume50": 74651,
       "sharesOutstanding": 342783018,
-      "marketCap": 719844337.8000001,
+      "marketCap": 699894366.1523999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 44,
       "float": {
@@ -290,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.00003273207659312924,
+      "floatRotation": 0.0000341936425800417,
       "daysUp": 5,
       "priorRunPct": 142.5742574257426,
       "extended": true,
@@ -308,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.3%"
+          "detail": "5.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,220"
+          "detail": "11,721"
         },
         {
           "name": "News catalyst",
@@ -323,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.10"
+          "detail": "$2.04"
         },
         {
           "name": "Float <10M",
@@ -335,68 +266,68 @@
       "quality": "low"
     },
     {
-      "symbol": "HURA",
-      "name": "TuHURA Biosciences Inc.",
-      "legalName": "TuHURA Biosciences, Inc./NV",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.25,
-      "preMarketChangePct": 5.042016806722694,
-      "prevClose": 1.19,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 7, 2026 8:53 AM ET",
-      "preMarketVolume": 3838,
-      "preMarketDollarVolume": 4797.5,
-      "relVolume": 0.014306748923638939,
-      "avgVolume50": 268265,
-      "sharesOutstanding": 65758417,
-      "marketCap": 82198021.25,
+      "symbol": "KMRK",
+      "name": "K-Tech Solutions Company Limited Class A Ordinary Shares",
+      "legalName": "K-TECH SOLUTIONS CO LTD",
+      "business": "Games, Toys & Children's Vehicles (No Dolls & Bicycles)",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.24,
+      "preMarketChangePct": 9.73,
+      "prevClose": 1.1300464777180352,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 9:17 AM ET",
+      "preMarketVolume": 2340,
+      "preMarketDollarVolume": 2901.6,
+      "relVolume": 0.03301307825792525,
+      "avgVolume50": 70881,
+      "sharesOutstanding": 19500000,
+      "marketCap": 24180000,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 60,
+      "bestPriorSpikePct": 41,
       "float": {
-        "shares": 65758417,
+        "shares": 19500000,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
+        "asOf": "2025-03-31"
       },
-      "floatRotation": 0.000058365151947012346,
+      "floatRotation": 0.00012,
       "daysUp": 0,
-      "priorRunPct": -7.031250000000005,
+      "priorRunPct": 0.8620689655172422,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Took on a material financial obligation (debt)",
-        "subject": "Took on a material financial obligation (debt)",
-        "date": "2026-12-04"
+        "kind": "news",
+        "headline": "K-TECH SOLUTIONS (KMRK) Reports Fiscal Year 2026 Results and Strengthens Foundation for Future Growth",
+        "subject": "FDA / clinical",
+        "date": "2026-12-07"
       },
       "leads": [
-        "8-K"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.0%"
+          "detail": "9.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "3,838"
+          "detail": "2,340"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.25"
+          "detail": "$1.24"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "65.8M"
+          "detail": "19.5M"
         }
       ],
       "passed": 1,
@@ -476,17 +407,17 @@
       "legalName": "Linkage Global Inc",
       "business": "Retail-Catalog & Mail-Order Houses",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.65,
-      "preMarketChangePct": 5.1,
-      "prevClose": 1.5699333967649858,
+      "preMarketPrice": 1.68,
+      "preMarketChangePct": 7.01,
+      "prevClose": 1.569946733950098,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 8:57 AM ET",
-      "preMarketVolume": 9028,
-      "preMarketDollarVolume": 14896.199999999999,
-      "relVolume": 0.0016721280626355317,
+      "lastTradeAt": "Dec 7, 2026 9:13 AM ET",
+      "preMarketVolume": 9822,
+      "preMarketDollarVolume": 16500.96,
+      "relVolume": 0.0018191893920254975,
       "avgVolume50": 5399108,
       "sharesOutstanding": 21500000,
-      "marketCap": 35475000,
+      "marketCap": 36120000,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 73,
       "float": {
@@ -494,7 +425,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2024-09-30"
       },
-      "floatRotation": 0.000419906976744186,
+      "floatRotation": 0.00045683720930232556,
       "daysUp": 3,
       "priorRunPct": 14.705882352941169,
       "extended": true,
@@ -512,12 +443,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.1%"
+          "detail": "7.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "9,028"
+          "detail": "9,822"
         },
         {
           "name": "News catalyst",
@@ -527,7 +458,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.65"
+          "detail": "$1.68"
         },
         {
           "name": "Float <10M",
