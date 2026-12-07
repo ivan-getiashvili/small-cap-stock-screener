@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T11:00:37.528Z",
+  "generatedAt": "2026-12-07T11:20:35.078Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-04",
   "universeChecked": 6152,
   "smallCapsInBand": 2984,
-  "investigated": 75,
-  "liveQuotes": 50,
+  "investigated": 81,
+  "liveQuotes": 52,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-04T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 147,
+    "edgarFilings": 165,
     "leads": {
-      "8-K": 46,
-      "PR Newswire": 5,
-      "GlobeNewswire": 0,
+      "8-K": 53,
+      "PR Newswire": 2,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 75,
-    "answered": 75,
+    "requested": 81,
+    "answered": 81,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -126,6 +126,74 @@
       ],
       "passed": 4,
       "quality": "medium"
+    },
+    {
+      "symbol": "STI",
+      "name": "Solidion Technology Inc.",
+      "legalName": "Solidion Technology Inc.",
+      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+      "sector": "Miscellaneous",
+      "preMarketPrice": 3.8583,
+      "preMarketChangePct": 6.58,
+      "prevClose": 3.620097579283167,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 6:20 AM ET",
+      "preMarketVolume": 130399,
+      "preMarketDollarVolume": 503118.4617,
+      "relVolume": 1.1085145451145078,
+      "avgVolume50": 117634,
+      "sharesOutstanding": 9411893,
+      "marketCap": 36313906.7619,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 294,
+      "float": {
+        "shares": 9411893,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 0.013854704893053927,
+      "daysUp": 5,
+      "priorRunPct": 25.448028673835122,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Solidion Technology (NASDAQ: STI) Granted a New US Patent on a Silane-free Silicon Anode Technology for the Space, Drone, AI Data Center and Robotics Industry",
+        "subject": "Patent or licensing",
+        "date": "2026-12-07"
+      },
+      "leads": [
+        "PR Newswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "130,399"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.86"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "9.4M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
     }
   ],
   "alsoRan": [
@@ -135,17 +203,17 @@
       "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.42,
-      "preMarketChangePct": 21.61,
-      "prevClose": 1.9899679302688924,
+      "preMarketPrice": 2.41,
+      "preMarketChangePct": 21.11,
+      "prevClose": 1.989926513087276,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 5:58 AM ET",
-      "preMarketVolume": 18668.098125,
-      "preMarketDollarVolume": 45176.7974625,
-      "relVolume": 0.10575807500127467,
+      "lastTradeAt": "Dec 7, 2026 6:20 AM ET",
+      "preMarketVolume": 24767.098125,
+      "preMarketDollarVolume": 59688.70648125,
+      "relVolume": 0.14030998784819593,
       "avgVolume50": 176517,
       "sharesOutstanding": 28850588,
-      "marketCap": 69818422.96,
+      "marketCap": 69529917.08,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 31,
       "float": {
@@ -153,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.0006470612704670006,
+      "floatRotation": 0.0008584607746989421,
       "daysUp": 2,
       "priorRunPct": 2.9275808936825807,
       "extended": true,
@@ -171,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "21.6%"
+          "detail": "21.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "18,668"
+          "detail": "24,767"
         },
         {
           "name": "News catalyst",
@@ -186,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.42"
+          "detail": "$2.41"
         },
         {
           "name": "Float <10M",
@@ -402,6 +470,74 @@
       "quality": "low"
     },
     {
+      "symbol": "MSS",
+      "name": "Maison Solutions Inc. Class A",
+      "legalName": "Maison Solutions Inc.",
+      "business": "Retail-Grocery Stores",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 1.0291,
+      "preMarketChangePct": 7.09,
+      "prevClose": 0.960967410589224,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 6:05 AM ET",
+      "preMarketVolume": 33520,
+      "preMarketDollarVolume": 34495.43199999999,
+      "relVolume": 0.0077448577679513995,
+      "avgVolume50": 4328033,
+      "sharesOutstanding": 17450476,
+      "marketCap": 17958284.8516,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 17450476,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-08-06"
+      },
+      "floatRotation": 0.0019208645082231567,
+      "daysUp": 0,
+      "priorRunPct": 6.930693069306937,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "33,520"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.03"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "17.5M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
       "symbol": "FBYD",
       "name": "Falcon's Beyond Global Inc. Class A",
       "legalName": "Falcon's Beyond Global, Inc.",
@@ -464,6 +600,74 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "121.4M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "MRKR",
+      "name": "Marker Therapeutics Inc.",
+      "legalName": "Marker Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 1.19,
+      "preMarketChangePct": 5.31,
+      "prevClose": 1.1299971512676859,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 4:00 AM ET",
+      "preMarketVolume": 2.235294,
+      "preMarketDollarVolume": 2.65999986,
+      "relVolume": 0.00003167260361317747,
+      "avgVolume50": 70575,
+      "sharesOutstanding": 16673127,
+      "marketCap": 19841021.13,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 16673127,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 1.3406567346365203e-7,
+      "daysUp": 0,
+      "priorRunPct": 17.999999999999993,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-07"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.19"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "16.7M"
         }
       ],
       "passed": 1,
