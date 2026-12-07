@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T12:40:34.901Z",
+  "generatedAt": "2026-12-07T13:00:35.786Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-04",
   "universeChecked": 6151,
   "smallCapsInBand": 2984,
-  "investigated": 87,
-  "liveQuotes": 64,
+  "investigated": 88,
+  "liveQuotes": 65,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-04T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 190,
+    "edgarFilings": 192,
     "leads": {
-      "8-K": 59,
+      "8-K": 60,
       "PR Newswire": 1,
       "GlobeNewswire": 6,
       "prior-session gainer": 25
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 87,
-    "answered": 87,
+    "requested": 88,
+    "answered": 88,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -61,6 +61,74 @@
   "watchlist": [],
   "alsoRan": [
     {
+      "symbol": "NTHI",
+      "name": "NeOnc Technologies Holdings Inc.",
+      "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.13,
+      "preMarketChangePct": 7.04,
+      "prevClose": 1.9899103139013452,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 8:00 AM ET",
+      "preMarketVolume": 1104744.0324,
+      "preMarketDollarVolume": 2353104.7890119995,
+      "relVolume": 6.258570179642754,
+      "avgVolume50": 176517,
+      "sharesOutstanding": 28850588,
+      "marketCap": 61451752.44,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 31,
+      "float": {
+        "shares": 28850588,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.03829190699336873,
+      "daysUp": 2,
+      "priorRunPct": 2.9275808936825807,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,104,744"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.13"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "28.9M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "CABO",
       "name": "Cable One Inc.",
       "legalName": "Cable One, Inc.",
@@ -70,10 +138,10 @@
       "preMarketChangePct": 5.58,
       "prevClose": 2.150028414472438,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 7:07 AM ET",
-      "preMarketVolume": 4501.2,
-      "preMarketDollarVolume": 10217.724,
-      "relVolume": 0.01808349938934242,
+      "lastTradeAt": "Dec 7, 2026 7:50 AM ET",
+      "preMarketVolume": 4837.2,
+      "preMarketDollarVolume": 10980.444,
+      "relVolume": 0.019433374043838787,
       "avgVolume50": 248912,
       "sharesOutstanding": 5680440,
       "marketCap": 12894598.8,
@@ -84,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-30"
       },
-      "floatRotation": 0.0007924034053700066,
+      "floatRotation": 0.0008515537528782981,
       "daysUp": 0,
       "priorRunPct": 0.24999999999999714,
       "extended": false,
@@ -108,7 +176,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,501"
+          "detail": "4,837"
         },
         {
           "name": "News catalyst",
@@ -130,22 +198,90 @@
       "quality": "low"
     },
     {
+      "symbol": "MSS",
+      "name": "Maison Solutions Inc. Class A",
+      "legalName": "Maison Solutions Inc.",
+      "business": "Retail-Grocery Stores",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 1.06,
+      "preMarketChangePct": 10.3,
+      "prevClose": 0.9610154125113328,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 7:56 AM ET",
+      "preMarketVolume": 43402,
+      "preMarketDollarVolume": 46006.12,
+      "relVolume": 0.010028112077703658,
+      "avgVolume50": 4328033,
+      "sharesOutstanding": 17450476,
+      "marketCap": 18497504.560000002,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 17450476,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-08-06"
+      },
+      "floatRotation": 0.0024871527859755805,
+      "daysUp": 0,
+      "priorRunPct": 6.930693069306937,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "43,402"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.06"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "17.5M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "ELAB",
       "name": "PMGC Holdings Inc.",
       "legalName": "PMGC Holdings Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 1.2786,
-      "preMarketChangePct": 8.36,
-      "prevClose": 1.1799557032115173,
+      "preMarketPrice": 1.28,
+      "preMarketChangePct": 8.47,
+      "prevClose": 1.180049783350235,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 7:39 AM ET",
-      "preMarketVolume": 24730,
-      "preMarketDollarVolume": 31619.778,
-      "relVolume": 0.013827809385353034,
+      "lastTradeAt": "Dec 7, 2026 8:00 AM ET",
+      "preMarketVolume": 24965,
+      "preMarketDollarVolume": 31955.2,
+      "relVolume": 0.013959209919342437,
       "avgVolume50": 1788425,
       "sharesOutstanding": 1168935,
-      "marketCap": 1494600.291,
+      "marketCap": 1496236.8,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 249,
       "float": {
@@ -153,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-11"
       },
-      "floatRotation": 0.021156009530042305,
+      "floatRotation": 0.021357047226749134,
       "daysUp": 0,
       "priorRunPct": 7.327586206896568,
       "extended": false,
@@ -171,12 +307,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.4%"
+          "detail": "8.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "24,730"
+          "detail": "24,965"
         },
         {
           "name": "News catalyst",
@@ -192,6 +328,74 @@
           "name": "Float <10M",
           "ok": true,
           "detail": "1.2M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "BFRG",
+      "name": "Bullfrog AI Holdings Inc.",
+      "legalName": "BullFrog AI Holdings, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.5921,
+      "preMarketChangePct": 7.56,
+      "prevClose": 2.4099107474897727,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 7:59 AM ET",
+      "preMarketVolume": 2549,
+      "preMarketDollarVolume": 6607.2629,
+      "relVolume": 0.020405059237912263,
+      "avgVolume50": 124920,
+      "sharesOutstanding": 18693280,
+      "marketCap": 48454851.088,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 107,
+      "float": {
+        "shares": 18693280,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.00013635916222300205,
+      "daysUp": 0,
+      "priorRunPct": 719.5050946142647,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Changed the rights of shareholders",
+        "subject": "Changed the rights of shareholders",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,549"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.59"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "18.7M"
         }
       ],
       "passed": 2,
@@ -334,142 +538,6 @@
       "quality": "low"
     },
     {
-      "symbol": "BFRG",
-      "name": "Bullfrog AI Holdings Inc.",
-      "legalName": "BullFrog AI Holdings, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.5419,
-      "preMarketChangePct": 5.47,
-      "prevClose": 2.410069213994501,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 7:36 AM ET",
-      "preMarketVolume": 2436,
-      "preMarketDollarVolume": 6192.0684,
-      "relVolume": 0.019500480307396734,
-      "avgVolume50": 124920,
-      "sharesOutstanding": 18693280,
-      "marketCap": 47516448.432000004,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 107,
-      "float": {
-        "shares": 18693280,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.00013031420917035427,
-      "daysUp": 0,
-      "priorRunPct": 719.5050946142647,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Changed the rights of shareholders",
-        "subject": "Changed the rights of shareholders",
-        "date": "2026-12-04"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,436"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.54"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "18.7M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ADCT",
-      "name": "ADC Therapeutics SA Common Shares",
-      "legalName": "ADC Therapeutics SA",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.81,
-      "preMarketChangePct": 7.74,
-      "prevClose": 1.6799702988676446,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 7:36 AM ET",
-      "preMarketVolume": 10959.683122,
-      "preMarketDollarVolume": 19837.02645082,
-      "relVolume": 0.008042316666568825,
-      "avgVolume50": 1362752,
-      "sharesOutstanding": 127667695,
-      "marketCap": 231078527.95000002,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 14,
-      "float": {
-        "shares": 127667695,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-08-03"
-      },
-      "floatRotation": 0.00008584539042551054,
-      "daysUp": 3,
-      "priorRunPct": 21.631205673758878,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "ADC Therapeutics' Licensing Partner, Tanabe Pharma, Receives Acceptance of ZYNLONTA Application for Relapsed or Refractory DLBCL in Japan",
-        "subject": "Patent or licensing",
-        "date": "2026-12-07"
-      },
-      "leads": [
-        "PR Newswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "10,960"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.81"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "127.7M"
-        }
-      ],
-      "passed": 1,
-      "quality": "low"
-    },
-    {
       "symbol": "VRCA",
       "name": "Verrica Pharmaceuticals Inc.",
       "legalName": "Verrica Pharmaceuticals Inc.",
@@ -600,74 +668,6 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "65.8M"
-        }
-      ],
-      "passed": 1,
-      "quality": "low"
-    },
-    {
-      "symbol": "MSS",
-      "name": "Maison Solutions Inc. Class A",
-      "legalName": "Maison Solutions Inc.",
-      "business": "Retail-Grocery Stores",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 1.02,
-      "preMarketChangePct": 6.14,
-      "prevClose": 0.9609949123798758,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 7:39 AM ET",
-      "preMarketVolume": 41265,
-      "preMarketDollarVolume": 42090.3,
-      "relVolume": 0.009534354289812485,
-      "avgVolume50": 4328033,
-      "sharesOutstanding": 17450476,
-      "marketCap": 17799485.52,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 20,
-      "float": {
-        "shares": 17450476,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2024-08-06"
-      },
-      "floatRotation": 0.0023646919430736447,
-      "daysUp": 0,
-      "priorRunPct": 6.930693069306937,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-04"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "41,265"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.02"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "17.5M"
         }
       ],
       "passed": 1,
