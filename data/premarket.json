@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T11:20:35.078Z",
+  "generatedAt": "2026-12-07T11:40:33.383Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-04",
   "universeChecked": 6152,
   "smallCapsInBand": 2984,
-  "investigated": 81,
-  "liveQuotes": 52,
+  "investigated": 82,
+  "liveQuotes": 54,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-04T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 165,
+    "edgarFilings": 166,
     "leads": {
       "8-K": 53,
-      "PR Newswire": 2,
-      "GlobeNewswire": 2,
+      "PR Newswire": 1,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 81,
-    "answered": 81,
+    "requested": 82,
+    "answered": 82,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,7 +57,76 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
+  "shortlist": [
+    {
+      "symbol": "POAS",
+      "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares",
+      "legalName": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
+      "business": "Industrial Instruments For Measurement, Display, and Control",
+      "sector": "Industrials",
+      "preMarketPrice": 2.1396,
+      "preMarketChangePct": 46.55,
+      "prevClose": 1.4599795291709314,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 6:40 AM ET",
+      "preMarketVolume": 849848.227763,
+      "preMarketDollarVolume": 1818335.268121715,
+      "relVolume": 3.019320807769922,
+      "avgVolume50": 281470,
+      "sharesOutstanding": 2104800,
+      "marketCap": 4503430.08,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 33,
+      "float": {
+        "shares": 2104800,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-07"
+      },
+      "floatRotation": 0.4037667368695363,
+      "daysUp": 0,
+      "priorRunPct": -37.2,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons, Advancing Its Southeast Asia Growth Strategy",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-07"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "46.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "849,848"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.14"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.1M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
   "watchlist": [
     {
       "symbol": "ARAI",
@@ -126,74 +195,6 @@
       ],
       "passed": 4,
       "quality": "medium"
-    },
-    {
-      "symbol": "STI",
-      "name": "Solidion Technology Inc.",
-      "legalName": "Solidion Technology Inc.",
-      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-      "sector": "Miscellaneous",
-      "preMarketPrice": 3.8583,
-      "preMarketChangePct": 6.58,
-      "prevClose": 3.620097579283167,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 6:20 AM ET",
-      "preMarketVolume": 130399,
-      "preMarketDollarVolume": 503118.4617,
-      "relVolume": 1.1085145451145078,
-      "avgVolume50": 117634,
-      "sharesOutstanding": 9411893,
-      "marketCap": 36313906.7619,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 294,
-      "float": {
-        "shares": 9411893,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.013854704893053927,
-      "daysUp": 5,
-      "priorRunPct": 25.448028673835122,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Solidion Technology (NASDAQ: STI) Granted a New US Patent on a Silane-free Silicon Anode Technology for the Space, Drone, AI Data Center and Robotics Industry",
-        "subject": "Patent or licensing",
-        "date": "2026-12-07"
-      },
-      "leads": [
-        "PR Newswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "130,399"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.86"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "9.4M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
     }
   ],
   "alsoRan": [
@@ -203,17 +204,17 @@
       "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.41,
-      "preMarketChangePct": 21.11,
-      "prevClose": 1.989926513087276,
+      "preMarketPrice": 2.38,
+      "preMarketChangePct": 19.6,
+      "prevClose": 1.9899665551839465,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 6:20 AM ET",
-      "preMarketVolume": 24767.098125,
-      "preMarketDollarVolume": 59688.70648125,
-      "relVolume": 0.14030998784819593,
+      "lastTradeAt": "Dec 7, 2026 6:40 AM ET",
+      "preMarketVolume": 25373.098125,
+      "preMarketDollarVolume": 60387.9735375,
+      "relVolume": 0.1437430849436598,
       "avgVolume50": 176517,
       "sharesOutstanding": 28850588,
-      "marketCap": 69529917.08,
+      "marketCap": 68664399.44,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 31,
       "float": {
@@ -221,7 +222,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.0008584607746989421,
+      "floatRotation": 0.0008794655459015254,
       "daysUp": 2,
       "priorRunPct": 2.9275808936825807,
       "extended": true,
@@ -239,12 +240,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "21.1%"
+          "detail": "19.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "24,767"
+          "detail": "25,373"
         },
         {
           "name": "News catalyst",
@@ -254,7 +255,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.41"
+          "detail": "$2.38"
         },
         {
           "name": "Float <10M",
@@ -263,74 +264,6 @@
         }
       ],
       "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "NXL",
-      "name": "Nexalin Technology Inc.",
-      "legalName": "Nexalin Technology, Inc.",
-      "business": "Electromedical & Electrotherapeutic Apparatus",
-      "sector": "Health Care",
-      "preMarketPrice": 1.46,
-      "preMarketChangePct": 8.15,
-      "prevClose": 1.3499768839574666,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 4:41 AM ET",
-      "preMarketVolume": 12,
-      "preMarketDollarVolume": 17.52,
-      "relVolume": 0.00006273525721455458,
-      "avgVolume50": 191280,
-      "sharesOutstanding": 1236560,
-      "marketCap": 1805377.5999999999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 98,
-      "float": {
-        "shares": 1236560,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
-      },
-      "floatRotation": 0.000009704341075240991,
-      "daysUp": 1,
-      "priorRunPct": 7.8651685393258415,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-04"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "12"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.46"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "1.2M"
-        }
-      ],
-      "passed": 2,
       "quality": "low"
     },
     {
@@ -606,6 +539,74 @@
       "quality": "low"
     },
     {
+      "symbol": "SPWR",
+      "name": "SunPower Inc.",
+      "legalName": "SunPower Inc.",
+      "business": "Construction - Special Trade Contractors",
+      "sector": "Technology",
+      "preMarketPrice": 3.8,
+      "preMarketChangePct": 5.56,
+      "prevClose": 3.5998484274346336,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 6:29 AM ET",
+      "preMarketVolume": 41637.824733,
+      "preMarketDollarVolume": 158223.7339854,
+      "relVolume": 0.0037366531275912942,
+      "avgVolume50": 11143080,
+      "sharesOutstanding": 208796937,
+      "marketCap": 793428360.5999999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 58,
+      "float": {
+        "shares": 208796937,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-08-21"
+      },
+      "floatRotation": 0.0001994177947782826,
+      "daysUp": 3,
+      "priorRunPct": 19.230769230769244,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "41,638"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.80"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "208.8M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
       "symbol": "MRKR",
       "name": "Marker Therapeutics Inc.",
       "legalName": "Marker Therapeutics, Inc.",
@@ -635,9 +636,9 @@
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
+        "kind": "news",
+        "headline": "Marker Therapeutics, Inc. Files Prospectus Supplement for At-The-Market Offering Program",
+        "subject": "Share offering (dilution)",
         "date": "2026-12-07"
       },
       "leads": [
@@ -657,7 +658,7 @@
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
