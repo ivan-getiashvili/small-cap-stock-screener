@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-06T11:00:35.642Z",
-  "marketStatus": "Market Closed",
+  "generatedAt": "2026-12-07T11:00:37.528Z",
+  "marketStatus": "Pre Market",
   "prevSession": "2026-12-04",
-  "universeChecked": 6150,
-  "smallCapsInBand": 2973,
-  "investigated": 72,
-  "liveQuotes": 0,
-  "feedIsLive": false,
+  "universeChecked": 6152,
+  "smallCapsInBand": 2984,
+  "investigated": 75,
+  "liveQuotes": 50,
+  "feedIsLive": true,
   "discovery": {
     "since": "2026-12-04T20:30:00.000Z",
     "edgarOk": true,
     "edgarFilings": 147,
     "leads": {
       "8-K": 46,
-      "PR Newswire": 2,
+      "PR Newswire": 5,
       "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
@@ -30,20 +30,20 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 15
+        "inWindow": 20
       },
       {
         "name": "GlobeNewswire",
         "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
-        "ok": false,
-        "items": 0,
-        "inWindow": 0
+        "ok": true,
+        "items": 20,
+        "inWindow": 20
       }
     ]
   },
   "fetch": {
-    "requested": 72,
-    "answered": 72,
+    "requested": 75,
+    "answered": 75,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,7 +58,484 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [],
-  "alsoRan": [],
-  "frozenAfterPreMarket": true
+  "watchlist": [
+    {
+      "symbol": "ARAI",
+      "name": "Arrive AI Inc.",
+      "legalName": "Arrive AI Inc.",
+      "business": "Services-To Dwellings & Other Buildings",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2,
+      "preMarketChangePct": 13.64,
+      "prevClose": 1.7599436818021823,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 4:00 AM ET",
+      "preMarketVolume": 4,
+      "preMarketDollarVolume": 8,
+      "relVolume": 0.000008505317950048267,
+      "avgVolume50": 470294,
+      "sharesOutstanding": 1432782,
+      "marketCap": 2865564,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 86,
+      "float": {
+        "shares": 1432782,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.0000027917715325848595,
+      "daysUp": 1,
+      "priorRunPct": 25.925925925925924,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Shareholder vote results",
+        "subject": "Shareholder vote results",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "4"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.00"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.4M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "NTHI",
+      "name": "NeOnc Technologies Holdings Inc.",
+      "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.42,
+      "preMarketChangePct": 21.61,
+      "prevClose": 1.9899679302688924,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 5:58 AM ET",
+      "preMarketVolume": 18668.098125,
+      "preMarketDollarVolume": 45176.7974625,
+      "relVolume": 0.10575807500127467,
+      "avgVolume50": 176517,
+      "sharesOutstanding": 28850588,
+      "marketCap": 69818422.96,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 31,
+      "float": {
+        "shares": 28850588,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.0006470612704670006,
+      "daysUp": 2,
+      "priorRunPct": 2.9275808936825807,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "21.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "18,668"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.42"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "28.9M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "NXL",
+      "name": "Nexalin Technology Inc.",
+      "legalName": "Nexalin Technology, Inc.",
+      "business": "Electromedical & Electrotherapeutic Apparatus",
+      "sector": "Health Care",
+      "preMarketPrice": 1.46,
+      "preMarketChangePct": 8.15,
+      "prevClose": 1.3499768839574666,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 4:41 AM ET",
+      "preMarketVolume": 12,
+      "preMarketDollarVolume": 17.52,
+      "relVolume": 0.00006273525721455458,
+      "avgVolume50": 191280,
+      "sharesOutstanding": 1236560,
+      "marketCap": 1805377.5999999999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 98,
+      "float": {
+        "shares": 1236560,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-10"
+      },
+      "floatRotation": 0.000009704341075240991,
+      "daysUp": 1,
+      "priorRunPct": 7.8651685393258415,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "12"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.46"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.2M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "BFRG",
+      "name": "Bullfrog AI Holdings Inc.",
+      "legalName": "BullFrog AI Holdings, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.59,
+      "preMarketChangePct": 7.47,
+      "prevClose": 2.4099748767097795,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 5:31 AM ET",
+      "preMarketVolume": 2094,
+      "preMarketDollarVolume": 5423.46,
+      "relVolume": 0.01676272814601345,
+      "avgVolume50": 124920,
+      "sharesOutstanding": 18693280,
+      "marketCap": 48415595.199999996,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 107,
+      "float": {
+        "shares": 18693280,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.00011201886453313704,
+      "daysUp": 0,
+      "priorRunPct": 719.5050946142647,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Changed the rights of shareholders",
+        "subject": "Changed the rights of shareholders",
+        "date": "2026-12-04"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,094"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.59"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "18.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "EXOD",
+      "name": "Exodus Movement Inc. Class A",
+      "legalName": "Exodus Movement, Inc.",
+      "business": "Finance Services",
+      "sector": "Finance",
+      "preMarketPrice": 3.58,
+      "preMarketChangePct": 7.19,
+      "prevClose": 3.3398637932642967,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 5:03 AM ET",
+      "preMarketVolume": 21.308422,
+      "preMarketDollarVolume": 76.28415076,
+      "relVolume": 0.0002616552918206712,
+      "avgVolume50": 81437,
+      "sharesOutstanding": 9300739,
+      "marketCap": 33296645.62,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 26,
+      "float": {
+        "shares": 9300739,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-04-30"
+      },
+      "floatRotation": 0.0000022910461200986287,
+      "daysUp": 0,
+      "priorRunPct": 3.988603988603993,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "21"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.58"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "9.3M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "FBYD",
+      "name": "Falcon's Beyond Global Inc. Class A",
+      "legalName": "Falcon's Beyond Global, Inc.",
+      "business": "Services-Miscellaneous Amusement & Recreation",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 5.7988,
+      "preMarketChangePct": 6.4,
+      "prevClose": 5.449999999999999,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 4:09 AM ET",
+      "preMarketVolume": 59.344898,
+      "preMarketDollarVolume": 344.1291945224,
+      "relVolume": 0.00048166041441777795,
+      "avgVolume50": 123209,
+      "sharesOutstanding": 121396493.01470587,
+      "marketCap": 703953983.6936764,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 37,
+      "float": {
+        "shares": 121396493.01470587,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-07"
+      },
+      "floatRotation": 4.88851831929041e-7,
+      "daysUp": 3,
+      "priorRunPct": 4.00943396226415,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "59"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.80"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "121.4M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "CTY",
+      "name": "City Therapeutics Inc.",
+      "legalName": "CITY THERAPEUTICS, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 32.02,
+      "preMarketChangePct": 7.05,
+      "prevClose": 29.911256422232604,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 7, 2026 5:12 AM ET",
+      "preMarketVolume": 2,
+      "preMarketDollarVolume": 64.04,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 53634670,
+      "marketCap": 1717382133.4,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 53634670,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 3.728931305068158e-8,
+      "daysUp": 0,
+      "priorRunPct": 20.098765432098766,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$32.02"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "53.6M"
+        }
+      ],
+      "passed": 0,
+      "quality": "low"
+    }
+  ]
 }
