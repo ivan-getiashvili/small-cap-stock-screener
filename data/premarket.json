@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-08T11:40:37.619Z",
+  "generatedAt": "2026-12-08T12:00:38.738Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-07",
-  "universeChecked": 6153,
-  "smallCapsInBand": 2974,
-  "investigated": 77,
-  "liveQuotes": 43,
+  "universeChecked": 6151,
+  "smallCapsInBand": 2971,
+  "investigated": 76,
+  "liveQuotes": 45,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-07T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 130,
+    "edgarFilings": 140,
     "leads": {
-      "8-K": 47,
+      "8-K": 50,
       "PR Newswire": 1,
-      "GlobeNewswire": 4,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 77,
-    "answered": 77,
+    "requested": 76,
+    "answered": 76,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,55 +57,56 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
+  "shortlist": [],
+  "watchlist": [
     {
-      "symbol": "CRE",
-      "name": "Cre8 Enterprise Limited Class A Ordinary Shares",
-      "legalName": "Cre8 Enterprise Ltd",
-      "business": "Commercial Printing",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.9051,
-      "preMarketChangePct": 68.32,
-      "prevClose": 2.320045152091255,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 8, 2026 6:40 AM ET",
-      "preMarketVolume": 4733963.006105,
-      "preMarketDollarVolume": 18486598.935140636,
-      "relVolume": 2.9070414978841805,
-      "avgVolume50": 1628447,
-      "sharesOutstanding": 2013985.0639213535,
-      "marketCap": 7864813.073119278,
+      "symbol": "USNA",
+      "name": "USANA Health Sciences Inc.",
+      "legalName": "USANA HEALTH SCIENCES INC",
+      "business": "Medicinal Chemicals & Botanical Products",
+      "sector": "Health Care",
+      "preMarketPrice": 18.1,
+      "preMarketChangePct": 19.471947194719476,
+      "prevClose": 15.15,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 7:00 AM ET",
+      "preMarketVolume": 55490.077958,
+      "preMarketDollarVolume": 1004370.4110398002,
+      "relVolume": 0.3030886594968375,
+      "avgVolume50": 183082,
+      "sharesOutstanding": 18488751,
+      "marketCap": 334646393.1,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 165,
+      "bestPriorSpikePct": 8,
       "float": {
-        "shares": 2013985.0639213535,
+        "shares": 18488751,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-08"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 2.3505452403344447,
-      "daysUp": 0,
-      "priorRunPct": 1.286324786324787,
-      "extended": false,
+      "floatRotation": 0.0030012886191176464,
+      "daysUp": 3,
+      "priorRunPct": 16.89814814814814,
+      "extended": true,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Cre8 Enterprise Limited Announces Its First Half 2026 Unaudited Financial Results with Net Income More Than Double to HK$18.3 million",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-08"
+        "headline": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
+        "subject": null,
+        "date": "2026-12-07"
       },
       "leads": [
-        "GlobeNewswire"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "68.3%"
+          "detail": "19.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "4,733,963"
+          "detail": "55,490"
         },
         {
           "name": "News catalyst",
@@ -115,36 +116,34 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.91"
+          "detail": "$18.10"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "2.0M"
+          "ok": false,
+          "detail": "18.5M"
         }
       ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
-  "watchlist": [
+      "passed": 4,
+      "quality": "medium"
+    },
     {
       "symbol": "BKV",
       "name": "BKV Corporation",
       "legalName": "BKV Corp",
       "business": "Crude Petroleum & Natural Gas",
       "sector": "Energy",
-      "preMarketPrice": 13.46,
-      "preMarketChangePct": 17.658371139607873,
+      "preMarketPrice": 13.4667,
+      "preMarketChangePct": 17.716938085123118,
       "prevClose": 11.4399,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 6:39 AM ET",
-      "preMarketVolume": 74255.748982,
-      "preMarketDollarVolume": 999482.3812977201,
-      "relVolume": 0.053742931800614326,
+      "lastTradeAt": "Dec 8, 2026 7:00 AM ET",
+      "preMarketVolume": 95303.032376,
+      "preMarketDollarVolume": 1283417.346097879,
+      "relVolume": 0.0689759976781956,
       "avgVolume50": 1381684,
       "sharesOutstanding": 107991704,
-      "marketCap": 1453568335.8400002,
+      "marketCap": 1454291880.2568,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 13,
       "float": {
@@ -152,7 +151,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-30"
       },
-      "floatRotation": 0.000687606049646184,
+      "floatRotation": 0.0008825032742885509,
       "daysUp": 0,
       "priorRunPct": -36.72621681415929,
       "extended": false,
@@ -175,7 +174,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "74,256"
+          "detail": "95,303"
         },
         {
           "name": "News catalyst",
@@ -185,7 +184,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$13.46"
+          "detail": "$13.47"
         },
         {
           "name": "Float <10M",
@@ -204,17 +203,17 @@
       "legalName": "Top Wealth Group Holding Ltd",
       "business": "Miscellaneous Food Preparations & Kindred Products",
       "sector": "Consumer Staples",
-      "preMarketPrice": 2.9093,
-      "preMarketChangePct": 31.642533936651585,
+      "preMarketPrice": 2.8,
+      "preMarketChangePct": 26.696832579185514,
       "prevClose": 2.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 6:40 AM ET",
-      "preMarketVolume": 3962076.375621,
-      "preMarketDollarVolume": 11526868.799594175,
-      "relVolume": 1.8867991729202391,
+      "lastTradeAt": "Dec 8, 2026 7:00 AM ET",
+      "preMarketVolume": 4103139.395138,
+      "preMarketDollarVolume": 11488790.3063864,
+      "relVolume": 1.9539754621487857,
       "avgVolume50": 2099893,
       "sharesOutstanding": 56000000,
-      "marketCap": 162920800,
+      "marketCap": 156800000,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 266,
       "float": {
@@ -222,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2024-12-31"
       },
-      "floatRotation": 0.07075136385037499,
+      "floatRotation": 0.07327034634175,
       "daysUp": 1,
       "priorRunPct": 76.8,
       "extended": true,
@@ -240,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "31.6%"
+          "detail": "26.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,962,076"
+          "detail": "4,103,139"
         },
         {
           "name": "News catalyst",
@@ -255,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.91"
+          "detail": "$2.80"
         },
         {
           "name": "Float <10M",
@@ -267,90 +266,22 @@
       "quality": "low"
     },
     {
-      "symbol": "USNA",
-      "name": "USANA Health Sciences Inc.",
-      "legalName": "USANA HEALTH SCIENCES INC",
-      "business": "Medicinal Chemicals & Botanical Products",
-      "sector": "Health Care",
-      "preMarketPrice": 18.232,
-      "preMarketChangePct": 20.343234323432334,
-      "prevClose": 15.15,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 6:39 AM ET",
-      "preMarketVolume": 49615.077958,
-      "preMarketDollarVolume": 904582.101330256,
-      "relVolume": 0.2709992132377842,
-      "avgVolume50": 183082,
-      "sharesOutstanding": 18488751,
-      "marketCap": 337086908.232,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 8,
-      "float": {
-        "shares": 18488751,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.002683527835817574,
-      "daysUp": 3,
-      "priorRunPct": 16.89814814814814,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
-        "subject": null,
-        "date": "2026-12-07"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "20.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "49,615"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$18.23"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "18.5M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
       "symbol": "JLHL",
       "name": "Julong Holding Limited Class A Ordinary Shares",
       "legalName": "Julong Holding Ltd",
       "business": "Services-Engineering Services",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 10.9997,
-      "preMarketChangePct": 16.275898520084564,
+      "preMarketPrice": 10.74,
+      "preMarketChangePct": 13.530655391120499,
       "prevClose": 9.46,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 6:40 AM ET",
-      "preMarketVolume": 728459.66414,
-      "preMarketDollarVolume": 8012837.767640758,
-      "relVolume": 0.20097579056418147,
+      "lastTradeAt": "Dec 8, 2026 7:00 AM ET",
+      "preMarketVolume": 751751.66414,
+      "preMarketDollarVolume": 8073812.8728636,
+      "relVolume": 0.20740185413950285,
       "avgVolume50": 3624614,
       "sharesOutstanding": 21448632,
-      "marketCap": 235928517.4104,
+      "marketCap": 230358307.68,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 73,
       "float": {
@@ -358,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-09-30"
       },
-      "floatRotation": 0.03396298953425095,
+      "floatRotation": 0.035048932917493295,
       "daysUp": 1,
       "priorRunPct": 69.53405017921148,
       "extended": true,
@@ -376,12 +307,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "16.3%"
+          "detail": "13.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "728,460"
+          "detail": "751,752"
         },
         {
           "name": "News catalyst",
@@ -391,7 +322,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$11.00"
+          "detail": "$10.74"
         },
         {
           "name": "Float <10M",
@@ -403,22 +334,90 @@
       "quality": "low"
     },
     {
+      "symbol": "DBI",
+      "name": "Designer Brands Inc. Class A",
+      "legalName": "Designer Brands Inc.",
+      "business": "Retail-Shoe Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 4.53,
+      "preMarketChangePct": 10.218978102189778,
+      "prevClose": 4.11,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 6:55 AM ET",
+      "preMarketVolume": 10084.821266,
+      "preMarketDollarVolume": 45684.24033498001,
+      "relVolume": 0.019177111927100966,
+      "avgVolume50": 525878,
+      "sharesOutstanding": 51123403.89294404,
+      "marketCap": 231589019.6350365,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 48,
+      "float": {
+        "shares": 51123403.89294404,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-08"
+      },
+      "floatRotation": 0.00019726427620348437,
+      "daysUp": 0,
+      "priorRunPct": -31.098072087175183,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Cash Dividend On The Way From Designer Brands (DBI)",
+        "subject": null,
+        "date": "2026-12-07"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "10,085"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.53"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "51.1M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "CHGA",
       "name": "Change Agents Corporation",
       "legalName": "Change Agents Corporation.",
       "business": "Services-Computer Programming Services",
       "sector": "Technology",
-      "preMarketPrice": 1.21,
-      "preMarketChangePct": 5.10771369006254,
+      "preMarketPrice": 1.24,
+      "preMarketChangePct": 7.713690062543432,
       "prevClose": 1.1512,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 6:38 AM ET",
-      "preMarketVolume": 2114557.510497,
-      "preMarketDollarVolume": 2558614.58770137,
+      "lastTradeAt": "Dec 8, 2026 7:00 AM ET",
+      "preMarketVolume": 2156046.510497,
+      "preMarketDollarVolume": 2673497.67301628,
       "relVolume": null,
       "avgVolume50": null,
       "sharesOutstanding": 1647385,
-      "marketCap": 1993335.8499999999,
+      "marketCap": 2042757.4,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": null,
       "float": {
@@ -426,7 +425,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 1.283584292983729,
+      "floatRotation": 1.3087690555012945,
       "daysUp": 1,
       "priorRunPct": 55.630661078815734,
       "extended": true,
@@ -444,12 +443,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.1%"
+          "detail": "7.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,114,558"
+          "detail": "2,156,047"
         },
         {
           "name": "News catalyst",
@@ -459,7 +458,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.21"
+          "detail": "$1.24"
         },
         {
           "name": "Float <10M",
@@ -468,74 +467,6 @@
         }
       ],
       "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "NA",
-      "name": "Nano Labs Ltd Class A Ordinary Shares",
-      "legalName": "Nano Labs Ltd",
-      "business": "Semiconductors & Related Devices",
-      "sector": "Technology",
-      "preMarketPrice": 1.2945,
-      "preMarketChangePct": 9.7,
-      "prevClose": 1.1800364630811304,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 8, 2026 6:38 AM ET",
-      "preMarketVolume": 3035,
-      "preMarketDollarVolume": 3928.8075,
-      "relVolume": 0.009648735173216256,
-      "avgVolume50": 314549,
-      "sharesOutstanding": 23214089.777777776,
-      "marketCap": 30050639.21733333,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 24,
-      "float": {
-        "shares": 23214089.777777776,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-08"
-      },
-      "floatRotation": 0.00013073956502508764,
-      "daysUp": 0,
-      "priorRunPct": -10.714285714285715,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Nano Labs Ltd Announces BNB Treasury Adjustment to Expand Funding for Share Repurchases",
-        "subject": null,
-        "date": "2026-12-08"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "3,035"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.29"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "23.2M"
-        }
-      ],
-      "passed": 1,
       "quality": "low"
     }
   ]
