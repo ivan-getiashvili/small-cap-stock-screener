@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T14:20:35.317Z",
-  "marketStatus": "PRE_MID_GT",
-  "prevSession": "2026-12-04",
+  "generatedAt": "2026-12-08T11:00:36.587Z",
+  "marketStatus": "Pre Market",
+  "prevSession": "2026-12-07",
   "universeChecked": 6151,
-  "smallCapsInBand": 2984,
-  "investigated": 111,
-  "liveQuotes": 85,
+  "smallCapsInBand": 2964,
+  "investigated": 64,
+  "liveQuotes": 28,
   "feedIsLive": true,
   "discovery": {
-    "since": "2026-12-04T20:30:00.000Z",
+    "since": "2026-12-07T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 230,
+    "edgarFilings": 107,
     "leads": {
-      "8-K": 81,
-      "PR Newswire": 1,
-      "GlobeNewswire": 6,
+      "8-K": 39,
+      "PR Newswire": 0,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 111,
-    "answered": 111,
+    "requested": 64,
+    "answered": 64,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,178 +58,41 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [
-    {
-      "symbol": "NTHI",
-      "name": "NeOnc Technologies Holdings Inc.",
-      "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.3474,
-      "preMarketChangePct": 17.96,
-      "prevClose": 1.9899966090200067,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 9:20 AM ET",
-      "preMarketVolume": 1261650.6924,
-      "preMarketDollarVolume": 2961598.83533976,
-      "relVolume": 7.147474137901733,
-      "avgVolume50": 176517,
-      "sharesOutstanding": 28850588,
-      "marketCap": 67723870.2712,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 31,
-      "float": {
-        "shares": 28850588,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
-      },
-      "floatRotation": 0.043730501867067666,
-      "daysUp": 2,
-      "priorRunPct": 2.9275808936825807,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement)",
-        "subject": "Regulation FD disclosure (company announcement)",
-        "date": "2026-12-04"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "18.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,261,651"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.35"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "28.9M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
+  "watchlist": [],
   "alsoRan": [
     {
-      "symbol": "BHFAL",
-      "name": "Brighthouse Financial Inc. 6.25% Junior Subordinated Debentures due 2058",
-      "legalName": "Brighthouse Financial, Inc.",
-      "business": "Life Insurance",
-      "sector": "Finance",
-      "preMarketPrice": 14.84,
-      "preMarketChangePct": 5.999999999999999,
-      "prevClose": 14,
+      "symbol": "USNA",
+      "name": "USANA Health Sciences Inc.",
+      "legalName": "USANA HEALTH SCIENCES INC",
+      "business": "Medicinal Chemicals & Botanical Products",
+      "sector": "Health Care",
+      "preMarketPrice": 18,
+      "preMarketChangePct": 18.81188118811881,
+      "prevClose": 15.15,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 7, 2026 9:20 AM ET",
-      "preMarketVolume": 1361,
-      "preMarketDollarVolume": 20197.24,
-      "relVolume": 0.05075706720369956,
-      "avgVolume50": 26814,
-      "sharesOutstanding": 57512254,
-      "marketCap": 853481849.36,
+      "lastTradeAt": "Dec 8, 2026 6:00 AM ET",
+      "preMarketVolume": 44955.077958,
+      "preMarketDollarVolume": 809191.403244,
+      "relVolume": 0.24554613756677338,
+      "avgVolume50": 183082,
+      "sharesOutstanding": 18488751,
+      "marketCap": 332797518,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 5,
+      "bestPriorSpikePct": 8,
       "float": {
-        "shares": 57512254,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.00002366452199908562,
-      "daysUp": 0,
-      "priorRunPct": -3.5148173673328724,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Terminated a material agreement · Regulation FD disclosure (company announcement)",
-        "subject": "Terminated a material agreement · Regulation FD disclosure (company announcement)",
-        "date": "2026-12-07"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,361"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$14.84"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "57.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "RGTIW",
-      "name": "Rigetti Computing Inc. Warrants",
-      "legalName": "Rigetti Computing, Inc.",
-      "business": "Services-Computer Programming Services",
-      "sector": "Technology",
-      "preMarketPrice": 2.0418,
-      "preMarketChangePct": 5.25,
-      "prevClose": 1.9399524940617576,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 9:16 AM ET",
-      "preMarketVolume": 11721,
-      "preMarketDollarVolume": 23931.9378,
-      "relVolume": 0.15701062276459793,
-      "avgVolume50": 74651,
-      "sharesOutstanding": 342783018,
-      "marketCap": 699894366.1523999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 44,
-      "float": {
-        "shares": 342783018,
+        "shares": 18488751,
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.0000341936425800417,
-      "daysUp": 5,
-      "priorRunPct": 142.5742574257426,
+      "floatRotation": 0.0024314826868510483,
+      "daysUp": 3,
+      "priorRunPct": 16.89814814814814,
       "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "kind": "news",
+        "headline": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
+        "subject": null,
         "date": "2026-12-07"
       },
       "leads": [
@@ -238,81 +101,81 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.3%"
+          "ok": true,
+          "detail": "18.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,721"
+          "detail": "44,955"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.04"
+          "detail": "$18.00"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "342.8M"
+          "detail": "18.5M"
         }
       ],
-      "passed": 2,
+      "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "KMRK",
-      "name": "K-Tech Solutions Company Limited Class A Ordinary Shares",
-      "legalName": "K-TECH SOLUTIONS CO LTD",
-      "business": "Games, Toys & Children's Vehicles (No Dolls & Bicycles)",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.24,
-      "preMarketChangePct": 9.73,
-      "prevClose": 1.1300464777180352,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 9:17 AM ET",
-      "preMarketVolume": 2340,
-      "preMarketDollarVolume": 2901.6,
-      "relVolume": 0.03301307825792525,
-      "avgVolume50": 70881,
-      "sharesOutstanding": 19500000,
-      "marketCap": 24180000,
+      "symbol": "PHUN",
+      "name": "Phunware Inc.",
+      "legalName": "Phunware, Inc.",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 1.6,
+      "preMarketChangePct": 9.58904109589042,
+      "prevClose": 1.46,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 5:59 AM ET",
+      "preMarketVolume": 18580,
+      "preMarketDollarVolume": 29728,
+      "relVolume": 0.19916816739559215,
+      "avgVolume50": 93288,
+      "sharesOutstanding": 20676345,
+      "marketCap": 33082152,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 41,
+      "bestPriorSpikePct": 12,
       "float": {
-        "shares": 19500000,
+        "shares": 20676345,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-03-31"
+        "asOf": "2026-11-09"
       },
-      "floatRotation": 0.00012,
+      "floatRotation": 0.0008986114325331677,
       "daysUp": 0,
-      "priorRunPct": 0.8620689655172422,
+      "priorRunPct": -3.947368421052635,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "K-TECH SOLUTIONS (KMRK) Reports Fiscal Year 2026 Results and Strengthens Foundation for Future Growth",
-        "subject": "FDA / clinical",
+        "headline": "Phunware, Inc. Reports Final Arbitration Award",
+        "subject": "Contract or partnership",
         "date": "2026-12-07"
       },
       "leads": [
-        "GlobeNewswire"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.7%"
+          "detail": "9.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "2,340"
+          "detail": "18,580"
         },
         {
           "name": "News catalyst",
@@ -322,113 +185,45 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.24"
+          "detail": "$1.60"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "19.5M"
+          "detail": "20.7M"
         }
       ],
       "passed": 1,
       "quality": "low"
     },
     {
-      "symbol": "ZSTK",
-      "name": "ZeroStack Corp.",
-      "legalName": "ZeroStack Corp.",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 1.615,
-      "preMarketChangePct": 9.12,
-      "prevClose": 1.4800219941348973,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 7:21 AM ET",
-      "preMarketVolume": 96,
-      "preMarketDollarVolume": 155.04,
-      "relVolume": 0.00016148403831208808,
-      "avgVolume50": 594486,
-      "sharesOutstanding": 22501997,
-      "marketCap": 36340725.155,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 170,
-      "float": {
-        "shares": 22501997,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
-      },
-      "floatRotation": 0.0000042662880099041875,
-      "daysUp": 1,
-      "priorRunPct": -21.610169491525415,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "96"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.61"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "22.5M"
-        }
-      ],
-      "passed": 0,
-      "quality": "low"
-    },
-    {
-      "symbol": "UZX",
-      "name": "Linkage Global Inc. Class A Ordinary Shares",
-      "legalName": "Linkage Global Inc",
-      "business": "Retail-Catalog & Mail-Order Houses",
+      "symbol": "EVRL",
+      "name": "Everli Global Holdings Inc. Class A",
+      "legalName": "Everli Global Holdings Inc.",
+      "business": "Services-Business Services, NEC",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.68,
-      "preMarketChangePct": 7.01,
-      "prevClose": 1.569946733950098,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 7, 2026 9:13 AM ET",
-      "preMarketVolume": 9822,
-      "preMarketDollarVolume": 16500.96,
-      "relVolume": 0.0018191893920254975,
-      "avgVolume50": 5399108,
-      "sharesOutstanding": 21500000,
-      "marketCap": 36120000,
+      "preMarketPrice": 1.2002,
+      "preMarketChangePct": 8.615384615384611,
+      "prevClose": 1.105,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 5:58 AM ET",
+      "preMarketVolume": 184173,
+      "preMarketDollarVolume": 221044.43459999998,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 23690407.22891566,
+      "marketCap": 28433226.756144576,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 73,
+      "bestPriorSpikePct": null,
       "float": {
-        "shares": 21500000,
+        "shares": 23690407.22891566,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2024-09-30"
+        "asOf": "2026-12-08"
       },
-      "floatRotation": 0.00045683720930232556,
-      "daysUp": 3,
-      "priorRunPct": 14.705882352941169,
-      "extended": true,
+      "floatRotation": 0.00777415931353029,
+      "daysUp": 0,
+      "priorRunPct": 32.74867851994233,
+      "extended": false,
       "catalyst": {
         "found": false,
         "kind": null,
@@ -443,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.0%"
+          "detail": "8.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "9,822"
+          "ok": true,
+          "detail": "184,173"
         },
         {
           "name": "News catalyst",
@@ -458,17 +253,16 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.68"
+          "detail": "$1.20"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "21.5M"
+          "detail": "23.7M"
         }
       ],
-      "passed": 0,
+      "passed": 1,
       "quality": "low"
     }
-  ],
-  "frozenAfterPreMarket": true
+  ]
 }
