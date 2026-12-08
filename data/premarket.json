@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-08T11:00:36.587Z",
+  "generatedAt": "2026-12-08T11:20:33.789Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-07",
-  "universeChecked": 6151,
-  "smallCapsInBand": 2964,
-  "investigated": 64,
-  "liveQuotes": 28,
+  "universeChecked": 6153,
+  "smallCapsInBand": 2974,
+  "investigated": 76,
+  "liveQuotes": 40,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-07T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 107,
+    "edgarFilings": 128,
     "leads": {
-      "8-K": 39,
+      "8-K": 47,
       "PR Newswire": 0,
-      "GlobeNewswire": 1,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 64,
-    "answered": 64,
+    "requested": 76,
+    "answered": 76,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,26 +57,300 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
-  "watchlist": [],
+  "shortlist": [
+    {
+      "symbol": "CRE",
+      "name": "Cre8 Enterprise Limited Class A Ordinary Shares",
+      "legalName": "Cre8 Enterprise Ltd",
+      "business": "Commercial Printing",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 3.5808,
+      "preMarketChangePct": 54.34,
+      "prevClose": 2.320072567059738,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 8, 2026 6:20 AM ET",
+      "preMarketVolume": 1731483.854591,
+      "preMarketDollarVolume": 6200097.386519453,
+      "relVolume": 1.0632730783323006,
+      "avgVolume50": 1628447,
+      "sharesOutstanding": 2013985.0639213535,
+      "marketCap": 7211677.716889583,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 165,
+      "float": {
+        "shares": 2013985.0639213535,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-08"
+      },
+      "floatRotation": 0.8597302361417188,
+      "daysUp": 0,
+      "priorRunPct": 1.286324786324787,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Cre8 Enterprise Limited Announces Its First Half 2026 Unaudited Financial Results with Net Income More Than Double to HK$18.3 million",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-08"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "54.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,731,484"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.58"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.0M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "BKV",
+      "name": "BKV Corporation",
+      "legalName": "BKV Corp",
+      "business": "Crude Petroleum & Natural Gas",
+      "sector": "Energy",
+      "preMarketPrice": 13.5251,
+      "preMarketChangePct": 18.22743205797254,
+      "prevClose": 11.4399,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 6:20 AM ET",
+      "preMarketVolume": 67389.874978,
+      "preMarketDollarVolume": 911454.798064948,
+      "relVolume": 0.048773724656289,
+      "avgVolume50": 1381684,
+      "sharesOutstanding": 107991704,
+      "marketCap": 1460598595.7704,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 13,
+      "float": {
+        "shares": 107991704,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-30"
+      },
+      "floatRotation": 0.0006240282584854852,
+      "daysUp": 0,
+      "priorRunPct": -36.72621681415929,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "BKV Withdraws Proposed $475 Mln Stock Offering Citing Market Conditions; Shares Plunge 35% ",
+        "subject": "Share offering (dilution)",
+        "date": "2026-12-08"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "18.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "67,390"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$13.53"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "108.0M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "POAS",
+      "name": "Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares",
+      "legalName": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
+      "business": "Industrial Instruments For Measurement, Display, and Control",
+      "sector": "Industrials",
+      "preMarketPrice": 2.26,
+      "preMarketChangePct": 7.109004739336489,
+      "prevClose": 2.11,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 6:20 AM ET",
+      "preMarketVolume": 1255219.979403,
+      "preMarketDollarVolume": 2836797.15345078,
+      "relVolume": 4.459516038664867,
+      "avgVolume50": 281470,
+      "sharesOutstanding": 2104800,
+      "marketCap": 4756848,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 33,
+      "float": {
+        "shares": 2104800,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-08"
+      },
+      "floatRotation": 0.59636068956813,
+      "daysUp": 1,
+      "priorRunPct": -26.223776223776223,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Monday's Biotech And Small-Cap Movers: POAS +57%, LABT +26%, AZR +22%, INDP +20%, SXTP +14% ",
+        "subject": "FDA / clinical",
+        "date": "2026-12-07"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,255,220"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.26"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.1M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
   "alsoRan": [
+    {
+      "symbol": "TWG",
+      "name": "Top Wealth Group Holding Limited Class A Ordinary Shares",
+      "legalName": "Top Wealth Group Holding Ltd",
+      "business": "Miscellaneous Food Preparations & Kindred Products",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 2.9401,
+      "preMarketChangePct": 33.03619909502263,
+      "prevClose": 2.21,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 6:20 AM ET",
+      "preMarketVolume": 3853782.375621,
+      "preMarketDollarVolume": 11330505.562563302,
+      "relVolume": 1.8352279738162849,
+      "avgVolume50": 2099893,
+      "sharesOutstanding": 56000000,
+      "marketCap": 164645600,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 266,
+      "float": {
+        "shares": 56000000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2024-12-31"
+      },
+      "floatRotation": 0.06881754242180357,
+      "daysUp": 1,
+      "priorRunPct": 76.8,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "33.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "3,853,782"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.94"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "56.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "USNA",
       "name": "USANA Health Sciences Inc.",
       "legalName": "USANA HEALTH SCIENCES INC",
       "business": "Medicinal Chemicals & Botanical Products",
       "sector": "Health Care",
-      "preMarketPrice": 18,
-      "preMarketChangePct": 18.81188118811881,
+      "preMarketPrice": 18.1778,
+      "preMarketChangePct": 19.98547854785479,
       "prevClose": 15.15,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 6:00 AM ET",
-      "preMarketVolume": 44955.077958,
-      "preMarketDollarVolume": 809191.403244,
-      "relVolume": 0.24554613756677338,
+      "lastTradeAt": "Dec 8, 2026 6:19 AM ET",
+      "preMarketVolume": 46719.077958,
+      "preMarketDollarVolume": 849250.0553049325,
+      "relVolume": 0.25518116449459805,
       "avgVolume50": 183082,
       "sharesOutstanding": 18488751,
-      "marketCap": 332797518,
+      "marketCap": 336084817.9278,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 8,
       "float": {
@@ -84,7 +358,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.0024314826868510483,
+      "floatRotation": 0.0025268920522538273,
       "daysUp": 3,
       "priorRunPct": 16.89814814814814,
       "extended": true,
@@ -102,12 +376,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "18.8%"
+          "detail": "20.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "44,955"
+          "detail": "46,719"
         },
         {
           "name": "News catalyst",
@@ -117,7 +391,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$18.00"
+          "detail": "$18.18"
         },
         {
           "name": "Float <10M",
@@ -126,6 +400,142 @@
         }
       ],
       "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "JLHL",
+      "name": "Julong Holding Limited Class A Ordinary Shares",
+      "legalName": "Julong Holding Ltd",
+      "business": "Services-Engineering Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 10.9,
+      "preMarketChangePct": 15.221987315010566,
+      "prevClose": 9.46,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 6:20 AM ET",
+      "preMarketVolume": 679308.66414,
+      "preMarketDollarVolume": 7404464.439126001,
+      "relVolume": 0.18741545006999366,
+      "avgVolume50": 3624614,
+      "sharesOutstanding": 21448632,
+      "marketCap": 233790088.8,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 73,
+      "float": {
+        "shares": 21448632,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-09-30"
+      },
+      "floatRotation": 0.03167142147527171,
+      "daysUp": 1,
+      "priorRunPct": 69.53405017921148,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "679,309"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$10.90"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "21.4M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "CHGA",
+      "name": "Change Agents Corporation",
+      "legalName": "Change Agents Corporation.",
+      "business": "Services-Computer Programming Services",
+      "sector": "Technology",
+      "preMarketPrice": 1.23,
+      "preMarketChangePct": 6.8450312717164685,
+      "prevClose": 1.1512,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 8, 2026 6:20 AM ET",
+      "preMarketVolume": 2076292.510497,
+      "preMarketDollarVolume": 2553839.78791131,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 1647385,
+      "marketCap": 2026283.55,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 1647385,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-16"
+      },
+      "floatRotation": 1.2603565714735778,
+      "daysUp": 1,
+      "priorRunPct": 55.630661078815734,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "2,076,293"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.23"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.6M"
+        }
+      ],
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -191,74 +601,6 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "20.7M"
-        }
-      ],
-      "passed": 1,
-      "quality": "low"
-    },
-    {
-      "symbol": "EVRL",
-      "name": "Everli Global Holdings Inc. Class A",
-      "legalName": "Everli Global Holdings Inc.",
-      "business": "Services-Business Services, NEC",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.2002,
-      "preMarketChangePct": 8.615384615384611,
-      "prevClose": 1.105,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 8, 2026 5:58 AM ET",
-      "preMarketVolume": 184173,
-      "preMarketDollarVolume": 221044.43459999998,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 23690407.22891566,
-      "marketCap": 28433226.756144576,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
-      "float": {
-        "shares": 23690407.22891566,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-08"
-      },
-      "floatRotation": 0.00777415931353029,
-      "daysUp": 0,
-      "priorRunPct": 32.74867851994233,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "184,173"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.20"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "23.7M"
         }
       ],
       "passed": 1,
