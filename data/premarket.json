@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T12:20:34.544Z",
+  "generatedAt": "2026-12-09T12:40:37.932Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-08",
   "universeChecked": 6150,
   "smallCapsInBand": 2952,
-  "investigated": 84,
-  "liveQuotes": 64,
+  "investigated": 92,
+  "liveQuotes": 73,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-08T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 143,
+    "edgarFilings": 151,
     "leads": {
-      "8-K": 59,
-      "PR Newswire": 2,
-      "GlobeNewswire": 1,
+      "8-K": 62,
+      "PR Newswire": 3,
+      "GlobeNewswire": 5,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 84,
-    "answered": 84,
+    "requested": 92,
+    "answered": 92,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -60,90 +60,22 @@
   "shortlist": [],
   "watchlist": [
     {
-      "symbol": "GLOO",
-      "name": "Gloo Holdings Inc. Class A",
-      "legalName": "Gloo Holdings, Inc.",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.7755,
-      "preMarketChangePct": 12.825203252032525,
-      "prevClose": 2.46,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:20 AM ET",
-      "preMarketVolume": 52062,
-      "preMarketDollarVolume": 144498.081,
-      "relVolume": 0.1702808250093216,
-      "avgVolume50": 305742,
-      "sharesOutstanding": 91531041.05691057,
-      "marketCap": 254044404.4534553,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 21,
-      "float": {
-        "shares": 91531041.05691057,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-09"
-      },
-      "floatRotation": 0.0005687906463079536,
-      "daysUp": 0,
-      "priorRunPct": -10.8695652173913,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Gloo Holdings, Inc. (GLOO) Reports Q3 Loss, Beats Revenue Estimates",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-08"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "52,062"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.78"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "91.5M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
       "symbol": "SMX",
       "name": "SMX (Security Matters) Public Limited Company Ordinary Shares",
       "legalName": "SMX (Security Matters) Public Ltd Co",
       "business": "Misc Industrial & Commercial Machinery & Equipment",
       "sector": "Technology",
-      "preMarketPrice": 3.7,
-      "preMarketChangePct": 11.529766390354192,
+      "preMarketPrice": 4.0395,
+      "preMarketChangePct": 21.76337603617183,
       "prevClose": 3.3175,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:20 AM ET",
-      "preMarketVolume": 131087.518616,
-      "preMarketDollarVolume": 485023.8188792,
-      "relVolume": 4.210159256680369,
+      "lastTradeAt": "Dec 9, 2026 7:40 AM ET",
+      "preMarketVolume": 179617.518616,
+      "preMarketDollarVolume": 725564.966449332,
+      "relVolume": 5.768805197070915,
       "avgVolume50": 31136,
       "sharesOutstanding": 1795943,
-      "marketCap": 6644989.100000001,
+      "marketCap": 7254711.748500001,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 251,
       "float": {
@@ -151,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.07299091263809597,
+      "floatRotation": 0.10001292837022109,
       "daysUp": 1,
       "priorRunPct": 6.67202572347267,
       "extended": false,
@@ -169,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.5%"
+          "detail": "21.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "131,088"
+          "detail": "179,618"
         },
         {
           "name": "News catalyst",
@@ -184,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.70"
+          "detail": "$4.04"
         },
         {
           "name": "Float <10M",
@@ -194,58 +126,55 @@
       ],
       "passed": 4,
       "quality": "medium"
-    }
-  ],
-  "alsoRan": [
+    },
     {
-      "symbol": "SLXN",
-      "name": "Silexion Therapeutics Corp Ordinary Shares",
-      "legalName": "Silexion Therapeutics Corp",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 2.15,
-      "preMarketChangePct": 5.392156862745092,
-      "prevClose": 2.04,
+      "symbol": "GLOO",
+      "name": "Gloo Holdings Inc. Class A",
+      "legalName": "Gloo Holdings, Inc.",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 2.81,
+      "preMarketChangePct": 14.227642276422767,
+      "prevClose": 2.46,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:16 AM ET",
-      "preMarketVolume": 3928,
-      "preMarketDollarVolume": 8445.199999999999,
-      "relVolume": 0.0014395687157676387,
-      "avgVolume50": 2728595,
-      "sharesOutstanding": 649528,
-      "marketCap": 1396485.2,
+      "lastTradeAt": "Dec 9, 2026 7:40 AM ET",
+      "preMarketVolume": 52975,
+      "preMarketDollarVolume": 148859.75,
+      "relVolume": 0.17326700289786814,
+      "avgVolume50": 305742,
+      "sharesOutstanding": 91531041.05691057,
+      "marketCap": 257202225.36991873,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 97,
+      "bestPriorSpikePct": 21,
       "float": {
-        "shares": 649528,
+        "shares": 91531041.05691057,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
+        "asOf": "2026-12-09"
       },
-      "floatRotation": 0.006047468315453683,
-      "daysUp": 1,
-      "priorRunPct": -8.928571428571436,
+      "floatRotation": 0.0005787654044824217,
+      "daysUp": 0,
+      "priorRunPct": -10.8695652173913,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Tuesday's Biotech And Small-Cap Movers: SENS +21%, NTHI +21%, SLXN +21%, OPTH +21%, CUPR +21% ",
-        "subject": null,
+        "headline": "Gloo Holdings, Inc. (GLOO) Reports Q3 Loss, Beats Revenue Estimates",
+        "subject": "Earnings or guidance",
         "date": "2026-12-08"
       },
       "leads": [
-        "8-K",
-        "prior-session gainer"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.4%"
+          "ok": true,
+          "detail": "14.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "3,928"
+          "ok": true,
+          "detail": "52,975"
         },
         {
           "name": "News catalyst",
@@ -255,12 +184,82 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.15"
+          "detail": "$2.81"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "91.5M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "XCUR",
+      "name": "Exicure Inc.",
+      "legalName": "EXICURE, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 1.3405,
+      "preMarketChangePct": 13.601694915254244,
+      "prevClose": 1.18,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 7:35 AM ET",
+      "preMarketVolume": 595,
+      "preMarketDollarVolume": 797.5975,
+      "relVolume": 0.0011858329828980962,
+      "avgVolume50": 501757,
+      "sharesOutstanding": 6545995,
+      "marketCap": 8774906.2975,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 37,
+      "float": {
+        "shares": 6545995,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-18"
+      },
+      "floatRotation": 0.0000908952726056161,
+      "daysUp": 0,
+      "priorRunPct": -48.01762114537445,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Exicure, Inc. Stockholders Approve Future Financing Proposal and 2026 Omnibus Incentive Plan, Reject Share Increase",
+        "subject": null,
+        "date": "2026-12-08"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "595"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.34"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "0.6M"
+          "detail": "6.5M"
         }
       ],
       "passed": 3,
@@ -276,10 +275,10 @@
       "preMarketChangePct": 9.761235955056184,
       "prevClose": 14.24,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:20 AM ET",
-      "preMarketVolume": 5268.176629,
-      "preMarketDollarVolume": 82341.60071127,
-      "relVolume": 0.004566913378925805,
+      "lastTradeAt": "Dec 9, 2026 7:40 AM ET",
+      "preMarketVolume": 9229.454569,
+      "preMarketDollarVolume": 144256.37491347,
+      "relVolume": 0.008000893386779801,
       "avgVolume50": 1153553,
       "sharesOutstanding": 109249814,
       "marketCap": 1707574592.8200002,
@@ -290,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-09-30"
       },
-      "floatRotation": 0.000048221378473010484,
+      "floatRotation": 0.00008448027718381287,
       "daysUp": 0,
       "priorRunPct": -4.107744107744104,
       "extended": false,
@@ -313,7 +312,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,268"
+          "detail": "9,229"
         },
         {
           "name": "News catalyst",
@@ -403,38 +402,38 @@
       "quality": "low"
     },
     {
-      "symbol": "BNED",
-      "name": "Barnes & Noble Education Inc",
-      "legalName": "Barnes & Noble Education, Inc.",
-      "business": "Retail-Miscellaneous Shopping Goods Stores",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 14.4138,
-      "preMarketChangePct": 6.296460176991148,
-      "prevClose": 13.56,
+      "symbol": "ACTG",
+      "name": "Acacia Research Corporation (Acacia Tech)",
+      "legalName": "ACACIA RESEARCH CORP",
+      "business": "Patent Owners & Lessors",
+      "sector": "Miscellaneous",
+      "preMarketPrice": 4.35,
+      "preMarketChangePct": 6.617647058823518,
+      "prevClose": 4.08,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:18 AM ET",
-      "preMarketVolume": 1822,
-      "preMarketDollarVolume": 26261.9436,
-      "relVolume": 0.00588512697274495,
-      "avgVolume50": 309594,
-      "sharesOutstanding": 34761423,
-      "marketCap": 501044198.8374,
+      "lastTradeAt": "Dec 9, 2026 7:39 AM ET",
+      "preMarketVolume": 7724,
+      "preMarketDollarVolume": 33599.399999999994,
+      "relVolume": 0.03282757448255345,
+      "avgVolume50": 235290,
+      "sharesOutstanding": 97593766,
+      "marketCap": 424532882.09999996,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 36,
+      "bestPriorSpikePct": 20,
       "float": {
-        "shares": 34761423,
+        "shares": 97593766,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-03"
+        "asOf": "2026-11-02"
       },
-      "floatRotation": 0.00005241442503662753,
-      "daysUp": 2,
-      "priorRunPct": 6.687647521636503,
-      "extended": true,
+      "floatRotation": 0.00007914439944862871,
+      "daysUp": 0,
+      "priorRunPct": -2.8571428571428594,
+      "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "Barnes & Noble Education Backs Annual Earnings Outlook As Q2 Results Climb ",
-        "subject": "Earnings or guidance",
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
         "date": "2026-12-09"
       },
       "leads": [
@@ -444,27 +443,27 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.3%"
+          "detail": "6.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,822"
+          "detail": "7,724"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$14.41"
+          "detail": "$4.35"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "34.8M"
+          "detail": "97.6M"
         }
       ],
       "passed": 2,
@@ -480,10 +479,10 @@
       "preMarketChangePct": 6.000000000000005,
       "prevClose": 1,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:15 AM ET",
-      "preMarketVolume": 8438,
-      "preMarketDollarVolume": 8944.28,
-      "relVolume": 0.0013202177310967758,
+      "lastTradeAt": "Dec 9, 2026 7:25 AM ET",
+      "preMarketVolume": 8460,
+      "preMarketDollarVolume": 8967.6,
+      "relVolume": 0.001323659872609472,
       "avgVolume50": 6391370,
       "sharesOutstanding": 9244484,
       "marketCap": 9799153.040000001,
@@ -494,7 +493,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 0.0009127605175150934,
+      "floatRotation": 0.0009151403150246137,
       "daysUp": 0,
       "priorRunPct": 10.889332446218667,
       "extended": false,
@@ -517,7 +516,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "8,438"
+          "detail": "8,460"
         },
         {
           "name": "News catalyst",
@@ -539,37 +538,37 @@
       "quality": "low"
     },
     {
-      "symbol": "XCUR",
-      "name": "Exicure Inc.",
-      "legalName": "EXICURE, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.24,
-      "preMarketChangePct": 5.084745762711869,
-      "prevClose": 1.18,
+      "symbol": "IDN",
+      "name": "Intellicheck Inc.",
+      "legalName": "Intellicheck, Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 1.7297,
+      "preMarketChangePct": 7.434782608695646,
+      "prevClose": 1.61,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 5:48 AM ET",
-      "preMarketVolume": 403,
-      "preMarketDollarVolume": 499.71999999999997,
-      "relVolume": 0.0008031776337948449,
-      "avgVolume50": 501757,
-      "sharesOutstanding": 6545995,
-      "marketCap": 8117033.8,
+      "lastTradeAt": "Dec 9, 2026 7:31 AM ET",
+      "preMarketVolume": 49,
+      "preMarketDollarVolume": 84.7553,
+      "relVolume": 0.00013805772503409182,
+      "avgVolume50": 354924,
+      "sharesOutstanding": 20418350,
+      "marketCap": 35317619.995,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 37,
+      "bestPriorSpikePct": 38,
       "float": {
-        "shares": 6545995,
+        "shares": 20418350,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-18"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.00006156436110935007,
-      "daysUp": 0,
-      "priorRunPct": -48.01762114537445,
+      "floatRotation": 0.0000023998021387624366,
+      "daysUp": 1,
+      "priorRunPct": -4.733727810650878,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Exicure, Inc. Stockholders Approve Future Financing Proposal and 2026 Omnibus Incentive Plan, Reject Share Increase",
+        "headline": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
         "subject": null,
         "date": "2026-12-08"
       },
@@ -580,12 +579,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.1%"
+          "detail": "7.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "403"
+          "detail": "49"
         },
         {
           "name": "News catalyst",
@@ -595,15 +594,15 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.24"
+          "detail": "$1.73"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "6.5M"
+          "ok": false,
+          "detail": "20.4M"
         }
       ],
-      "passed": 2,
+      "passed": 1,
       "quality": "low"
     },
     {
@@ -612,17 +611,17 @@
       "legalName": "AMC Robotics Corp",
       "business": "Retail-Home Furniture, Furnishings & Equipment Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.19,
-      "preMarketChangePct": 9.17431192660549,
+      "preMarketPrice": 1.16,
+      "preMarketChangePct": 6.422018348623839,
       "prevClose": 1.09,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 7:18 AM ET",
-      "preMarketVolume": 1599,
-      "preMarketDollarVolume": 1902.81,
-      "relVolume": 0.009154877162045334,
+      "lastTradeAt": "Dec 9, 2026 7:30 AM ET",
+      "preMarketVolume": 1625,
+      "preMarketDollarVolume": 1884.9999999999998,
+      "relVolume": 0.009303736953298104,
       "avgVolume50": 174661,
       "sharesOutstanding": 23889661,
-      "marketCap": 28428696.59,
+      "marketCap": 27712006.759999998,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 168,
       "float": {
@@ -630,7 +629,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-13"
       },
-      "floatRotation": 0.00006693272039314413,
+      "floatRotation": 0.00006802105731010583,
       "daysUp": 0,
       "priorRunPct": -5.217391304347812,
       "extended": false,
@@ -648,12 +647,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.2%"
+          "detail": "6.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,599"
+          "detail": "1,625"
         },
         {
           "name": "News catalyst",
@@ -663,7 +662,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.19"
+          "detail": "$1.16"
         },
         {
           "name": "Float <10M",
