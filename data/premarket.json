@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T11:00:37.877Z",
+  "generatedAt": "2026-12-09T11:20:35.852Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-08",
   "universeChecked": 6153,
   "smallCapsInBand": 2955,
-  "investigated": 76,
-  "liveQuotes": 50,
+  "investigated": 79,
+  "liveQuotes": 53,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-08T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 110,
+    "edgarFilings": 124,
     "leads": {
-      "8-K": 52,
+      "8-K": 54,
       "PR Newswire": 0,
-      "GlobeNewswire": 0,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 76,
-    "answered": 76,
+    "requested": 79,
+    "answered": 79,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "SMX (Security Matters) Public Ltd Co",
       "business": "Misc Industrial & Commercial Machinery & Equipment",
       "sector": "Technology",
-      "preMarketPrice": 3.7566,
-      "preMarketChangePct": 13.235870384325555,
+      "preMarketPrice": 3.7132,
+      "preMarketChangePct": 11.927656367746803,
       "prevClose": 3.3175,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 6:00 AM ET",
-      "preMarketVolume": 105715,
-      "preMarketDollarVolume": 397128.96900000004,
-      "relVolume": 3.3952659301130526,
+      "lastTradeAt": "Dec 9, 2026 6:20 AM ET",
+      "preMarketVolume": 111440,
+      "preMarketDollarVolume": 413799.00800000003,
+      "relVolume": 3.579136690647482,
       "avgVolume50": 31136,
       "sharesOutstanding": 1795943,
-      "marketCap": 6746639.473800001,
+      "marketCap": 6668695.5476,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 251,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.05886322672824249,
+      "floatRotation": 0.06205096709639448,
       "daysUp": 1,
       "priorRunPct": 6.67202572347267,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.2%"
+          "detail": "11.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "105,715"
+          "detail": "111,440"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.76"
+          "detail": "$3.71"
         },
         {
           "name": "Float <10M",
@@ -129,6 +129,142 @@
     }
   ],
   "alsoRan": [
+    {
+      "symbol": "GLOO",
+      "name": "Gloo Holdings Inc. Class A",
+      "legalName": "Gloo Holdings, Inc.",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 2.79,
+      "preMarketChangePct": 13.414634146341466,
+      "prevClose": 2.46,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 6:19 AM ET",
+      "preMarketVolume": 44739,
+      "preMarketDollarVolume": 124821.81,
+      "relVolume": 0.14632925800184468,
+      "avgVolume50": 305742,
+      "sharesOutstanding": 91531041.05691057,
+      "marketCap": 255371604.5487805,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 21,
+      "float": {
+        "shares": 91531041.05691057,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-09"
+      },
+      "floatRotation": 0.0004887850010597275,
+      "daysUp": 0,
+      "priorRunPct": -10.8695652173913,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Gloo Holdings, Inc. (GLOO) Reports Q3 Loss, Beats Revenue Estimates",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-08"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "44,739"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.79"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "91.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "NRIX",
+      "name": "Nurix Therapeutics Inc.",
+      "legalName": "Nurix Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 15.94,
+      "preMarketChangePct": 11.938202247191006,
+      "prevClose": 14.24,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 6:02 AM ET",
+      "preMarketVolume": 2538.176629,
+      "preMarketDollarVolume": 40458.53546626,
+      "relVolume": 0.002200312104428665,
+      "avgVolume50": 1153553,
+      "sharesOutstanding": 109249814,
+      "marketCap": 1741442035.1599998,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 19,
+      "float": {
+        "shares": 109249814,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-09-30"
+      },
+      "floatRotation": 0.000023232777577085854,
+      "daysUp": 0,
+      "priorRunPct": -4.107744107744104,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Nurix Regains Full Rights To STAT6 Program Following Sanofi Exit; Stock Up ",
+        "subject": null,
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,538"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$15.94"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "109.2M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "MIND",
       "name": "MIND Technology Inc. Common Stock (DE)",
@@ -198,206 +334,6 @@
       "quality": "low"
     },
     {
-      "symbol": "GLOO",
-      "name": "Gloo Holdings Inc. Class A",
-      "legalName": "Gloo Holdings, Inc.",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.702,
-      "preMarketChangePct": 9.83739837398374,
-      "prevClose": 2.46,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 5:48 AM ET",
-      "preMarketVolume": 42071,
-      "preMarketDollarVolume": 113675.842,
-      "relVolume": 0.13760294627496386,
-      "avgVolume50": 305742,
-      "sharesOutstanding": 91531041.05691057,
-      "marketCap": 247316872.93577236,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 21,
-      "float": {
-        "shares": 91531041.05691057,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-09"
-      },
-      "floatRotation": 0.0004596364196692773,
-      "daysUp": 0,
-      "priorRunPct": -10.8695652173913,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Gloo Holdings, Inc. (GLOO) Reports Q3 Loss, Beats Revenue Estimates",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-08"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "42,071"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.70"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "91.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "NTH",
-      "name": "Nth Cycle Holdings Inc.",
-      "legalName": "NTH CYCLE HOLDINGS, INC.",
-      "business": "Industrial Inorganic Chemicals",
-      "sector": "Industrials",
-      "preMarketPrice": 3.6797,
-      "preMarketChangePct": 8.23,
-      "prevClose": 3.3998891250115495,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 9, 2026 6:00 AM ET",
-      "preMarketVolume": 31034.618375,
-      "preMarketDollarVolume": 114198.08523448749,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": null,
-      "marketCap": null,
-      "floatPctOfShares": null,
-      "bestPriorSpikePct": null,
-      "float": null,
-      "floatRotation": null,
-      "daysUp": 0,
-      "priorRunPct": -73.02697302697302,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Changed the rights of shareholders · Amended the charter or bylaws",
-        "subject": "Changed the rights of shareholders · Amended the charter or bylaws",
-        "date": "2026-12-08"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "31,035"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.68"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "unknown"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "NRIX",
-      "name": "Nurix Therapeutics Inc.",
-      "legalName": "Nurix Therapeutics, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 15.3,
-      "preMarketChangePct": 7.443820224719104,
-      "prevClose": 14.24,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 5:58 AM ET",
-      "preMarketVolume": 2437.176629,
-      "preMarketDollarVolume": 37288.8024237,
-      "relVolume": 0.0021127565261414086,
-      "avgVolume50": 1153553,
-      "sharesOutstanding": 109249814,
-      "marketCap": 1671522154.2,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
-      "float": {
-        "shares": 109249814,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-30"
-      },
-      "floatRotation": 0.000022308290877273257,
-      "daysUp": 0,
-      "priorRunPct": -4.107744107744104,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Nurix Regains Full Rights To STAT6 Program Following Sanofi Exit; Stock Up ",
-        "subject": null,
-        "date": "2026-12-09"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,437"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$15.30"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "109.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "BNED",
       "name": "Barnes & Noble Education Inc",
       "legalName": "Barnes & Noble Education, Inc.",
@@ -412,16 +348,16 @@
       "preMarketDollarVolume": 101.43,
       "relVolume": 0.000022610257304728128,
       "avgVolume50": 309594,
-      "sharesOutstanding": 34664980,
-      "marketCap": 502295560.2,
+      "sharesOutstanding": 34761423,
+      "marketCap": 503693019.27,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 36,
       "float": {
-        "shares": 34664980,
+        "shares": 34761423,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-03"
+        "asOf": "2026-12-03"
       },
-      "floatRotation": 2.0193290173541137e-7,
+      "floatRotation": 2.013726538179982e-7,
       "daysUp": 2,
       "priorRunPct": 6.687647521636503,
       "extended": true,
@@ -459,7 +395,7 @@
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "34.7M"
+          "detail": "34.8M"
         }
       ],
       "passed": 2,
