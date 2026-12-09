@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T14:00:37.556Z",
+  "generatedAt": "2026-12-09T14:20:36.696Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-08",
   "universeChecked": 6150,
   "smallCapsInBand": 2952,
-  "investigated": 97,
+  "investigated": 98,
   "liveQuotes": 80,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-08T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 172,
+    "edgarFilings": 179,
     "leads": {
-      "8-K": 67,
+      "8-K": 69,
       "PR Newswire": 0,
-      "GlobeNewswire": 9,
+      "GlobeNewswire": 7,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 97,
-    "answered": 97,
+    "requested": 98,
+    "answered": 98,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "SMX (Security Matters) Public Ltd Co",
       "business": "Misc Industrial & Commercial Machinery & Equipment",
       "sector": "Technology",
-      "preMarketPrice": 3.8808,
-      "preMarketChangePct": 16.979653353428784,
+      "preMarketPrice": 3.8418,
+      "preMarketChangePct": 15.804069329314249,
       "prevClose": 3.3175,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 9:00 AM ET",
-      "preMarketVolume": 711124.037233,
-      "preMarketDollarVolume": 2759730.1636938266,
-      "relVolume": 22.83928691010406,
+      "lastTradeAt": "Dec 9, 2026 9:20 AM ET",
+      "preMarketVolume": 729244.037233,
+      "preMarketDollarVolume": 2801609.7422417398,
+      "relVolume": 23.42124991113181,
       "avgVolume50": 31136,
       "sharesOutstanding": 1795943,
-      "marketCap": 6969695.5944,
+      "marketCap": 6899653.8174,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 251,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.3959613624892327,
+      "floatRotation": 0.40605076955838804,
       "daysUp": 1,
       "priorRunPct": 6.67202572347267,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "17.0%"
+          "detail": "15.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "711,124"
+          "detail": "729,244"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.88"
+          "detail": "$3.84"
         },
         {
           "name": "Float <10M",
@@ -194,26 +194,162 @@
       ],
       "passed": 4,
       "quality": "medium"
+    },
+    {
+      "symbol": "SIF",
+      "name": "SIFCO Industries Inc.",
+      "legalName": "SIFCO INDUSTRIES INC",
+      "business": "Aircraft Engines & Engine Parts",
+      "sector": "Industrials",
+      "preMarketPrice": 19.0318,
+      "preMarketChangePct": 11.232028053769733,
+      "prevClose": 17.11,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 9:20 AM ET",
+      "preMarketVolume": 14321,
+      "preMarketDollarVolume": 272554.4078,
+      "relVolume": 0.10277074108892062,
+      "avgVolume50": 139349,
+      "sharesOutstanding": 6252128,
+      "marketCap": 118989249.67040001,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 36,
+      "float": {
+        "shares": 6252128,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-01"
+      },
+      "floatRotation": 0.002290580103286433,
+      "daysUp": 0,
+      "priorRunPct": 9.468969929622512,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Earnings / results released",
+        "subject": "Earnings / results released",
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "14,321"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$19.03"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "6.3M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
     }
   ],
   "alsoRan": [
+    {
+      "symbol": "DERM",
+      "name": "Journey Medical Corporation",
+      "legalName": "Journey Medical Corp",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.66,
+      "preMarketChangePct": 14.733542319749224,
+      "prevClose": 3.19,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 9:16 AM ET",
+      "preMarketVolume": 3276,
+      "preMarketDollarVolume": 11990.16,
+      "relVolume": 0.018209610627831354,
+      "avgVolume50": 179905,
+      "sharesOutstanding": 28230645.141065832,
+      "marketCap": 103324161.21630095,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 22,
+      "float": {
+        "shares": 28230645.141065832,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-09"
+      },
+      "floatRotation": 0.00011604410680769573,
+      "daysUp": 1,
+      "priorRunPct": -10.140845070422532,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Journey Medical Corporation Expands Commercial Formulary Coverage for Emrosi® with the Nation’s Largest PBM",
+        "subject": null,
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "14.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "3,276"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.66"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "28.2M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "SPWR",
       "name": "SunPower Inc.",
       "legalName": "SunPower Inc.",
       "business": "Construction - Special Trade Contractors",
       "sector": "Technology",
-      "preMarketPrice": 6.1,
-      "preMarketChangePct": 15.311909262759919,
+      "preMarketPrice": 5.8986,
+      "preMarketChangePct": 11.504725897920604,
       "prevClose": 5.29,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 9:00 AM ET",
-      "preMarketVolume": 108976.881626,
-      "preMarketDollarVolume": 664758.9779186,
-      "relVolume": 0.009779780960560275,
+      "lastTradeAt": "Dec 9, 2026 9:20 AM ET",
+      "preMarketVolume": 128254.881626,
+      "preMarketDollarVolume": 756524.2447591237,
+      "relVolume": 0.011509823282790755,
       "avgVolume50": 11143080,
       "sharesOutstanding": 208796937,
-      "marketCap": 1273661315.6999998,
+      "marketCap": 1231609612.5882,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 58,
       "float": {
@@ -221,7 +357,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-08-21"
       },
-      "floatRotation": 0.0005219275875967471,
+      "floatRotation": 0.0006142565282267527,
       "daysUp": 5,
       "priorRunPct": 167.17171717171718,
       "extended": true,
@@ -239,12 +375,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "15.3%"
+          "detail": "11.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "108,977"
+          "detail": "128,255"
         },
         {
           "name": "News catalyst",
@@ -254,7 +390,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.10"
+          "detail": "$5.90"
         },
         {
           "name": "Float <10M",
@@ -275,10 +411,10 @@
       "preMarketChangePct": 8.812260536398467,
       "prevClose": 2.61,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 8:48 AM ET",
-      "preMarketVolume": 808,
-      "preMarketDollarVolume": 2294.72,
-      "relVolume": 0.008367507559753117,
+      "lastTradeAt": "Dec 9, 2026 9:18 AM ET",
+      "preMarketVolume": 2066,
+      "preMarketDollarVolume": 5867.44,
+      "relVolume": 0.021395136904022203,
       "avgVolume50": 96564,
       "sharesOutstanding": 9089055,
       "marketCap": 25812916.2,
@@ -289,7 +425,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-09-08"
       },
-      "floatRotation": 0.00008889813077377132,
+      "floatRotation": 0.00022730635913194495,
       "daysUp": 0,
       "priorRunPct": -1.6949152542372856,
       "extended": false,
@@ -312,7 +448,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "808"
+          "detail": "2,066"
         },
         {
           "name": "News catalyst",
@@ -334,103 +470,39 @@
       "quality": "low"
     },
     {
-      "symbol": "OESX",
-      "name": "Orion Energy Systems Inc.",
-      "legalName": "ORION ENERGY SYSTEMS, INC.",
-      "business": "Electric Lighting & Wiring Equipment",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 10.9,
-      "preMarketChangePct": 7.072691552062875,
-      "prevClose": 10.18,
+      "symbol": "NRIX",
+      "name": "Nurix Therapeutics Inc.",
+      "legalName": "Nurix Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 15.5314,
+      "preMarketChangePct": 9.068820224719097,
+      "prevClose": 14.24,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 8:48 AM ET",
-      "preMarketVolume": 1566,
-      "preMarketDollarVolume": 17069.4,
-      "relVolume": 0.01784534038334435,
-      "avgVolume50": 87754,
-      "sharesOutstanding": 4104551,
-      "marketCap": 44739605.9,
+      "lastTradeAt": "Dec 9, 2026 9:20 AM ET",
+      "preMarketVolume": 33889.454569,
+      "preMarketDollarVolume": 526350.6746929666,
+      "relVolume": 0.029378324679490236,
+      "avgVolume50": 1153553,
+      "sharesOutstanding": 109249814,
+      "marketCap": 1696802561.1596,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 54,
+      "bestPriorSpikePct": 19,
       "float": {
-        "shares": 4104551,
+        "shares": 109249814,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
+        "asOf": "2026-09-30"
       },
-      "floatRotation": 0.000381527723738845,
+      "floatRotation": 0.0003102014852766706,
       "daysUp": 0,
-      "priorRunPct": -15.728476821192055,
+      "priorRunPct": -4.107744107744104,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Orion and ESCO Partners Begin Multimillion-Dollar LED Lighting Engagement with Fortune 50 Company",
+        "headline": "Nurix Regains Full Rights To STAT6 Program Following Sanofi Exit; Stock Up ",
         "subject": null,
         "date": "2026-12-09"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,566"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$10.90"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "4.1M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "NTH",
-      "name": "Nth Cycle Holdings Inc.",
-      "legalName": "NTH CYCLE HOLDINGS, INC.",
-      "business": "Industrial Inorganic Chemicals",
-      "sector": "Industrials",
-      "preMarketPrice": 3.5723,
-      "preMarketChangePct": 5.07,
-      "prevClose": 3.39992386028362,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 9, 2026 9:00 AM ET",
-      "preMarketVolume": 79005.618375,
-      "preMarketDollarVolume": 282231.7705210125,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": null,
-      "marketCap": null,
-      "floatPctOfShares": null,
-      "bestPriorSpikePct": null,
-      "float": null,
-      "floatRotation": null,
-      "daysUp": 0,
-      "priorRunPct": -73.02697302697302,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Changed the rights of shareholders · Amended the charter or bylaws",
-        "subject": "Changed the rights of shareholders · Amended the charter or bylaws",
-        "date": "2026-12-08"
       },
       "leads": [
         "8-K"
@@ -439,80 +511,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "79,006"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.57"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "unknown"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "DERM",
-      "name": "Journey Medical Corporation",
-      "legalName": "Journey Medical Corp",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 3.4738,
-      "preMarketChangePct": 8.89655172413794,
-      "prevClose": 3.19,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 8:47 AM ET",
-      "preMarketVolume": 3242,
-      "preMarketDollarVolume": 11262.0596,
-      "relVolume": 0.018020621994941775,
-      "avgVolume50": 179905,
-      "sharesOutstanding": 28230645.141065832,
-      "marketCap": 98067615.09103449,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
-      "float": {
-        "shares": 28230645.141065832,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-09"
-      },
-      "floatRotation": 0.00011483974184082709,
-      "daysUp": 1,
-      "priorRunPct": -10.140845070422532,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Journey Medical Corporation Expands Commercial Formulary Coverage for Emrosi® with the Nation’s Largest PBM",
-        "subject": null,
-        "date": "2026-12-09"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.9%"
+          "detail": "9.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "3,242"
+          "detail": "33,889"
         },
         {
           "name": "News catalyst",
@@ -522,12 +526,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.47"
+          "detail": "$15.53"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "28.2M"
+          "detail": "109.2M"
         }
       ],
       "passed": 2,
@@ -602,90 +606,22 @@
       "quality": "low"
     },
     {
-      "symbol": "XCUR",
-      "name": "Exicure Inc.",
-      "legalName": "EXICURE, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.28,
-      "preMarketChangePct": 8.474576271186448,
-      "prevClose": 1.18,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 8:46 AM ET",
-      "preMarketVolume": 2146,
-      "preMarketDollarVolume": 2746.88,
-      "relVolume": 0.004276970724872797,
-      "avgVolume50": 501757,
-      "sharesOutstanding": 6545995,
-      "marketCap": 8378873.600000001,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 37,
-      "float": {
-        "shares": 6545995,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-18"
-      },
-      "floatRotation": 0.0003278340420363902,
-      "daysUp": 0,
-      "priorRunPct": -48.01762114537445,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Exicure, Inc. Stockholders Approve Future Financing Proposal and 2026 Omnibus Incentive Plan, Reject Share Increase",
-        "subject": null,
-        "date": "2026-12-08"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,146"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.28"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "6.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "BNED",
       "name": "Barnes & Noble Education Inc",
       "legalName": "Barnes & Noble Education, Inc.",
       "business": "Retail-Miscellaneous Shopping Goods Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 14.55,
-      "preMarketChangePct": 7.300884955752214,
+      "preMarketPrice": 14.5,
+      "preMarketChangePct": 6.93215339233038,
       "prevClose": 13.56,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 8:57 AM ET",
-      "preMarketVolume": 2218,
-      "preMarketDollarVolume": 32271.9,
-      "relVolume": 0.007164221528840998,
+      "lastTradeAt": "Dec 9, 2026 9:19 AM ET",
+      "preMarketVolume": 2270,
+      "preMarketDollarVolume": 32915,
+      "relVolume": 0.00733218344024755,
       "avgVolume50": 309594,
       "sharesOutstanding": 34761423,
-      "marketCap": 505778704.65000004,
+      "marketCap": 504040633.5,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 36,
       "float": {
@@ -693,7 +629,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-03"
       },
-      "floatRotation": 0.00006380636373833143,
+      "floatRotation": 0.00006530227488097941,
       "daysUp": 2,
       "priorRunPct": 6.687647521636503,
       "extended": true,
@@ -711,12 +647,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.3%"
+          "detail": "6.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "2,218"
+          "detail": "2,270"
         },
         {
           "name": "News catalyst",
@@ -726,7 +662,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$14.55"
+          "detail": "$14.50"
         },
         {
           "name": "Float <10M",
@@ -738,38 +674,38 @@
       "quality": "low"
     },
     {
-      "symbol": "NRIX",
-      "name": "Nurix Therapeutics Inc.",
-      "legalName": "Nurix Therapeutics, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 15.09,
-      "preMarketChangePct": 5.969101123595503,
-      "prevClose": 14.24,
+      "symbol": "NVA",
+      "name": "Nova Minerals Corp",
+      "legalName": "Nova Minerals Corp",
+      "business": "Gold and Silver Ores",
+      "sector": "Basic Materials",
+      "preMarketPrice": 2.9949,
+      "preMarketChangePct": 6.014159292035388,
+      "prevClose": 2.825,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 8:59 AM ET",
-      "preMarketVolume": 30533.454569,
-      "preMarketDollarVolume": 460749.82944621,
-      "relVolume": 0.02646905219699485,
-      "avgVolume50": 1153553,
-      "sharesOutstanding": 109249814,
-      "marketCap": 1648579693.26,
+      "lastTradeAt": "Dec 9, 2026 9:19 AM ET",
+      "preMarketVolume": 13348.166003,
+      "preMarketDollarVolume": 39976.4223623847,
+      "relVolume": 0.04602831734937017,
+      "avgVolume50": 289999,
+      "sharesOutstanding": 38194368,
+      "marketCap": 114388312.7232,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
+      "bestPriorSpikePct": 110,
       "float": {
-        "shares": 109249814,
+        "shares": 38194368,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-30"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.00027948289750864017,
-      "daysUp": 0,
-      "priorRunPct": -4.107744107744104,
-      "extended": false,
+      "floatRotation": 0.00034947995481951683,
+      "daysUp": 2,
+      "priorRunPct": 19.70338983050849,
+      "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "Nurix Regains Full Rights To STAT6 Program Following Sanofi Exit; Stock Up ",
-        "subject": null,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
         "date": "2026-12-09"
       },
       "leads": [
@@ -784,22 +720,22 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "30,533"
+          "detail": "13,348"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$15.09"
+          "detail": "$2.99"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "109.2M"
+          "detail": "38.2M"
         }
       ],
       "passed": 2,
@@ -811,17 +747,17 @@
       "legalName": "CEL SCI CORP",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 1.11,
-      "preMarketChangePct": 5.905925007155812,
+      "preMarketPrice": 1.105,
+      "preMarketChangePct": 5.4288712909073515,
       "prevClose": 1.0481,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 9, 2026 9:00 AM ET",
-      "preMarketVolume": 53138,
-      "preMarketDollarVolume": 58983.18000000001,
-      "relVolume": 0.20555888667530609,
+      "lastTradeAt": "Dec 9, 2026 9:15 AM ET",
+      "preMarketVolume": 54350,
+      "preMarketDollarVolume": 60056.75,
+      "relVolume": 0.21024738399644108,
       "avgVolume50": 258505,
       "sharesOutstanding": 17588987,
-      "marketCap": 19523775.57,
+      "marketCap": 19435830.634999998,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -829,7 +765,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-08-10"
       },
-      "floatRotation": 0.003021094961295952,
+      "floatRotation": 0.003090001715277861,
       "daysUp": 1,
       "priorRunPct": -18.43579766536964,
       "extended": false,
@@ -847,12 +783,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.9%"
+          "detail": "5.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "53,138"
+          "detail": "54,350"
         },
         {
           "name": "News catalyst",
@@ -862,12 +798,148 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.11"
+          "detail": "$1.10"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "17.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "ACTG",
+      "name": "Acacia Research Corporation (Acacia Tech)",
+      "legalName": "ACACIA RESEARCH CORP",
+      "business": "Patent Owners & Lessors",
+      "sector": "Miscellaneous",
+      "preMarketPrice": 4.29,
+      "preMarketChangePct": 5.147058823529411,
+      "prevClose": 4.08,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 8:51 AM ET",
+      "preMarketVolume": 9548.224921,
+      "preMarketDollarVolume": 40961.884911090005,
+      "relVolume": 0.04058066607590633,
+      "avgVolume50": 235290,
+      "sharesOutstanding": 97593766,
+      "marketCap": 418677256.14,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 97593766,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-02"
+      },
+      "floatRotation": 0.00009783642247190257,
+      "daysUp": 0,
+      "priorRunPct": -2.8571428571428594,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Acacia Board Authorizes $10 Mln Stock Repurchase Program; Shares Jump In Premarket ",
+        "subject": null,
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "9,548"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.29"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "97.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "XCUR",
+      "name": "Exicure Inc.",
+      "legalName": "EXICURE, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 1.24,
+      "preMarketChangePct": 5.084745762711869,
+      "prevClose": 1.18,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 9, 2026 9:20 AM ET",
+      "preMarketVolume": 2878,
+      "preMarketDollarVolume": 3568.72,
+      "relVolume": 0.005735844243328942,
+      "avgVolume50": 501757,
+      "sharesOutstanding": 6545995,
+      "marketCap": 8117033.8,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 37,
+      "float": {
+        "shares": 6545995,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-18"
+      },
+      "floatRotation": 0.00043965814211590444,
+      "daysUp": 0,
+      "priorRunPct": -48.01762114537445,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Exicure, Inc. Stockholders Approve Future Financing Proposal and 2026 Omnibus Incentive Plan, Reject Share Increase",
+        "subject": null,
+        "date": "2026-12-08"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,878"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.24"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "6.5M"
         }
       ],
       "passed": 2,
