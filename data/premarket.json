@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-10T11:40:37.118Z",
+  "generatedAt": "2026-12-10T12:00:35.439Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
-  "universeChecked": 6154,
-  "smallCapsInBand": 2951,
-  "investigated": 83,
-  "liveQuotes": 51,
+  "universeChecked": 6151,
+  "smallCapsInBand": 2950,
+  "investigated": 85,
+  "liveQuotes": 54,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 133,
+    "edgarFilings": 134,
     "leads": {
-      "8-K": 56,
-      "PR Newswire": 0,
+      "8-K": 57,
+      "PR Newswire": 1,
       "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 83,
-    "answered": 83,
+    "requested": 85,
+    "answered": 85,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,25 +58,24 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [],
-  "alsoRan": [
+  "watchlist": [
     {
       "symbol": "MOBX",
       "name": "Mobix Labs Inc. Class A",
       "legalName": "MOBIX LABS, INC",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 1.92,
-      "preMarketChangePct": 10.02865329512893,
+      "preMarketPrice": 2.04,
+      "preMarketChangePct": 16.905444126074492,
       "prevClose": 1.745,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 6:40 AM ET",
-      "preMarketVolume": 4889203.106045,
-      "preMarketDollarVolume": 9387269.9636064,
-      "relVolume": 1.1446875280470743,
+      "lastTradeAt": "Dec 10, 2026 7:00 AM ET",
+      "preMarketVolume": 5297372.106045,
+      "preMarketDollarVolume": 10806639.096331801,
+      "relVolume": 1.2402503331712404,
       "avgVolume50": 4271212,
       "sharesOutstanding": 2778912,
-      "marketCap": 5335511.04,
+      "marketCap": 5668980.48,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 79,
       "float": {
@@ -84,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2023-11-14"
       },
-      "floatRotation": 1.7593947221232626,
+      "floatRotation": 1.906275587728219,
       "daysUp": 1,
       "priorRunPct": 17.905405405405414,
       "extended": false,
@@ -102,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "10.0%"
+          "detail": "16.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "4,889,203"
+          "detail": "5,297,372"
         },
         {
           "name": "News catalyst",
@@ -116,8 +115,8 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.92"
+          "ok": true,
+          "detail": "$2.04"
         },
         {
           "name": "Float <10M",
@@ -125,90 +124,96 @@
           "detail": "2.8M"
         }
       ],
-      "passed": 3,
-      "quality": "low"
+      "passed": 4,
+      "quality": "medium"
     },
     {
-      "symbol": "NTH",
-      "name": "Nth Cycle Holdings Inc.",
-      "legalName": "NTH CYCLE HOLDINGS, INC.",
-      "business": "Industrial Inorganic Chemicals",
-      "sector": "Industrials",
-      "preMarketPrice": 3.67,
-      "preMarketChangePct": 6.376811594202891,
-      "prevClose": 3.45,
+      "symbol": "CUE",
+      "name": "Cue Biopharma Inc.",
+      "legalName": "Cue Biopharma, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 9.6997,
+      "preMarketChangePct": 11.812103746397685,
+      "prevClose": 8.675,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 6:39 AM ET",
-      "preMarketVolume": 60439.416242,
-      "preMarketDollarVolume": 221812.65760814,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": null,
-      "marketCap": null,
-      "floatPctOfShares": null,
-      "bestPriorSpikePct": null,
-      "float": null,
-      "floatRotation": null,
+      "lastTradeAt": "Dec 10, 2026 6:46 AM ET",
+      "preMarketVolume": 1894.499221,
+      "preMarketDollarVolume": 18376.0740939337,
+      "relVolume": 0.010796405305599088,
+      "avgVolume50": 175475,
+      "sharesOutstanding": 8359523,
+      "marketCap": 81084865.2431,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 106,
+      "float": {
+        "shares": 8359523,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.00022662767014338018,
       "daysUp": 1,
-      "priorRunPct": -65.53446553446554,
+      "priorRunPct": -6.317494600431956,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Completed an acquisition or disposal of assets · Sold unregistered shares (dilution) · Changed the rights of shareholders · Changed auditors · Change of control of the company · Executive or board change · Amended the charter or bylaws",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Completed an acquisition or disposal of assets · Sold unregistered shares (dilution) · Changed the rights of shareholders · Changed auditors · Change of control of the company · Executive or board change · Amended the charter or bylaws",
+        "kind": "news",
+        "headline": "Wednesday's Biotech And Small-Cap Movers: MBX +56%, LIMN +26%, GNLX +25%, GOVX +18%, CUE+18% ",
+        "subject": null,
         "date": "2026-12-09"
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.4%"
+          "ok": true,
+          "detail": "11.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "60,439"
+          "ok": false,
+          "detail": "1,894"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.67"
+          "detail": "$9.70"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "unknown"
+          "ok": true,
+          "detail": "8.4M"
         }
       ],
-      "passed": 3,
-      "quality": "low"
-    },
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
     {
       "symbol": "DLTH",
       "name": "Duluth Holdings Inc. Class B",
       "legalName": "DULUTH HOLDINGS INC.",
       "business": "Retail-Apparel & Accessory Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 4.24,
-      "preMarketChangePct": 7.888040712468195,
+      "preMarketPrice": 4.4758,
+      "preMarketChangePct": 13.888040712468177,
       "prevClose": 3.93,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 6:22 AM ET",
-      "preMarketVolume": 1010.182022,
-      "preMarketDollarVolume": 4283.17177328,
-      "relVolume": 0.007301482598859439,
+      "lastTradeAt": "Dec 10, 2026 7:00 AM ET",
+      "preMarketVolume": 1378.182022,
+      "preMarketDollarVolume": 6168.4670940676,
+      "relVolume": 0.009961345413543616,
       "avgVolume50": 138353,
       "sharesOutstanding": 38005001.0178117,
-      "marketCap": 161141204.31552163,
+      "marketCap": 170102783.5555216,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 45,
       "float": {
@@ -216,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-10"
       },
-      "floatRotation": 0.000026580239309204614,
+      "floatRotation": 0.00003626317550561546,
       "daysUp": 1,
       "priorRunPct": -4.146341463414622,
       "extended": false,
@@ -228,19 +233,18 @@
         "date": "2026-12-10"
       },
       "leads": [
-        "GlobeNewswire",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.9%"
+          "ok": true,
+          "detail": "13.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,010"
+          "detail": "1,378"
         },
         {
           "name": "News catalyst",
@@ -250,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.24"
+          "detail": "$4.48"
         },
         {
           "name": "Float <10M",
@@ -258,7 +262,143 @@
           "detail": "38.0M"
         }
       ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "BRLT",
+      "name": "Brilliant Earth Group Inc. Class A",
+      "legalName": "Brilliant Earth Group, Inc.",
+      "business": "Jewelry, Silverware & Plated Ware",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.23,
+      "preMarketChangePct": 8.849557522123902,
+      "prevClose": 1.13,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 7:00 AM ET",
+      "preMarketVolume": 2323,
+      "preMarketDollarVolume": 2857.29,
+      "relVolume": 0.020470567500881214,
+      "avgVolume50": 113480,
+      "sharesOutstanding": 9583332,
+      "marketCap": 11787498.36,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 26,
+      "float": {
+        "shares": 9583332,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2021-11-09"
+      },
+      "floatRotation": 0.0002424000337252221,
+      "daysUp": 1,
+      "priorRunPct": -1.7391304347826104,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Brilliant Earth Authorizes New $20 Mln Share Buyback Program ",
+        "subject": null,
+        "date": "2026-12-10"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,323"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.23"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "9.6M"
+        }
+      ],
       "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "TROO",
+      "name": "TROOPS Inc. Ordinary Shares",
+      "legalName": "Troops, Inc. /Cayman Islands/",
+      "business": "Miscellaneous Business Credit Institution",
+      "sector": "Finance",
+      "preMarketPrice": 2.1016,
+      "preMarketChangePct": 5.60273353097834,
+      "prevClose": 1.9901,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 7:00 AM ET",
+      "preMarketVolume": 18556,
+      "preMarketDollarVolume": 38997.2896,
+      "relVolume": 0.05363238290677341,
+      "avgVolume50": 345985,
+      "sharesOutstanding": 122160166,
+      "marketCap": 256731804.8656,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 27,
+      "float": {
+        "shares": 122160166,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.00015189894224603462,
+      "daysUp": 2,
+      "priorRunPct": 46.87084870848708,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "18,556"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.10"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "122.2M"
+        }
+      ],
+      "passed": 1,
       "quality": "low"
     },
     {
