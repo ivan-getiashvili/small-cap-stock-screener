@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T13:00:42.980Z",
+  "generatedAt": "2026-12-10T13:20:40.193Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
   "universeChecked": 6151,
   "smallCapsInBand": 2950,
-  "investigated": 92,
-  "liveQuotes": 66,
+  "investigated": 99,
+  "liveQuotes": 73,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 146,
+    "edgarFilings": 155,
     "leads": {
-      "8-K": 62,
+      "8-K": 67,
       "PR Newswire": 1,
-      "GlobeNewswire": 5,
+      "GlobeNewswire": 10,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 92,
-    "answered": 92,
+    "requested": 99,
+    "answered": 99,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "MOBIX LABS, INC",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 2.2025,
-      "preMarketChangePct": 26.21776504297994,
+      "preMarketPrice": 2.1087,
+      "preMarketChangePct": 20.84240687679081,
       "prevClose": 1.745,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:00 AM ET",
-      "preMarketVolume": 20409549.946681,
-      "preMarketDollarVolume": 44952033.7575649,
-      "relVolume": 4.7783977818663645,
+      "lastTradeAt": "Dec 10, 2026 8:21 AM ET",
+      "preMarketVolume": 22223207.946681,
+      "preMarketDollarVolume": 46862078.59716622,
+      "relVolume": 5.203021518641782,
       "avgVolume50": 4271212,
       "sharesOutstanding": 2778912,
-      "marketCap": 6120553.680000001,
+      "marketCap": 5859891.7343999995,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 79,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2023-11-14"
       },
-      "floatRotation": 7.34443909943208,
+      "floatRotation": 7.99708948922492,
       "daysUp": 1,
       "priorRunPct": 17.905405405405414,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "26.2%"
+          "detail": "20.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "20,409,550"
+          "detail": "22,223,208"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.20"
+          "detail": "$2.11"
         },
         {
           "name": "Float <10M",
@@ -128,53 +128,54 @@
       "quality": "medium"
     },
     {
-      "symbol": "ACIU",
-      "name": "AC Immune SA",
-      "legalName": "AC Immune SA",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.3798,
-      "preMarketChangePct": 16.087804878048786,
-      "prevClose": 2.05,
+      "symbol": "VRA",
+      "name": "Vera Bradley Inc.",
+      "legalName": "Vera Bradley, Inc.",
+      "business": "Leather & Leather Products",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 6.22,
+      "preMarketChangePct": 17.803030303030294,
+      "prevClose": 5.28,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:00 AM ET",
-      "preMarketVolume": 422870.050632,
-      "preMarketDollarVolume": 1006346.1464940336,
-      "relVolume": 2.04506350172167,
-      "avgVolume50": 206776,
-      "sharesOutstanding": 101742231,
-      "marketCap": 242126161.3338,
+      "lastTradeAt": "Dec 10, 2026 8:21 AM ET",
+      "preMarketVolume": 144270,
+      "preMarketDollarVolume": 897359.3999999999,
+      "relVolume": 1.3647199046483909,
+      "avgVolume50": 105714,
+      "sharesOutstanding": 28688664,
+      "marketCap": 178443490.07999998,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 27,
+      "bestPriorSpikePct": 36,
       "float": {
-        "shares": 101742231,
+        "shares": 28688664,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
+        "asOf": "2026-09-08"
       },
-      "floatRotation": 0.0041562883620273675,
+      "floatRotation": 0.0050288155628299734,
       "daysUp": 1,
-      "priorRunPct": -9.691629955947146,
+      "priorRunPct": -5.035971223021572,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "IVA Stock Falls 83% on Delay in Phase III MASH Study Results",
-        "subject": "FDA / clinical",
+        "headline": "Sportsman's Warehouse (SPWH) Surpasses Q3 Earnings Estimates",
+        "subject": "Earnings or guidance",
         "date": "2026-12-09"
       },
       "leads": [
-        "GlobeNewswire"
+        "GlobeNewswire",
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "16.1%"
+          "detail": "17.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "422,870"
+          "detail": "144,270"
         },
         {
           "name": "News catalyst",
@@ -184,12 +185,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.38"
+          "detail": "$6.22"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "101.7M"
+          "detail": "28.7M"
         }
       ],
       "passed": 4,
@@ -198,22 +199,90 @@
   ],
   "alsoRan": [
     {
+      "symbol": "PBYI",
+      "name": "Puma Biotechnology Inc",
+      "legalName": "PUMA BIOTECHNOLOGY, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 9.18,
+      "preMarketChangePct": 11.407766990291256,
+      "prevClose": 8.24,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 6:53 AM ET",
+      "preMarketVolume": 4,
+      "preMarketDollarVolume": 36.72,
+      "relVolume": 0.000012185536986151137,
+      "avgVolume50": 328258,
+      "sharesOutstanding": 51698356,
+      "marketCap": 474590908.08,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 22,
+      "float": {
+        "shares": 51698356,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-02"
+      },
+      "floatRotation": 7.73718994081746e-8,
+      "daysUp": 2,
+      "priorRunPct": 5.708787684413089,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Puma Biotechnology Presents Clinical Data on Alisertib at the San Antonio Breast Cancer Symposium 2026",
+        "subject": "FDA / clinical",
+        "date": "2026-12-10"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "4"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$9.18"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "51.7M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "CRVO",
       "name": "CervoMed Inc.",
       "legalName": "CervoMed Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.25,
-      "preMarketChangePct": 7.142857142857138,
+      "preMarketPrice": 2.23,
+      "preMarketChangePct": 6.190476190476185,
       "prevClose": 2.1,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:00 AM ET",
-      "preMarketVolume": 194883.111458,
-      "preMarketDollarVolume": 438487.0007805,
-      "relVolume": 0.5077262663852957,
+      "lastTradeAt": "Dec 10, 2026 8:20 AM ET",
+      "preMarketVolume": 202968.045086,
+      "preMarketDollarVolume": 452618.74054178,
+      "relVolume": 0.5287898317923065,
       "avgVolume50": 383835,
       "sharesOutstanding": 15128540,
-      "marketCap": 34039215,
+      "marketCap": 33736644.2,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 82,
       "float": {
@@ -221,7 +290,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-04"
       },
-      "floatRotation": 0.01288181883103062,
+      "floatRotation": 0.01341623481750387,
       "daysUp": 1,
       "priorRunPct": 1.4492753623188528,
       "extended": false,
@@ -239,12 +308,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.1%"
+          "detail": "6.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "194,883"
+          "detail": "202,968"
         },
         {
           "name": "News catalyst",
@@ -254,7 +323,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.25"
+          "detail": "$2.23"
         },
         {
           "name": "Float <10M",
@@ -334,39 +403,39 @@
       "quality": "low"
     },
     {
-      "symbol": "BRLT",
-      "name": "Brilliant Earth Group Inc. Class A",
-      "legalName": "Brilliant Earth Group, Inc.",
-      "business": "Jewelry, Silverware & Plated Ware",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.2048,
-      "preMarketChangePct": 6.619469026548691,
-      "prevClose": 1.13,
+      "symbol": "MATW",
+      "name": "Matthews International Corporation Class A",
+      "legalName": "MATTHEWS INTERNATIONAL CORP",
+      "business": "Nonferrous Foundries (Castings)",
+      "sector": "Telecommunications",
+      "preMarketPrice": 18,
+      "preMarketChangePct": 6.6350710900474,
+      "prevClose": 16.88,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 7:50 AM ET",
-      "preMarketVolume": 5189,
-      "preMarketDollarVolume": 6251.707200000001,
-      "relVolume": 0.04572611913993655,
-      "avgVolume50": 113480,
-      "sharesOutstanding": 9583332,
-      "marketCap": 11545998.3936,
+      "lastTradeAt": "Dec 10, 2026 8:21 AM ET",
+      "preMarketVolume": 23378.336929,
+      "preMarketDollarVolume": 420810.06472200004,
+      "relVolume": 0.040571964702656456,
+      "avgVolume50": 576219,
+      "sharesOutstanding": 31213173,
+      "marketCap": 561837114,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 26,
+      "bestPriorSpikePct": 8,
       "float": {
-        "shares": 9583332,
+        "shares": 31213173,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2021-11-09"
+        "asOf": "2026-10-31"
       },
-      "floatRotation": 0.0005414609448989141,
+      "floatRotation": 0.0007489894388180273,
       "daysUp": 1,
-      "priorRunPct": -1.7391304347826104,
+      "priorRunPct": -11.437565582371457,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Brilliant Earth Authorizes New $20 Mln Share Buyback Program ",
-        "subject": null,
-        "date": "2026-12-10"
+        "headline": "Should You Buy MATW for Its Recovery Despite an Earnings Premium?",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-08"
       },
       "leads": [
         "8-K"
@@ -380,7 +449,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,189"
+          "detail": "23,378"
         },
         {
           "name": "News catalyst",
@@ -389,120 +458,52 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.20"
+          "ok": true,
+          "detail": "$18.00"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "9.6M"
+          "ok": false,
+          "detail": "31.2M"
         }
       ],
       "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "TROO",
-      "name": "TROOPS Inc. Ordinary Shares",
-      "legalName": "Troops, Inc. /Cayman Islands/",
-      "business": "Miscellaneous Business Credit Institution",
-      "sector": "Finance",
-      "preMarketPrice": 2.1,
-      "preMarketChangePct": 5.52233556102709,
-      "prevClose": 1.9901,
+      "symbol": "DLTH",
+      "name": "Duluth Holdings Inc. Class B",
+      "legalName": "DULUTH HOLDINGS INC.",
+      "business": "Retail-Apparel & Accessory Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 4.15,
+      "preMarketChangePct": 5.597964376590336,
+      "prevClose": 3.93,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 7:58 AM ET",
-      "preMarketVolume": 137209,
-      "preMarketDollarVolume": 288138.9,
-      "relVolume": 0.3965749960258393,
-      "avgVolume50": 345985,
-      "sharesOutstanding": 122160166,
-      "marketCap": 256536348.60000002,
+      "lastTradeAt": "Dec 10, 2026 8:13 AM ET",
+      "preMarketVolume": 4182.182022,
+      "preMarketDollarVolume": 17356.0553913,
+      "relVolume": 0.030228343599343708,
+      "avgVolume50": 138353,
+      "sharesOutstanding": 38005001.0178117,
+      "marketCap": 157720754.22391856,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 27,
+      "bestPriorSpikePct": 45,
       "float": {
-        "shares": 122160166,
+        "shares": 38005001.0178117,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
+        "asOf": "2026-12-10"
       },
-      "floatRotation": 0.0011231893709116277,
-      "daysUp": 2,
-      "priorRunPct": 46.87084870848708,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "137,209"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.10"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "122.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ASYS",
-      "name": "Amtech Systems Inc.",
-      "legalName": "AMTECH SYSTEMS INC",
-      "business": "Special Industry Machinery, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 11.96,
-      "preMarketChangePct": 5.47,
-      "prevClose": 11.339717455200532,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 10, 2026 7:59 AM ET",
-      "preMarketVolume": 1210.795712,
-      "preMarketDollarVolume": 14481.116715520002,
-      "relVolume": 0.0029667930490350786,
-      "avgVolume50": 408116,
-      "sharesOutstanding": 17508101,
-      "marketCap": 209396887.96,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
-      "float": {
-        "shares": 17508101,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-04"
-      },
-      "floatRotation": 0.0000691563129547859,
+      "floatRotation": 0.00011004293935000681,
       "daysUp": 1,
-      "priorRunPct": -7.807570977917982,
+      "priorRunPct": -4.146341463414622,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Amtech Systems, Inc. Q4 Sales Increase ",
-        "subject": null,
-        "date": "2026-12-09"
+        "headline": "Duluth Holdings Inc. Announces Third Quarter 2026 Financial Results",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-10"
       },
       "leads": [
         "8-K"
@@ -511,12 +512,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.5%"
+          "detail": "5.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,211"
+          "detail": "4,182"
         },
         {
           "name": "News catalyst",
@@ -526,15 +527,84 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$11.96"
+          "detail": "$4.15"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "17.5M"
+          "detail": "38.0M"
         }
       ],
       "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "RENT",
+      "name": "Rent the Runway Inc. Class A",
+      "legalName": "Rent the Runway, Inc.",
+      "business": "Retail-Retail Stores, NEC",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.77,
+      "preMarketChangePct": 9.937888198757758,
+      "prevClose": 1.61,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 8:20 AM ET",
+      "preMarketVolume": 2753.743797,
+      "preMarketDollarVolume": 4874.12652069,
+      "relVolume": 0.037645679325759754,
+      "avgVolume50": 73149,
+      "sharesOutstanding": 38035960,
+      "marketCap": 67323649.2,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 18,
+      "float": {
+        "shares": 38035960,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-04"
+      },
+      "floatRotation": 0.0000723984302486384,
+      "daysUp": 1,
+      "priorRunPct": -7.471264367816086,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Rent the Runway, Inc. Announces Third Quarter 2026 Results",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-10"
+      },
+      "leads": [
+        "GlobeNewswire",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,754"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.77"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "38.0M"
+        }
+      ],
+      "passed": 1,
       "quality": "low"
     },
     {
@@ -543,17 +613,17 @@
       "legalName": "Vyome Holdings, Inc",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 1.25,
-      "preMarketChangePct": 5.042016806722694,
+      "preMarketPrice": 1.2797,
+      "preMarketChangePct": 7.537815126050431,
       "prevClose": 1.19,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 4:45 AM ET",
-      "preMarketVolume": 31,
-      "preMarketDollarVolume": 38.75,
-      "relVolume": 0.002971340937410141,
+      "lastTradeAt": "Dec 10, 2026 8:07 AM ET",
+      "preMarketVolume": 97,
+      "preMarketDollarVolume": 124.13090000000001,
+      "relVolume": 0.00929742164286399,
       "avgVolume50": 10433,
       "sharesOutstanding": 7018528,
-      "marketCap": 8773160,
+      "marketCap": 8981610.2816,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -561,7 +631,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 0.000004416880576667928,
+      "floatRotation": 0.00001382056180441255,
       "daysUp": 1,
       "priorRunPct": 15.533980582524265,
       "extended": false,
@@ -579,12 +649,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.0%"
+          "detail": "7.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "31"
+          "detail": "97"
         },
         {
           "name": "News catalyst",
@@ -594,7 +664,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.25"
+          "detail": "$1.28"
         },
         {
           "name": "Float <10M",
