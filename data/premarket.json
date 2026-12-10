@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T11:20:34.935Z",
+  "generatedAt": "2026-12-10T11:40:37.118Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
   "universeChecked": 6154,
   "smallCapsInBand": 2951,
-  "investigated": 82,
-  "liveQuotes": 50,
+  "investigated": 83,
+  "liveQuotes": 51,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 130,
+    "edgarFilings": 133,
     "leads": {
-      "8-K": 54,
+      "8-K": 56,
       "PR Newswire": 0,
       "GlobeNewswire": 6,
       "prior-session gainer": 25
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 82,
-    "answered": 82,
+    "requested": 83,
+    "answered": 83,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,91 +57,90 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
+  "shortlist": [],
+  "watchlist": [],
+  "alsoRan": [
     {
-      "symbol": "APUS",
-      "name": "Apimeds Pharmaceuticals US Inc.",
-      "legalName": "Apimeds Pharmaceuticals US, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 3.5932,
-      "preMarketChangePct": 12.993710691823892,
-      "prevClose": 3.18,
+      "symbol": "MOBX",
+      "name": "Mobix Labs Inc. Class A",
+      "legalName": "MOBIX LABS, INC",
+      "business": "Semiconductors & Related Devices",
+      "sector": "Technology",
+      "preMarketPrice": 1.92,
+      "preMarketChangePct": 10.02865329512893,
+      "prevClose": 1.745,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 6:20 AM ET",
-      "preMarketVolume": 1665753.66008,
-      "preMarketDollarVolume": 5985386.051399456,
-      "relVolume": 13.22719567455969,
-      "avgVolume50": 125934,
-      "sharesOutstanding": 1847626,
-      "marketCap": 6638889.743199999,
+      "lastTradeAt": "Dec 10, 2026 6:40 AM ET",
+      "preMarketVolume": 4889203.106045,
+      "preMarketDollarVolume": 9387269.9636064,
+      "relVolume": 1.1446875280470743,
+      "avgVolume50": 4271212,
+      "sharesOutstanding": 2778912,
+      "marketCap": 5335511.04,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 60,
+      "bestPriorSpikePct": 79,
       "float": {
-        "shares": 1847626,
+        "shares": 2778912,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
+        "asOf": "2023-11-14"
       },
-      "floatRotation": 0.9015643101363588,
-      "daysUp": 0,
-      "priorRunPct": -3.3434650455927013,
+      "floatRotation": 1.7593947221232626,
+      "daysUp": 1,
+      "priorRunPct": 17.905405405405414,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "MindWave Innovations Signs Agreement to Build and Operate MEDSChain, a Pharmaceutical Track-and-Trace Platform for DataMEDS AI (NASDAQ: MEDS)",
-        "subject": "Contract or partnership",
-        "date": "2026-12-10"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "GlobeNewswire"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.0%"
+          "detail": "10.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,665,754"
+          "detail": "4,889,203"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.59"
+          "ok": false,
+          "detail": "$1.92"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "1.8M"
+          "detail": "2.8M"
         }
       ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
-  "watchlist": [],
-  "alsoRan": [
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "NTH",
       "name": "Nth Cycle Holdings Inc.",
       "legalName": "NTH CYCLE HOLDINGS, INC.",
       "business": "Industrial Inorganic Chemicals",
       "sector": "Industrials",
-      "preMarketPrice": 3.71,
-      "preMarketChangePct": 7.5362318840579645,
+      "preMarketPrice": 3.67,
+      "preMarketChangePct": 6.376811594202891,
       "prevClose": 3.45,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 6:20 AM ET",
-      "preMarketVolume": 44981.416242,
-      "preMarketDollarVolume": 166881.05425781998,
+      "lastTradeAt": "Dec 10, 2026 6:39 AM ET",
+      "preMarketVolume": 60439.416242,
+      "preMarketDollarVolume": 221812.65760814,
       "relVolume": null,
       "avgVolume50": null,
       "sharesOutstanding": null,
@@ -167,12 +166,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.5%"
+          "detail": "6.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "44,981"
+          "ok": true,
+          "detail": "60,439"
         },
         {
           "name": "News catalyst",
@@ -182,12 +181,81 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.71"
+          "detail": "$3.67"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "unknown"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "DLTH",
+      "name": "Duluth Holdings Inc. Class B",
+      "legalName": "DULUTH HOLDINGS INC.",
+      "business": "Retail-Apparel & Accessory Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 4.24,
+      "preMarketChangePct": 7.888040712468195,
+      "prevClose": 3.93,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 6:22 AM ET",
+      "preMarketVolume": 1010.182022,
+      "preMarketDollarVolume": 4283.17177328,
+      "relVolume": 0.007301482598859439,
+      "avgVolume50": 138353,
+      "sharesOutstanding": 38005001.0178117,
+      "marketCap": 161141204.31552163,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 45,
+      "float": {
+        "shares": 38005001.0178117,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-10"
+      },
+      "floatRotation": 0.000026580239309204614,
+      "daysUp": 1,
+      "priorRunPct": -4.146341463414622,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "DULUTH HOLDINGS INC. Q3 Loss Drops ",
+        "subject": null,
+        "date": "2026-12-10"
+      },
+      "leads": [
+        "GlobeNewswire",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,010"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.24"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "38.0M"
         }
       ],
       "passed": 2,
