@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T12:20:35.251Z",
+  "generatedAt": "2026-12-10T12:40:36.839Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
   "universeChecked": 6151,
   "smallCapsInBand": 2950,
-  "investigated": 87,
-  "liveQuotes": 57,
+  "investigated": 90,
+  "liveQuotes": 63,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 141,
+    "edgarFilings": 144,
     "leads": {
-      "8-K": 60,
+      "8-K": 61,
       "PR Newswire": 1,
-      "GlobeNewswire": 3,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 87,
-    "answered": 87,
+    "requested": 90,
+    "answered": 90,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "MOBIX LABS, INC",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 2.1584,
-      "preMarketChangePct": 23.690544412607434,
+      "preMarketPrice": 2.26,
+      "preMarketChangePct": 29.512893982808002,
       "prevClose": 1.745,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 7:20 AM ET",
-      "preMarketVolume": 11232916.144146,
-      "preMarketDollarVolume": 24245126.205524724,
-      "relVolume": 2.6299130420466135,
+      "lastTradeAt": "Dec 10, 2026 7:40 AM ET",
+      "preMarketVolume": 18234389.111358,
+      "preMarketDollarVolume": 41209719.39166908,
+      "relVolume": 4.2691369829823484,
       "avgVolume50": 4271212,
       "sharesOutstanding": 2778912,
-      "marketCap": 5998003.6608,
+      "marketCap": 6280341.119999999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 79,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2023-11-14"
       },
-      "floatRotation": 4.042199301073945,
+      "floatRotation": 6.561700806415605,
       "daysUp": 1,
       "priorRunPct": 17.905405405405414,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "23.7%"
+          "detail": "29.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "11,232,916"
+          "detail": "18,234,389"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.16"
+          "detail": "$2.26"
         },
         {
           "name": "Float <10M",
@@ -126,41 +126,313 @@
       ],
       "passed": 4,
       "quality": "medium"
-    }
-  ],
-  "alsoRan": [
+    },
     {
-      "symbol": "BRLT",
-      "name": "Brilliant Earth Group Inc. Class A",
-      "legalName": "Brilliant Earth Group, Inc.",
-      "business": "Jewelry, Silverware & Plated Ware",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.25,
-      "preMarketChangePct": 10.619469026548684,
-      "prevClose": 1.13,
+      "symbol": "ACIU",
+      "name": "AC Immune SA",
+      "legalName": "AC Immune SA",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.3105,
+      "preMarketChangePct": 12.707317073170751,
+      "prevClose": 2.05,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 7:12 AM ET",
-      "preMarketVolume": 2580,
-      "preMarketDollarVolume": 3225,
-      "relVolume": 0.022735283750440607,
-      "avgVolume50": 113480,
-      "sharesOutstanding": 9583332,
-      "marketCap": 11979165,
+      "lastTradeAt": "Dec 10, 2026 7:40 AM ET",
+      "preMarketVolume": 188420.050632,
+      "preMarketDollarVolume": 435344.52698523604,
+      "relVolume": 0.9112278534839633,
+      "avgVolume50": 206776,
+      "sharesOutstanding": 101742231,
+      "marketCap": 235075424.72550002,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 26,
+      "bestPriorSpikePct": 27,
       "float": {
-        "shares": 9583332,
+        "shares": 101742231,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2021-11-09"
+        "asOf": "2025-12-31"
       },
-      "floatRotation": 0.00026921742876068574,
+      "floatRotation": 0.001851935511734552,
       "daysUp": 1,
-      "priorRunPct": -1.7391304347826104,
+      "priorRunPct": -9.691629955947146,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Brilliant Earth Authorizes New $20 Mln Share Buyback Program ",
+        "headline": "IVA Stock Falls 83% on Delay in Phase III MASH Study Results",
+        "subject": "FDA / clinical",
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "188,420"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.31"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "101.7M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "LABT",
+      "name": "Lakewood-Amedex Biotherapeutics Inc.",
+      "legalName": "Lakewood-Amedex Biotherapeutics Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.43,
+      "preMarketChangePct": 6.080287004391665,
+      "prevClose": 3.2334,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 7:39 AM ET",
+      "preMarketVolume": 3537.362637,
+      "preMarketDollarVolume": 12133.15384491,
+      "relVolume": 0.0015533354368763637,
+      "avgVolume50": 2277269,
+      "sharesOutstanding": 8950088,
+      "marketCap": 30698801.84,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 83,
+      "float": {
+        "shares": 8950088,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.0003952321627452155,
+      "daysUp": 1,
+      "priorRunPct": 1186.6693195384003,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Changed the rights of shareholders · Amended the charter or bylaws",
+        "subject": "Changed the rights of shareholders · Amended the charter or bylaws",
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "3,537"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.43"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "9.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "BNAI",
+      "name": "Brand Engagement Network Inc.",
+      "legalName": "Brand Engagement Network Inc.",
+      "business": "Services-Computer Integrated Systems Design",
+      "sector": "Technology",
+      "preMarketPrice": 17.8965,
+      "preMarketChangePct": 5.584070796460179,
+      "prevClose": 16.95,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 7:40 AM ET",
+      "preMarketVolume": 150172.017463,
+      "preMarketDollarVolume": 2687553.5105265793,
+      "relVolume": 1.015203974114911,
+      "avgVolume50": 147923,
+      "sharesOutstanding": 7654882,
+      "marketCap": 136995595.713,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 277,
+      "float": {
+        "shares": 7654882,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-16"
+      },
+      "floatRotation": 0.01961780958387079,
+      "daysUp": 1,
+      "priorRunPct": 4.694255713403322,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "150,172"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$17.90"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "7.7M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "CULP",
+      "name": "Culp Inc.",
+      "legalName": "CULP INC",
+      "business": "Broadwoven Fabric Mills, Cotton",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 3.3328,
+      "preMarketChangePct": 6.820512820512824,
+      "prevClose": 3.12,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 7:40 AM ET",
+      "preMarketVolume": 1312,
+      "preMarketDollarVolume": 4372.6336,
+      "relVolume": 0.016651014036601772,
+      "avgVolume50": 78794,
+      "sharesOutstanding": 12735324,
+      "marketCap": 42444287.8272,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 11,
+      "float": {
+        "shares": 12735324,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-09-09"
+      },
+      "floatRotation": 0.00010302054348990258,
+      "daysUp": 1,
+      "priorRunPct": -7.418397626112759,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Culp, Inc. Reports Net Income of $43 thousand for Second Quarter Fiscal 2027",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-09"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,312"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.33"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "12.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "DLTH",
+      "name": "Duluth Holdings Inc. Class B",
+      "legalName": "DULUTH HOLDINGS INC.",
+      "business": "Retail-Apparel & Accessory Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 4.15,
+      "preMarketChangePct": 5.597964376590336,
+      "prevClose": 3.93,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 7:29 AM ET",
+      "preMarketVolume": 2996.182022,
+      "preMarketDollarVolume": 12434.1553913,
+      "relVolume": 0.02165606833245394,
+      "avgVolume50": 138353,
+      "sharesOutstanding": 38005001.0178117,
+      "marketCap": 157720754.22391856,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 45,
+      "float": {
+        "shares": 38005001.0178117,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-10"
+      },
+      "floatRotation": 0.00007883651997787837,
+      "daysUp": 1,
+      "priorRunPct": -4.146341463414622,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "DULUTH HOLDINGS INC. Q3 Loss Drops ",
         "subject": null,
         "date": "2026-12-10"
       },
@@ -170,81 +442,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.6%"
+          "ok": false,
+          "detail": "5.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "2,580"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.25"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "9.6M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "CRVO",
-      "name": "CervoMed Inc.",
-      "legalName": "CervoMed Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.298,
-      "preMarketChangePct": 9.428571428571427,
-      "prevClose": 2.1,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 7:20 AM ET",
-      "preMarketVolume": 86798.17783,
-      "preMarketDollarVolume": 199462.21265334002,
-      "relVolume": 0.2261340884234111,
-      "avgVolume50": 383835,
-      "sharesOutstanding": 15128540,
-      "marketCap": 34765384.92,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 82,
-      "float": {
-        "shares": 15128540,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
-      },
-      "floatRotation": 0.005737379669816123,
-      "daysUp": 1,
-      "priorRunPct": 1.4492753623188528,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "CervoMed (CRVO) Plans Phase 2b/3 Dementia Trial In Q2 2027; Stroke Data Due Today ",
-        "subject": "FDA / clinical",
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "86,798"
+          "detail": "2,996"
         },
         {
           "name": "News catalyst",
@@ -254,15 +458,15 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.30"
+          "detail": "$4.15"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "15.1M"
+          "detail": "38.0M"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -271,17 +475,17 @@
       "legalName": "AMTECH SYSTEMS INC",
       "business": "Special Industry Machinery, NEC",
       "sector": "Technology",
-      "preMarketPrice": 11.98,
-      "preMarketChangePct": 5.64,
-      "prevClose": 11.34040136312003,
+      "preMarketPrice": 11.97,
+      "preMarketChangePct": 5.56,
+      "prevClose": 11.339522546419097,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 10, 2026 7:20 AM ET",
-      "preMarketVolume": 898.795712,
-      "preMarketDollarVolume": 10767.57262976,
-      "relVolume": 0.0022023045212635622,
+      "lastTradeAt": "Dec 10, 2026 7:32 AM ET",
+      "preMarketVolume": 1098.795712,
+      "preMarketDollarVolume": 13152.584672640001,
+      "relVolume": 0.002692361269835047,
       "avgVolume50": 408116,
       "sharesOutstanding": 17508101,
-      "marketCap": 209747049.98000002,
+      "marketCap": 209571968.97,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 18,
       "float": {
@@ -289,7 +493,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-04"
       },
-      "floatRotation": 0.00005133599080791229,
+      "floatRotation": 0.00006275927423539538,
       "daysUp": 1,
       "priorRunPct": -7.807570977917982,
       "extended": false,
@@ -312,7 +516,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "899"
+          "detail": "1,099"
         },
         {
           "name": "News catalyst",
@@ -322,7 +526,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$11.98"
+          "detail": "$11.97"
         },
         {
           "name": "Float <10M",
@@ -339,17 +543,17 @@
       "legalName": "Troops, Inc. /Cayman Islands/",
       "business": "Miscellaneous Business Credit Institution",
       "sector": "Finance",
-      "preMarketPrice": 2.0996,
-      "preMarketChangePct": 5.502236068539277,
+      "preMarketPrice": 2.1,
+      "preMarketChangePct": 5.52233556102709,
       "prevClose": 1.9901,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 7:16 AM ET",
-      "preMarketVolume": 135654,
-      "preMarketDollarVolume": 284819.1384,
-      "relVolume": 0.39208058152810094,
+      "lastTradeAt": "Dec 10, 2026 7:28 AM ET",
+      "preMarketVolume": 135655,
+      "preMarketDollarVolume": 284875.5,
+      "relVolume": 0.3920834718268133,
       "avgVolume50": 345985,
       "sharesOutstanding": 122160166,
-      "marketCap": 256487484.5336,
+      "marketCap": 256536348.60000002,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 27,
       "float": {
@@ -357,7 +561,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.0011104601806123937,
+      "floatRotation": 0.0011104683665868627,
       "daysUp": 2,
       "priorRunPct": 46.87084870848708,
       "extended": true,
@@ -380,7 +584,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "135,654"
+          "detail": "135,655"
         },
         {
           "name": "News catalyst",
