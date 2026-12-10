@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T14:00:35.328Z",
+  "generatedAt": "2026-12-10T14:20:34.575Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
   "universeChecked": 6151,
   "smallCapsInBand": 2950,
-  "investigated": 104,
-  "liveQuotes": 85,
+  "investigated": 112,
+  "liveQuotes": 92,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 168,
+    "edgarFilings": 177,
     "leads": {
-      "8-K": 73,
-      "PR Newswire": 0,
-      "GlobeNewswire": 7,
+      "8-K": 79,
+      "PR Newswire": 4,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 104,
-    "answered": 104,
+    "requested": 112,
+    "answered": 112,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "MOBIX LABS, INC",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 2.03,
-      "preMarketChangePct": 16.332378223495684,
+      "preMarketPrice": 2.09,
+      "preMarketChangePct": 19.770773638968468,
       "prevClose": 1.745,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:00 AM ET",
-      "preMarketVolume": 23705945.946681,
-      "preMarketDollarVolume": 48123070.27176242,
-      "relVolume": 5.5501684174611325,
+      "lastTradeAt": "Dec 10, 2026 9:20 AM ET",
+      "preMarketVolume": 24345817.946681,
+      "preMarketDollarVolume": 50882759.50856329,
+      "relVolume": 5.6999788225639465,
       "avgVolume50": 4271212,
       "sharesOutstanding": 2778912,
-      "marketCap": 5641191.359999999,
+      "marketCap": 5807926.079999999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 79,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2023-11-14"
       },
-      "floatRotation": 8.530657302815275,
+      "floatRotation": 8.760917203092793,
       "daysUp": 1,
       "priorRunPct": 17.905405405405414,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "16.3%"
+          "detail": "19.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "23,705,946"
+          "detail": "24,345,818"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.03"
+          "detail": "$2.09"
         },
         {
           "name": "Float <10M",
@@ -133,17 +133,17 @@
       "legalName": "Vera Bradley, Inc.",
       "business": "Leather & Leather Products",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 6.13,
-      "preMarketChangePct": 16.09848484848484,
+      "preMarketPrice": 6.1079,
+      "preMarketChangePct": 15.679924242424233,
       "prevClose": 5.28,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:00 AM ET",
-      "preMarketVolume": 199563.742496,
-      "preMarketDollarVolume": 1223325.7415004799,
-      "relVolume": 1.887770233800632,
+      "lastTradeAt": "Dec 10, 2026 9:20 AM ET",
+      "preMarketVolume": 210560.742496,
+      "preMarketDollarVolume": 1286083.9590913183,
+      "relVolume": 1.991796190627542,
       "avgVolume50": 105714,
       "sharesOutstanding": 28688664,
-      "marketCap": 175861510.32,
+      "marketCap": 175227490.8456,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 36,
       "float": {
@@ -151,7 +151,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-09-08"
       },
-      "floatRotation": 0.006956188078190047,
+      "floatRotation": 0.007339510215463501,
       "daysUp": 1,
       "priorRunPct": -5.035971223021572,
       "extended": false,
@@ -169,12 +169,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "16.1%"
+          "detail": "15.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "199,564"
+          "detail": "210,561"
         },
         {
           "name": "News catalyst",
@@ -184,7 +184,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.13"
+          "detail": "$6.11"
         },
         {
           "name": "Float <10M",
@@ -194,24 +194,26 @@
       ],
       "passed": 4,
       "quality": "medium"
-    },
+    }
+  ],
+  "alsoRan": [
     {
       "symbol": "MATW",
       "name": "Matthews International Corporation Class A",
       "legalName": "MATTHEWS INTERNATIONAL CORP",
       "business": "Nonferrous Foundries (Castings)",
       "sector": "Telecommunications",
-      "preMarketPrice": 19.2557,
-      "preMarketChangePct": 14.074052132701434,
+      "preMarketPrice": 20.0247,
+      "preMarketChangePct": 18.629739336492893,
       "prevClose": 16.88,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:00 AM ET",
-      "preMarketVolume": 67671.071673,
-      "preMarketDollarVolume": 1303053.8548137862,
-      "relVolume": 0.11743984782348378,
+      "lastTradeAt": "Dec 10, 2026 9:19 AM ET",
+      "preMarketVolume": 82891.991923,
+      "preMarketDollarVolume": 1659887.270660498,
+      "relVolume": 0.1438550133247949,
       "avgVolume50": 576219,
       "sharesOutstanding": 31213173,
-      "marketCap": 601031495.3361,
+      "marketCap": 625034425.3730999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 8,
       "float": {
@@ -219,16 +221,16 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-31"
       },
-      "floatRotation": 0.0021680292379438644,
+      "floatRotation": 0.0026556733569829635,
       "daysUp": 1,
       "priorRunPct": -11.437565582371457,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Should You Buy MATW for Its Recovery Despite an Earnings Premium?",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-08"
+        "headline": "Matthews International Corporation Enters into Intellectual Property Transfer, License, and Settlement Agreement with Tesla, Inc.",
+        "subject": "Contract or partnership",
+        "date": "2026-12-10"
       },
       "leads": [
         "8-K"
@@ -237,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.1%"
+          "detail": "18.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "67,671"
+          "detail": "82,892"
         },
         {
           "name": "News catalyst",
@@ -251,8 +253,8 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$19.26"
+          "ok": false,
+          "detail": "$20.02"
         },
         {
           "name": "Float <10M",
@@ -260,112 +262,42 @@
           "detail": "31.2M"
         }
       ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
-    {
-      "symbol": "ROLR",
-      "name": "High Roller Technologies Inc.",
-      "legalName": "High Roller Technologies, Inc.",
-      "business": "Services-Amusement & Recreation Services",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.6,
-      "preMarketChangePct": 12.359550561797754,
-      "prevClose": 2.314,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:36 AM ET",
-      "preMarketVolume": 1576,
-      "preMarketDollarVolume": 4097.6,
-      "relVolume": 0.023737442200231954,
-      "avgVolume50": 66393,
-      "sharesOutstanding": 11043795,
-      "marketCap": 28713867,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 46,
-      "float": {
-        "shares": 11043795,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
-      },
-      "floatRotation": 0.00014270456849298634,
-      "daysUp": 0,
-      "priorRunPct": -14.769797421731118,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "High Roller Technologies Launches the ROLR™ Google Android App, Expanding Access to Its Prediction Markets Platform",
-        "subject": null,
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,576"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.60"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "11.0M"
-        }
-      ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "AVX",
-      "name": "Avax One Technology Ltd. Common Shares",
-      "legalName": "AVAX ONE TECHNOLOGY LTD.",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 3.2,
-      "preMarketChangePct": 5.96,
-      "prevClose": 3.020007550018875,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 10, 2026 7:41 AM ET",
-      "preMarketVolume": 12,
-      "preMarketDollarVolume": 38.400000000000006,
-      "relVolume": 0.0002849341089872967,
-      "avgVolume50": 42115,
-      "sharesOutstanding": 9480988,
-      "marketCap": 30339161.6,
+      "symbol": "TOVX",
+      "name": "Theriva Biologics Inc.",
+      "legalName": "Theriva Biologics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.0761,
+      "preMarketChangePct": 11.61827956989246,
+      "prevClose": 1.86,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 9:20 AM ET",
+      "preMarketVolume": 6445,
+      "preMarketDollarVolume": 13380.464499999998,
+      "relVolume": 0.004893259373875385,
+      "avgVolume50": 1317118,
+      "sharesOutstanding": 45892668,
+      "marketCap": 95277768.0348,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
+      "bestPriorSpikePct": 92,
       "float": {
-        "shares": 9480988,
+        "shares": 45892668,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
+        "asOf": "2026-11-10"
       },
-      "floatRotation": 0.000001265690875254773,
-      "daysUp": 2,
-      "priorRunPct": -12.916666666666673,
-      "extended": true,
+      "floatRotation": 0.00014043637645996088,
+      "daysUp": 0,
+      "priorRunPct": -23.77049180327868,
+      "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement)",
-        "subject": "Regulation FD disclosure (company announcement)",
+        "headline": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
         "date": "2026-12-10"
       },
       "leads": [
@@ -374,13 +306,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.0%"
+          "ok": true,
+          "detail": "11.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "12"
+          "detail": "6,445"
         },
         {
           "name": "News catalyst",
@@ -390,12 +322,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.20"
+          "detail": "$2.08"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "9.5M"
+          "ok": false,
+          "detail": "45.9M"
         }
       ],
       "passed": 3,
@@ -407,17 +339,17 @@
       "legalName": "Rent the Runway, Inc.",
       "business": "Retail-Retail Stores, NEC",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.87,
-      "preMarketChangePct": 16.149068322981368,
+      "preMarketPrice": 1.8692,
+      "preMarketChangePct": 16.09937888198757,
       "prevClose": 1.61,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:57 AM ET",
-      "preMarketVolume": 11985.459296,
-      "preMarketDollarVolume": 22412.808883520003,
-      "relVolume": 0.16384994047765522,
+      "lastTradeAt": "Dec 10, 2026 9:19 AM ET",
+      "preMarketVolume": 19465.485132,
+      "preMarketDollarVolume": 36384.8848087344,
+      "relVolume": 0.26610733068121234,
       "avgVolume50": 73149,
       "sharesOutstanding": 38035960,
-      "marketCap": 71127245.2,
+      "marketCap": 71096816.432,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 18,
       "float": {
@@ -425,7 +357,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-04"
       },
-      "floatRotation": 0.00031510863130574334,
+      "floatRotation": 0.0005117653171367307,
       "daysUp": 1,
       "priorRunPct": -7.471264367816086,
       "extended": false,
@@ -448,7 +380,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,985"
+          "detail": "19,465"
         },
         {
           "name": "News catalyst",
@@ -547,10 +479,10 @@
       "preMarketChangePct": 5.309734513274342,
       "prevClose": 1.13,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:56 AM ET",
-      "preMarketVolume": 6875,
-      "preMarketDollarVolume": 8181.25,
-      "relVolume": 0.06058336270708495,
+      "lastTradeAt": "Dec 10, 2026 9:18 AM ET",
+      "preMarketVolume": 9096,
+      "preMarketDollarVolume": 10824.24,
+      "relVolume": 0.08015509340853014,
       "avgVolume50": 113480,
       "sharesOutstanding": 9583332,
       "marketCap": 11404165.08,
@@ -561,7 +493,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2021-11-09"
       },
-      "floatRotation": 0.000717391404158804,
+      "floatRotation": 0.0009491479581423246,
       "daysUp": 1,
       "priorRunPct": -1.7391304347826104,
       "extended": false,
@@ -584,7 +516,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "6,875"
+          "detail": "9,096"
         },
         {
           "name": "News catalyst",
@@ -603,142 +535,6 @@
         }
       ],
       "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "SPAI",
-      "name": "Safe Pro Group Inc.",
-      "legalName": "Safe Pro Group Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.3,
-      "preMarketChangePct": 5.022831050228305,
-      "prevClose": 2.19,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:52 AM ET",
-      "preMarketVolume": 1027,
-      "preMarketDollarVolume": 2362.1,
-      "relVolume": 0.0038182554996635323,
-      "avgVolume50": 268971,
-      "sharesOutstanding": 20342862,
-      "marketCap": 46788582.599999994,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 38,
-      "float": {
-        "shares": 20342862,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
-      },
-      "floatRotation": 0.00005048453850790513,
-      "daysUp": 0,
-      "priorRunPct": -13.779527559055122,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Safe Pro Launches “Ground Truth Scout” App for Government-Issued Samsung Android Mobile Devices Delivering Real-Time AI-Powered Explosive Threat Detection for Drone Operations without Internet Connectivity",
-        "subject": null,
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,027"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.30"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "20.3M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "TOVX",
-      "name": "Theriva Biologics Inc.",
-      "legalName": "Theriva Biologics, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.97,
-      "preMarketChangePct": 5.913978494623649,
-      "prevClose": 1.86,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:00 AM ET",
-      "preMarketVolume": 4131,
-      "preMarketDollarVolume": 8138.07,
-      "relVolume": 0.003136393246466907,
-      "avgVolume50": 1317118,
-      "sharesOutstanding": 45892668,
-      "marketCap": 90408555.96,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 92,
-      "float": {
-        "shares": 45892668,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
-      },
-      "floatRotation": 0.00009001437876743187,
-      "daysUp": 0,
-      "priorRunPct": -23.77049180327868,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,131"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.97"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "45.9M"
-        }
-      ],
-      "passed": 1,
       "quality": "low"
     }
   ]
