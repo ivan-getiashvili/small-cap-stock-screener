@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T05:26:32.051Z",
-  "marketStatus": "POST_MID_GT",
+  "generatedAt": "2026-12-10T11:00:35.561Z",
+  "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
   "universeChecked": 6154,
-  "smallCapsInBand": 2946,
-  "investigated": 76,
-  "liveQuotes": 9,
-  "feedIsLive": false,
+  "smallCapsInBand": 2951,
+  "investigated": 73,
+  "liveQuotes": 40,
+  "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
     "edgarFilings": 117,
     "leads": {
-      "8-K": 49,
+      "8-K": 48,
       "PR Newswire": 0,
-      "GlobeNewswire": 3,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 76,
-    "answered": 76,
+    "requested": 73,
+    "answered": 73,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,75 +58,139 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [
+  "watchlist": [],
+  "alsoRan": [
     {
-      "symbol": "LAES",
-      "name": "SEALSQ Corp Ordinary Shares",
-      "legalName": "SEALSQ Corp",
-      "business": "Semiconductors & Related Devices",
-      "sector": "Technology",
-      "preMarketPrice": 3.5995,
-      "preMarketChangePct": 17.63,
-      "prevClose": 3.0600187027118935,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 10, 2026 12:26 AM ET",
-      "preMarketVolume": 2390619.959873,
-      "preMarketDollarVolume": 8605036.545562863,
-      "relVolume": 0.2189262136972525,
-      "avgVolume50": 10919752,
-      "sharesOutstanding": 191525129,
-      "marketCap": 689394701.8355,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 40,
-      "float": {
-        "shares": 191525129,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
-      },
-      "floatRotation": 0.01248201722852253,
-      "daysUp": 0,
-      "priorRunPct": 31.531531531531513,
+      "symbol": "NTH",
+      "name": "Nth Cycle Holdings Inc.",
+      "legalName": "NTH CYCLE HOLDINGS, INC.",
+      "business": "Industrial Inorganic Chemicals",
+      "sector": "Industrials",
+      "preMarketPrice": 3.73,
+      "preMarketChangePct": 8.1159420289855,
+      "prevClose": 3.45,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 6:00 AM ET",
+      "preMarketVolume": 7951,
+      "preMarketDollarVolume": 29657.23,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": null,
+      "marketCap": null,
+      "floatPctOfShares": null,
+      "bestPriorSpikePct": null,
+      "float": null,
+      "floatRotation": null,
+      "daysUp": 1,
+      "priorRunPct": -65.53446553446554,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "SEALSQ Signs Long-Term Purchase, License and Development Agreements with Texas Instruments",
-        "subject": "Contract or partnership",
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Completed an acquisition or disposal of assets · Sold unregistered shares (dilution) · Changed the rights of shareholders · Changed auditors · Change of control of the company · Executive or board change · Amended the charter or bylaws",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Terminated a material agreement · Completed an acquisition or disposal of assets · Sold unregistered shares (dilution) · Changed the rights of shareholders · Changed auditors · Change of control of the company · Executive or board change · Amended the charter or bylaws",
         "date": "2026-12-09"
       },
       "leads": [
-        "GlobeNewswire"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "17.6%"
+          "ok": false,
+          "detail": "8.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "2,390,620"
+          "ok": false,
+          "detail": "7,951"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.60"
+          "detail": "$3.73"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "191.5M"
+          "detail": "unknown"
         }
       ],
-      "passed": 4,
-      "quality": "medium"
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "HIND",
+      "name": "Vyome Holdings Inc.",
+      "legalName": "Vyome Holdings, Inc",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 1.25,
+      "preMarketChangePct": 5.042016806722694,
+      "prevClose": 1.19,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 4:45 AM ET",
+      "preMarketVolume": 31,
+      "preMarketDollarVolume": 38.75,
+      "relVolume": 0.002971340937410141,
+      "avgVolume50": 10433,
+      "sharesOutstanding": 7018528,
+      "marketCap": 8773160,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 24,
+      "float": {
+        "shares": 7018528,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.000004416880576667928,
+      "daysUp": 1,
+      "priorRunPct": 15.533980582524265,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "31"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.25"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "7.0M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
     }
-  ],
-  "alsoRan": []
+  ]
 }
