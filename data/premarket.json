@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T11:00:35.561Z",
+  "generatedAt": "2026-12-10T11:20:34.935Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-09",
   "universeChecked": 6154,
   "smallCapsInBand": 2951,
-  "investigated": 73,
-  "liveQuotes": 40,
+  "investigated": 82,
+  "liveQuotes": 50,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-09T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 117,
+    "edgarFilings": 130,
     "leads": {
-      "8-K": 48,
+      "8-K": 54,
       "PR Newswire": 0,
-      "GlobeNewswire": 1,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 73,
-    "answered": 73,
+    "requested": 82,
+    "answered": 82,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,7 +57,76 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
+  "shortlist": [
+    {
+      "symbol": "APUS",
+      "name": "Apimeds Pharmaceuticals US Inc.",
+      "legalName": "Apimeds Pharmaceuticals US, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.5932,
+      "preMarketChangePct": 12.993710691823892,
+      "prevClose": 3.18,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 10, 2026 6:20 AM ET",
+      "preMarketVolume": 1665753.66008,
+      "preMarketDollarVolume": 5985386.051399456,
+      "relVolume": 13.22719567455969,
+      "avgVolume50": 125934,
+      "sharesOutstanding": 1847626,
+      "marketCap": 6638889.743199999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 60,
+      "float": {
+        "shares": 1847626,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-16"
+      },
+      "floatRotation": 0.9015643101363588,
+      "daysUp": 0,
+      "priorRunPct": -3.3434650455927013,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "MindWave Innovations Signs Agreement to Build and Operate MEDSChain, a Pharmaceutical Track-and-Trace Platform for DataMEDS AI (NASDAQ: MEDS)",
+        "subject": "Contract or partnership",
+        "date": "2026-12-10"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,665,754"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.59"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.8M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
   "watchlist": [],
   "alsoRan": [
     {
@@ -66,13 +135,13 @@
       "legalName": "NTH CYCLE HOLDINGS, INC.",
       "business": "Industrial Inorganic Chemicals",
       "sector": "Industrials",
-      "preMarketPrice": 3.73,
-      "preMarketChangePct": 8.1159420289855,
+      "preMarketPrice": 3.71,
+      "preMarketChangePct": 7.5362318840579645,
       "prevClose": 3.45,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 6:00 AM ET",
-      "preMarketVolume": 7951,
-      "preMarketDollarVolume": 29657.23,
+      "lastTradeAt": "Dec 10, 2026 6:20 AM ET",
+      "preMarketVolume": 44981.416242,
+      "preMarketDollarVolume": 166881.05425781998,
       "relVolume": null,
       "avgVolume50": null,
       "sharesOutstanding": null,
@@ -98,12 +167,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.1%"
+          "detail": "7.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "7,951"
+          "detail": "44,981"
         },
         {
           "name": "News catalyst",
@@ -113,7 +182,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.73"
+          "detail": "$3.71"
         },
         {
           "name": "Float <10M",
