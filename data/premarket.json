@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T14:20:34.575Z",
-  "marketStatus": "PRE_MID_GT",
-  "prevSession": "2026-12-09",
+  "generatedAt": "2026-12-11T07:25:52.493Z",
+  "marketStatus": "POST_MID_GT",
+  "prevSession": "2026-12-10",
   "universeChecked": 6151,
-  "smallCapsInBand": 2950,
-  "investigated": 112,
-  "liveQuotes": 92,
-  "feedIsLive": true,
+  "smallCapsInBand": 2965,
+  "investigated": 76,
+  "liveQuotes": 21,
+  "feedIsLive": false,
   "discovery": {
-    "since": "2026-12-09T20:30:00.000Z",
+    "since": "2026-12-10T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 177,
+    "edgarFilings": 128,
     "leads": {
-      "8-K": 79,
-      "PR Newswire": 4,
-      "GlobeNewswire": 6,
+      "8-K": 50,
+      "PR Newswire": 2,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 112,
-    "answered": 112,
+    "requested": 76,
+    "answered": 76,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,41 +58,42 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [
+  "watchlist": [],
+  "alsoRan": [
     {
-      "symbol": "MOBX",
-      "name": "Mobix Labs Inc. Class A",
-      "legalName": "MOBIX LABS, INC",
-      "business": "Semiconductors & Related Devices",
-      "sector": "Technology",
-      "preMarketPrice": 2.09,
-      "preMarketChangePct": 19.770773638968468,
-      "prevClose": 1.745,
+      "symbol": "BIOA",
+      "name": "BioAge Labs Inc.",
+      "legalName": "BioAge Labs, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 6.77,
+      "preMarketChangePct": 26.305970149253717,
+      "prevClose": 5.36,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:20 AM ET",
-      "preMarketVolume": 24345817.946681,
-      "preMarketDollarVolume": 50882759.50856329,
-      "relVolume": 5.6999788225639465,
-      "avgVolume50": 4271212,
-      "sharesOutstanding": 2778912,
-      "marketCap": 5807926.079999999,
+      "lastTradeAt": "Dec 11, 2026 1:25 AM ET",
+      "preMarketVolume": 2703.5,
+      "preMarketDollarVolume": 18302.695,
+      "relVolume": 0.0030950412939298954,
+      "avgVolume50": 873494,
+      "sharesOutstanding": 45958509,
+      "marketCap": 311139105.93,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 79,
+      "bestPriorSpikePct": 31,
       "float": {
-        "shares": 2778912,
+        "shares": 45958509,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2023-11-14"
+        "asOf": "2026-10-30"
       },
-      "floatRotation": 8.760917203092793,
+      "floatRotation": 0.00005882479781926781,
       "daysUp": 1,
-      "priorRunPct": 17.905405405405414,
+      "priorRunPct": -12.561174551386618,
       "extended": false,
       "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
+        "found": true,
+        "kind": "news",
+        "headline": "Wednesday's Biotech And Small-Cap Movers: APUS +42%, NXL +39%, VNDA +35%, BIOA +29% ",
+        "subject": "FDA / clinical",
+        "date": "2026-12-10"
       },
       "leads": [
         "prior-session gainer"
@@ -101,80 +102,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "19.8%"
+          "detail": "26.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "24,345,818"
-        },
-        {
-          "name": "News catalyst",
           "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.09"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "2.8M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "VRA",
-      "name": "Vera Bradley Inc.",
-      "legalName": "Vera Bradley, Inc.",
-      "business": "Leather & Leather Products",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 6.1079,
-      "preMarketChangePct": 15.679924242424233,
-      "prevClose": 5.28,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:20 AM ET",
-      "preMarketVolume": 210560.742496,
-      "preMarketDollarVolume": 1286083.9590913183,
-      "relVolume": 1.991796190627542,
-      "avgVolume50": 105714,
-      "sharesOutstanding": 28688664,
-      "marketCap": 175227490.8456,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 36,
-      "float": {
-        "shares": 28688664,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-08"
-      },
-      "floatRotation": 0.007339510215463501,
-      "daysUp": 1,
-      "priorRunPct": -5.035971223021572,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Sportsman's Warehouse (SPWH) Surpasses Q3 Earnings Estimates",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-09"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "15.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "210,561"
+          "detail": "2,704"
         },
         {
           "name": "News catalyst",
@@ -184,121 +117,51 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.11"
+          "detail": "$6.77"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "28.7M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
-    {
-      "symbol": "MATW",
-      "name": "Matthews International Corporation Class A",
-      "legalName": "MATTHEWS INTERNATIONAL CORP",
-      "business": "Nonferrous Foundries (Castings)",
-      "sector": "Telecommunications",
-      "preMarketPrice": 20.0247,
-      "preMarketChangePct": 18.629739336492893,
-      "prevClose": 16.88,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:19 AM ET",
-      "preMarketVolume": 82891.991923,
-      "preMarketDollarVolume": 1659887.270660498,
-      "relVolume": 0.1438550133247949,
-      "avgVolume50": 576219,
-      "sharesOutstanding": 31213173,
-      "marketCap": 625034425.3730999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 8,
-      "float": {
-        "shares": 31213173,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-31"
-      },
-      "floatRotation": 0.0026556733569829635,
-      "daysUp": 1,
-      "priorRunPct": -11.437565582371457,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Matthews International Corporation Enters into Intellectual Property Transfer, License, and Settlement Agreement with Tesla, Inc.",
-        "subject": "Contract or partnership",
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "18.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "82,892"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$20.02"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "31.2M"
+          "detail": "46.0M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "TOVX",
-      "name": "Theriva Biologics Inc.",
-      "legalName": "Theriva Biologics, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.0761,
-      "preMarketChangePct": 11.61827956989246,
-      "prevClose": 1.86,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:20 AM ET",
-      "preMarketVolume": 6445,
-      "preMarketDollarVolume": 13380.464499999998,
-      "relVolume": 0.004893259373875385,
-      "avgVolume50": 1317118,
-      "sharesOutstanding": 45892668,
-      "marketCap": 95277768.0348,
+      "symbol": "SFIX",
+      "name": "Stitch Fix Inc. Class A",
+      "legalName": "Stitch Fix, Inc.",
+      "business": "Retail-Catalog & Mail-Order Houses",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.54,
+      "preMarketChangePct": 14.41,
+      "prevClose": 2.2200856568481777,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 11, 2026 2:20 AM ET",
+      "preMarketVolume": 12580.553305,
+      "preMarketDollarVolume": 31954.6053947,
+      "relVolume": 0.008789734282927565,
+      "avgVolume50": 1431278,
+      "sharesOutstanding": 126456318.83408073,
+      "marketCap": 321199049.83856505,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 92,
+      "bestPriorSpikePct": 17,
       "float": {
-        "shares": 45892668,
+        "shares": 126456318.83408073,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
+        "asOf": "2026-12-11"
       },
-      "floatRotation": 0.00014043637645996088,
-      "daysUp": 0,
-      "priorRunPct": -23.77049180327868,
-      "extended": false,
+      "floatRotation": 0.00009948536712907592,
+      "daysUp": 2,
+      "priorRunPct": -1.0548523206751017,
+      "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-10"
+        "kind": "news",
+        "headline": "Stitch Fix (SFIX) Q1 2027 Earnings Call Transcript",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-11"
       },
       "leads": [
         "8-K"
@@ -307,201 +170,65 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.6%"
+          "detail": "14.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "6,445"
+          "detail": "12,581"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.08"
+          "detail": "$2.54"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "45.9M"
+          "detail": "126.5M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "RENT",
-      "name": "Rent the Runway Inc. Class A",
-      "legalName": "Rent the Runway, Inc.",
-      "business": "Retail-Retail Stores, NEC",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.8692,
-      "preMarketChangePct": 16.09937888198757,
-      "prevClose": 1.61,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:19 AM ET",
-      "preMarketVolume": 19465.485132,
-      "preMarketDollarVolume": 36384.8848087344,
-      "relVolume": 0.26610733068121234,
-      "avgVolume50": 73149,
-      "sharesOutstanding": 38035960,
-      "marketCap": 71096816.432,
+      "symbol": "NX",
+      "name": "Quanex Building Products Corporation",
+      "legalName": "Quanex Building Products CORP",
+      "business": "Rolling Drawing & Extruding of  Nonferrous Metals",
+      "sector": "Industrials",
+      "preMarketPrice": 17.72,
+      "preMarketChangePct": 5.04,
+      "prevClose": 16.869763899466868,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 11, 2026 12:34 AM ET",
+      "preMarketVolume": 603,
+      "preMarketDollarVolume": 10685.16,
+      "relVolume": 0.001607288506954255,
+      "avgVolume50": 375166,
+      "sharesOutstanding": 45826208,
+      "marketCap": 812040405.76,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
+      "bestPriorSpikePct": 22,
       "float": {
-        "shares": 38035960,
+        "shares": 45826208,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-04"
+        "asOf": "2026-08-28"
       },
-      "floatRotation": 0.0005117653171367307,
-      "daysUp": 1,
-      "priorRunPct": -7.471264367816086,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Earnings / results released",
-        "subject": "Earnings / results released",
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "16.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "19,465"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.87"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "38.0M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "CULP",
-      "name": "Culp Inc.",
-      "legalName": "CULP INC",
-      "business": "Broadwoven Fabric Mills, Cotton",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.35,
-      "preMarketChangePct": 7.3717948717948705,
-      "prevClose": 3.12,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 8:32 AM ET",
-      "preMarketVolume": 2335,
-      "preMarketDollarVolume": 7822.25,
-      "relVolume": 0.029634236109348427,
-      "avgVolume50": 78794,
-      "sharesOutstanding": 12735324,
-      "marketCap": 42663335.4,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 11,
-      "float": {
-        "shares": 12735324,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-09"
-      },
-      "floatRotation": 0.00018334829957997143,
-      "daysUp": 1,
-      "priorRunPct": -7.418397626112759,
-      "extended": false,
+      "floatRotation": 0.0000131584092665926,
+      "daysUp": 2,
+      "priorRunPct": 0.21750951604132215,
+      "extended": true,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Culp, Inc. Reports Net Income of $43 thousand for Second Quarter Fiscal 2027",
+        "headline": "Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results",
         "subject": "Earnings or guidance",
-        "date": "2026-12-09"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,335"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.35"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "12.7M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "BRLT",
-      "name": "Brilliant Earth Group Inc. Class A",
-      "legalName": "Brilliant Earth Group, Inc.",
-      "business": "Jewelry, Silverware & Plated Ware",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.19,
-      "preMarketChangePct": 5.309734513274342,
-      "prevClose": 1.13,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 10, 2026 9:18 AM ET",
-      "preMarketVolume": 9096,
-      "preMarketDollarVolume": 10824.24,
-      "relVolume": 0.08015509340853014,
-      "avgVolume50": 113480,
-      "sharesOutstanding": 9583332,
-      "marketCap": 11404165.08,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 26,
-      "float": {
-        "shares": 9583332,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2021-11-09"
-      },
-      "floatRotation": 0.0009491479581423246,
-      "daysUp": 1,
-      "priorRunPct": -1.7391304347826104,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Brilliant Earth Authorizes New $20 Mln Share Buyback Program ",
-        "subject": null,
         "date": "2026-12-10"
       },
       "leads": [
@@ -511,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.3%"
+          "detail": "5.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "9,096"
+          "detail": "603"
         },
         {
           "name": "News catalyst",
@@ -525,18 +252,17 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.19"
+          "ok": true,
+          "detail": "$17.72"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "9.6M"
+          "ok": false,
+          "detail": "45.8M"
         }
       ],
       "passed": 2,
       "quality": "low"
     }
-  ],
-  "frozenAfterPreMarket": true
+  ]
 }
