@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-11T07:25:52.493Z",
+  "generatedAt": "2026-12-12T07:21:45.623Z",
   "marketStatus": "Market Closed",
-  "prevSession": "2026-12-10",
-  "universeChecked": 6151,
-  "smallCapsInBand": 2965,
-  "investigated": 76,
-  "liveQuotes": 21,
+  "prevSession": "2026-12-11",
+  "universeChecked": 6147,
+  "smallCapsInBand": 2952,
+  "investigated": 86,
+  "liveQuotes": 0,
   "feedIsLive": false,
   "discovery": {
-    "since": "2026-12-10T20:30:00.000Z",
+    "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 128,
+    "edgarFilings": 142,
     "leads": {
-      "8-K": 50,
-      "PR Newswire": 2,
-      "GlobeNewswire": 0,
+      "8-K": 57,
+      "PR Newswire": 0,
+      "GlobeNewswire": 5,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 20
+        "inWindow": 14
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 76,
-    "answered": 76,
+    "requested": 86,
+    "answered": 86,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,211 +59,5 @@
   },
   "shortlist": [],
   "watchlist": [],
-  "alsoRan": [
-    {
-      "symbol": "BIOA",
-      "name": "BioAge Labs Inc.",
-      "legalName": "BioAge Labs, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 6.77,
-      "preMarketChangePct": 26.305970149253717,
-      "prevClose": 5.36,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 11, 2026 1:25 AM ET",
-      "preMarketVolume": 2703.5,
-      "preMarketDollarVolume": 18302.695,
-      "relVolume": 0.0030950412939298954,
-      "avgVolume50": 873494,
-      "sharesOutstanding": 45958509,
-      "marketCap": 311139105.93,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 31,
-      "float": {
-        "shares": 45958509,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.00005882479781926781,
-      "daysUp": 1,
-      "priorRunPct": -12.561174551386618,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Wednesday's Biotech And Small-Cap Movers: APUS +42%, NXL +39%, VNDA +35%, BIOA +29% ",
-        "subject": "FDA / clinical",
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "26.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,704"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$6.77"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "46.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SFIX",
-      "name": "Stitch Fix Inc. Class A",
-      "legalName": "Stitch Fix, Inc.",
-      "business": "Retail-Catalog & Mail-Order Houses",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.54,
-      "preMarketChangePct": 14.41,
-      "prevClose": 2.2200856568481777,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 11, 2026 2:20 AM ET",
-      "preMarketVolume": 12580.553305,
-      "preMarketDollarVolume": 31954.6053947,
-      "relVolume": 0.008789734282927565,
-      "avgVolume50": 1431278,
-      "sharesOutstanding": 126456318.83408073,
-      "marketCap": 321199049.83856505,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 17,
-      "float": {
-        "shares": 126456318.83408073,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-11"
-      },
-      "floatRotation": 0.00009948536712907592,
-      "daysUp": 2,
-      "priorRunPct": -1.0548523206751017,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Stitch Fix (SFIX) Q1 2027 Earnings Call Transcript",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-11"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "14.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "12,581"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.54"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "126.5M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "NX",
-      "name": "Quanex Building Products Corporation",
-      "legalName": "Quanex Building Products CORP",
-      "business": "Rolling Drawing & Extruding of  Nonferrous Metals",
-      "sector": "Industrials",
-      "preMarketPrice": 17.72,
-      "preMarketChangePct": 5.04,
-      "prevClose": 16.869763899466868,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 11, 2026 12:34 AM ET",
-      "preMarketVolume": 603,
-      "preMarketDollarVolume": 10685.16,
-      "relVolume": 0.001607288506954255,
-      "avgVolume50": 375166,
-      "sharesOutstanding": 45826208,
-      "marketCap": 812040405.76,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
-      "float": {
-        "shares": 45826208,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-08-28"
-      },
-      "floatRotation": 0.0000131584092665926,
-      "daysUp": 2,
-      "priorRunPct": 0.21750951604132215,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-10"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "603"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$17.72"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "45.8M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    }
-  ],
-  "frozenAfterPreMarket": true
+  "alsoRan": []
 }
