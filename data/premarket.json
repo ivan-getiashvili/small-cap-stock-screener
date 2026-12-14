@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T12:00:41.018Z",
+  "generatedAt": "2026-12-14T12:20:37.374Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-11",
   "universeChecked": 6143,
   "smallCapsInBand": 2951,
-  "investigated": 97,
-  "liveQuotes": 65,
+  "investigated": 101,
+  "liveQuotes": 70,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 168,
+    "edgarFilings": 176,
     "leads": {
-      "8-K": 67,
+      "8-K": 70,
       "PR Newswire": 1,
-      "GlobeNewswire": 7,
+      "GlobeNewswire": 8,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 97,
-    "answered": 97,
+    "requested": 101,
+    "answered": 101,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,108 +57,110 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
+  "shortlist": [],
+  "watchlist": [],
+  "alsoRan": [
     {
-      "symbol": "XPON",
-      "name": "Expion Energy Inc.",
-      "legalName": "Expion Energy, Inc.",
-      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-      "sector": "Miscellaneous",
-      "preMarketPrice": 3.83,
-      "preMarketChangePct": 58.26,
-      "prevClose": 2.4200682421331985,
+      "symbol": "DFSC",
+      "name": "DEFSEC Technologies Inc.",
+      "legalName": "DEFSEC Technologies Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 5.43,
+      "preMarketChangePct": 14.32,
+      "prevClose": 4.749825052484255,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:00 AM ET",
-      "preMarketVolume": 9366114.322131,
-      "preMarketDollarVolume": 35872217.85376173,
-      "relVolume": 2.9406546101501267,
-      "avgVolume50": 3185044,
-      "sharesOutstanding": 1012498,
-      "marketCap": 3877867.34,
+      "lastTradeAt": "Dec 14, 2026 7:17 AM ET",
+      "preMarketVolume": 731,
+      "preMarketDollarVolume": 3969.33,
+      "relVolume": 0.0002296763887959396,
+      "avgVolume50": 3182739,
+      "sharesOutstanding": 1579174,
+      "marketCap": 8574914.82,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 80,
+      "bestPriorSpikePct": 86,
       "float": {
-        "shares": 1012498,
+        "shares": 1579174,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
+        "asOf": "2024-09-30"
       },
-      "floatRotation": 9.250501553712699,
+      "floatRotation": 0.00046290022505436385,
       "daysUp": 0,
-      "priorRunPct": -2.570815450643789,
+      "priorRunPct": -20.524017467248907,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy’s (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
-        "subject": "Merger or acquisition",
-        "date": "2026-12-14"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "GlobeNewswire"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "58.3%"
+          "detail": "14.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "9,366,114"
+          "ok": false,
+          "detail": "731"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.83"
+          "detail": "$5.43"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "1.0M"
+          "detail": "1.6M"
         }
       ],
-      "passed": 5,
-      "quality": "high"
+      "passed": 3,
+      "quality": "low"
     },
     {
-      "symbol": "STI",
-      "name": "Solidion Technology Inc.",
-      "legalName": "Solidion Technology Inc.",
-      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-      "sector": "Miscellaneous",
-      "preMarketPrice": 3.07,
-      "preMarketChangePct": 12.04,
-      "prevClose": 2.7400928239914313,
+      "symbol": "PBM",
+      "name": "Psyence Biomedical Ltd. Common Shares",
+      "legalName": "PSYENCE BIOMEDICAL LTD.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 1.49,
+      "preMarketChangePct": 12.03,
+      "prevClose": 1.3300008926180487,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:00 AM ET",
-      "preMarketVolume": 167882,
-      "preMarketDollarVolume": 515397.74,
-      "relVolume": 1.427155414250982,
-      "avgVolume50": 117634,
-      "sharesOutstanding": 9411893,
-      "marketCap": 28894511.509999998,
+      "lastTradeAt": "Dec 14, 2026 7:20 AM ET",
+      "preMarketVolume": 20086,
+      "preMarketDollarVolume": 29928.14,
+      "relVolume": 0.22894985808893092,
+      "avgVolume50": 87731,
+      "sharesOutstanding": 2293277,
+      "marketCap": 3416982.73,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 294,
+      "bestPriorSpikePct": 104,
       "float": {
-        "shares": 9411893,
+        "shares": 2293277,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
+        "asOf": "2026-03-31"
       },
-      "floatRotation": 0.017837219356403648,
+      "floatRotation": 0.008758645379515864,
       "daysUp": 1,
-      "priorRunPct": -17.999999999999996,
+      "priorRunPct": -36.95652173913044,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy’s (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
-        "subject": "Merger or acquisition",
+        "headline": "Psyence BioMed Announces Export of First Ibogaine Consignment for its U.S. Program in Texas",
+        "subject": null,
         "date": "2026-12-14"
       },
       "leads": [
@@ -172,8 +174,8 @@
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "167,882"
+          "ok": false,
+          "detail": "20,086"
         },
         {
           "name": "News catalyst",
@@ -182,90 +184,222 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.07"
+          "ok": false,
+          "detail": "$1.49"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "9.4M"
+          "detail": "2.3M"
         }
       ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
-  "watchlist": [
+      "passed": 3,
+      "quality": "low"
+    },
     {
-      "symbol": "CRMD",
-      "name": "CorMedix Inc.",
-      "legalName": "CorMedix Inc.",
-      "business": "Pharmaceutical Preparations",
+      "symbol": "SCLX",
+      "name": "Scilex Holding Company",
+      "legalName": "Scilex Holding Co",
+      "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 6.0251,
-      "preMarketChangePct": 13.47,
-      "prevClose": 5.309861637437208,
+      "preMarketPrice": 1.62,
+      "preMarketChangePct": 11.72,
+      "prevClose": 1.4500537056928036,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:00 AM ET",
-      "preMarketVolume": 74001.317142,
-      "preMarketDollarVolume": 445865.3359122642,
-      "relVolume": 0.0659718208540346,
-      "avgVolume50": 1121711,
-      "sharesOutstanding": 79537626,
-      "marketCap": 479222150.4126,
+      "lastTradeAt": "Dec 14, 2026 7:11 AM ET",
+      "preMarketVolume": 1783,
+      "preMarketDollarVolume": 2888.46,
+      "relVolume": 0.015856358995793574,
+      "avgVolume50": 112447,
+      "sharesOutstanding": 8493000,
+      "marketCap": 13758660,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
+      "bestPriorSpikePct": 25,
       "float": {
-        "shares": 79537626,
+        "shares": 8493000,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
+        "asOf": "2026-08-10"
       },
-      "floatRotation": 0.0009303938382822741,
+      "floatRotation": 0.0002099375956670199,
       "daysUp": 0,
-      "priorRunPct": -5.791855203619915,
+      "priorRunPct": -18.543046357615893,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "CorMedix Therapeutics Announces Novel Agreement with Medicare Advantage Provider, Establishing Separate Payment Reimbursement for DefenCath® Beginning January 2027",
-        "subject": "Contract or partnership",
-        "date": "2026-12-14"
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-11"
       },
       "leads": [
-        "GlobeNewswire"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.5%"
+          "detail": "11.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "74,001"
+          "ok": false,
+          "detail": "1,783"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.62"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "8.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "IART",
+      "name": "Integra LifeSciences Holdings Corporation",
+      "legalName": "INTEGRA LIFESCIENCES HOLDINGS CORP",
+      "business": "Surgical & Medical Instruments & Apparatus",
+      "sector": "Health Care",
+      "preMarketPrice": 14.5,
+      "preMarketChangePct": 10.22,
+      "prevClose": 13.155507167483215,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 7:02 AM ET",
+      "preMarketVolume": 205,
+      "preMarketDollarVolume": 2972.5,
+      "relVolume": 0.00025299990003418586,
+      "avgVolume50": 810277,
+      "sharesOutstanding": 77800976,
+      "marketCap": 1128114152,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 24,
+      "float": {
+        "shares": 77800976,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-22"
+      },
+      "floatRotation": 0.000002634928384445974,
+      "daysUp": 0,
+      "priorRunPct": -4.392666157372034,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Executive or board change",
+        "subject": "Executive or board change",
+        "date": "2026-12-11"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "205"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.03"
+          "detail": "$14.50"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "79.5M"
+          "detail": "77.8M"
         }
       ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "QXL",
+      "name": "Quantum X Labs Inc.",
+      "legalName": "QUANTUM X LABS INC.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 2.68,
+      "preMarketChangePct": 6.77,
+      "prevClose": 2.5100683712653367,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 7:20 AM ET",
+      "preMarketVolume": 57043,
+      "preMarketDollarVolume": 152875.24000000002,
+      "relVolume": 0.9875352734449389,
+      "avgVolume50": 57763,
+      "sharesOutstanding": 22125921,
+      "marketCap": 59297468.28,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 14,
+      "float": {
+        "shares": 22125921,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-18"
+      },
+      "floatRotation": 0.002578107370084165,
+      "daysUp": 0,
+      "priorRunPct": -37.85714285714286,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
+        "date": "2026-12-11"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "57,043"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.68"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "22.1M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "SMID",
       "name": "Smith-Midland Corporation",
@@ -403,68 +537,68 @@
       "quality": "low"
     },
     {
-      "symbol": "SCLX",
-      "name": "Scilex Holding Company",
-      "legalName": "Scilex Holding Co",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 1.59,
-      "preMarketChangePct": 9.66,
-      "prevClose": 1.4499361663322998,
+      "symbol": "RPGL",
+      "name": "Republic Power Group Limited Class A Ordinary Shares",
+      "legalName": "Republic Power Group Ltd",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 22.91,
+      "preMarketChangePct": 10.09,
+      "prevClose": 20.810246162230904,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 5:08 AM ET",
-      "preMarketVolume": 1402,
-      "preMarketDollarVolume": 2229.1800000000003,
-      "relVolume": 0.012468096080820298,
-      "avgVolume50": 112447,
-      "sharesOutstanding": 8493000,
-      "marketCap": 13503870,
+      "lastTradeAt": "Dec 14, 2026 7:13 AM ET",
+      "preMarketVolume": 835,
+      "preMarketDollarVolume": 19129.85,
+      "relVolume": 0.0009125942376504687,
+      "avgVolume50": 914974,
+      "sharesOutstanding": 7046001.978831109,
+      "marketCap": 161423905.3350207,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 25,
+      "bestPriorSpikePct": 174,
       "float": {
-        "shares": 8493000,
+        "shares": 7046001.978831109,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-08-10"
+        "asOf": "2026-12-14"
       },
-      "floatRotation": 0.00016507712233604144,
+      "floatRotation": 0.00011850692101828244,
       "daysUp": 0,
-      "priorRunPct": -18.543046357615893,
-      "extended": false,
+      "priorRunPct": 92.7437641723356,
+      "extended": true,
       "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract)",
-        "subject": "Entered a material agreement (deal, partnership or contract)",
-        "date": "2026-12-11"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.7%"
+          "ok": true,
+          "detail": "10.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,402"
+          "detail": "835"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.59"
+          "detail": "$22.91"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "8.5M"
+          "detail": "7.0M"
         }
       ],
       "passed": 2,
