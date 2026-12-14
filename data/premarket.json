@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-14T13:40:35.198Z",
+  "generatedAt": "2026-12-14T14:00:37.653Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-11",
   "universeChecked": 6143,
   "smallCapsInBand": 2951,
-  "investigated": 121,
-  "liveQuotes": 90,
+  "investigated": 122,
+  "liveQuotes": 92,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 209,
+    "edgarFilings": 214,
     "leads": {
-      "8-K": 84,
+      "8-K": 87,
       "PR Newswire": 3,
       "GlobeNewswire": 10,
       "prior-session gainer": 25
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 121,
-    "answered": 121,
+    "requested": 122,
+    "answered": 122,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "MultiSensor AI Holdings, Inc.",
       "business": "Optical Instruments & Lenses",
       "sector": "Technology",
-      "preMarketPrice": 2.9701,
-      "preMarketChangePct": 40.1,
-      "prevClose": 2.1199857244825124,
+      "preMarketPrice": 3.3199,
+      "preMarketChangePct": 56.6,
+      "prevClose": 2.1199872286079184,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:40 AM ET",
-      "preMarketVolume": 12902650.77558,
-      "preMarketDollarVolume": 38322163.068550155,
-      "relVolume": 570.0057773272663,
+      "lastTradeAt": "Dec 14, 2026 9:00 AM ET",
+      "preMarketVolume": 17566394.52558,
+      "preMarketDollarVolume": 58318673.18547305,
+      "relVolume": 776.0379274421276,
       "avgVolume50": 22636,
       "sharesOutstanding": 2218278,
-      "marketCap": 6588507.4878,
+      "marketCap": 7364461.1322,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 102,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 5.816516584296468,
+      "floatRotation": 7.918932850427224,
       "daysUp": 0,
       "priorRunPct": -19.961240310077525,
       "extended": false,
@@ -100,12 +100,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "40.1%"
+          "detail": "56.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "12,902,651"
+          "detail": "17,566,395"
         },
         {
           "name": "News catalyst",
@@ -115,7 +115,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.97"
+          "detail": "$3.32"
         },
         {
           "name": "Float <10M",
@@ -128,6 +128,74 @@
     }
   ],
   "watchlist": [
+    {
+      "symbol": "XLAB",
+      "name": "Exascale Labs Holdings Inc. Class A",
+      "legalName": "Exascale Labs Holdings Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 2.4748,
+      "preMarketChangePct": 18.98,
+      "prevClose": 2.0800134476382586,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 9:00 AM ET",
+      "preMarketVolume": 1176487,
+      "preMarketDollarVolume": 2911570.0276,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 64334789.2243648,
+      "marketCap": 159215736.372458,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 64334789.2243648,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-14"
+      },
+      "floatRotation": 0.0182869488527747,
+      "daysUp": 0,
+      "priorRunPct": -0.8310249307479171,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "19.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,176,487"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.47"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "64.3M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
     {
       "symbol": "BARK",
       "name": "BARK Inc. Class A",
@@ -202,17 +270,17 @@
       "legalName": "CorMedix Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 6,
+      "preMarketPrice": 5.9997,
       "preMarketChangePct": 12.99,
-      "prevClose": 5.31020444287105,
+      "prevClose": 5.309938932648906,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:40 AM ET",
-      "preMarketVolume": 163360.674333,
-      "preMarketDollarVolume": 980164.0459980001,
-      "relVolume": 0.14563526107259356,
+      "lastTradeAt": "Dec 14, 2026 9:00 AM ET",
+      "preMarketVolume": 176426.674333,
+      "preMarketDollarVolume": 1058507.1179957,
+      "relVolume": 0.15728353767859993,
       "avgVolume50": 1121711,
       "sharesOutstanding": 79537626,
-      "marketCap": 477225756,
+      "marketCap": 477201894.7122,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 19,
       "float": {
@@ -220,7 +288,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 0.002053879183331421,
+      "floatRotation": 0.002218153636280268,
       "daysUp": 0,
       "priorRunPct": -5.791855203619915,
       "extended": false,
@@ -243,7 +311,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "163,361"
+          "detail": "176,427"
         },
         {
           "name": "News catalyst",
@@ -267,121 +335,54 @@
   ],
   "alsoRan": [
     {
-      "symbol": "ARTV",
-      "name": "Artiva Biotherapeutics Inc.",
-      "legalName": "Artiva Biotherapeutics, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 4.62,
-      "preMarketChangePct": 17.407878017789074,
-      "prevClose": 3.935,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 14, 2026 8:38 AM ET",
-      "preMarketVolume": 24387.091703,
-      "preMarketDollarVolume": 112668.36366786,
-      "relVolume": 0.06946345741687032,
-      "avgVolume50": 351078,
-      "sharesOutstanding": 49432351,
-      "marketCap": 228377461.62,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 117,
-      "float": {
-        "shares": 49432351,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.0004933427443699775,
-      "daysUp": 0,
-      "priorRunPct": -5.635491606714625,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Change of control of the company · Executive or board change · Regulation FD disclosure (company announcement)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Change of control of the company · Executive or board change · Regulation FD disclosure (company announcement)",
-        "date": "2026-12-11"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "17.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "24,387"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$4.62"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "49.4M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "XLAB",
-      "name": "Exascale Labs Holdings Inc. Class A",
-      "legalName": "Exascale Labs Holdings Inc.",
+      "symbol": "QXL",
+      "name": "Quantum X Labs Inc.",
+      "legalName": "QUANTUM X LABS INC.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 2.28,
-      "preMarketChangePct": 9.62,
-      "prevClose": 2.0799124247400105,
+      "preMarketPrice": 2.65,
+      "preMarketChangePct": 5.58,
+      "prevClose": 2.5099450653532864,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:40 AM ET",
-      "preMarketVolume": 156871,
-      "preMarketDollarVolume": 357665.87999999995,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 64334789.2243648,
-      "marketCap": 146683319.43155172,
+      "lastTradeAt": "Dec 14, 2026 9:00 AM ET",
+      "preMarketVolume": 180213,
+      "preMarketDollarVolume": 477564.45,
+      "relVolume": 3.1198691203711717,
+      "avgVolume50": 57763,
+      "sharesOutstanding": 22125921,
+      "marketCap": 58633690.65,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
+      "bestPriorSpikePct": 14,
       "float": {
-        "shares": 64334789.2243648,
+        "shares": 22125921,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-14"
+        "asOf": "2026-11-18"
       },
-      "floatRotation": 0.002438354145420748,
+      "floatRotation": 0.008144881291043207,
       "daysUp": 0,
-      "priorRunPct": -0.8310249307479171,
+      "priorRunPct": -37.85714285714286,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Exascale Announces Approximately $59 Million in Three-Year GPU Compute Agreements with Fluxion AI",
-        "subject": "Contract or partnership",
+        "headline": "Quantum X Labs Publishes Mathematical Proofs of Perfect Secrecy in Quantum Encryption, Supported by Real Quantum Hardware Experiments",
+        "subject": "Hot-sector announcement",
         "date": "2026-12-14"
       },
       "leads": [
-        "GlobeNewswire"
+        "GlobeNewswire",
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.6%"
+          "detail": "5.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "156,871"
+          "detail": "180,213"
         },
         {
           "name": "News catalyst",
@@ -391,50 +392,50 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.28"
+          "detail": "$2.65"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "64.3M"
+          "detail": "22.1M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "QXL",
-      "name": "Quantum X Labs Inc.",
-      "legalName": "QUANTUM X LABS INC.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.7283,
-      "preMarketChangePct": 8.7,
-      "prevClose": 2.509935602575897,
+      "symbol": "APUS",
+      "name": "Apimeds Pharmaceuticals US Inc.",
+      "legalName": "Apimeds Pharmaceuticals US, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.4465,
+      "preMarketChangePct": 5.08,
+      "prevClose": 3.279881994670727,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:40 AM ET",
-      "preMarketVolume": 97017,
-      "preMarketDollarVolume": 264691.4811,
-      "relVolume": 1.6795699669338504,
-      "avgVolume50": 57763,
-      "sharesOutstanding": 22125921,
-      "marketCap": 60366150.264299996,
+      "lastTradeAt": "Dec 14, 2026 8:59 AM ET",
+      "preMarketVolume": 9066,
+      "preMarketDollarVolume": 31245.968999999997,
+      "relVolume": 0.07199009004716757,
+      "avgVolume50": 125934,
+      "sharesOutstanding": 1847626,
+      "marketCap": 6367843.009,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 14,
+      "bestPriorSpikePct": 60,
       "float": {
-        "shares": 22125921,
+        "shares": 1847626,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-18"
+        "asOf": "2026-11-16"
       },
-      "floatRotation": 0.00438476662734175,
-      "daysUp": 0,
-      "priorRunPct": -37.85714285714286,
+      "floatRotation": 0.004906837206231131,
+      "daysUp": 1,
+      "priorRunPct": 37.681159420289866,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
         "date": "2026-12-11"
       },
       "leads": [
@@ -444,12 +445,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.7%"
+          "detail": "5.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "97,017"
+          "ok": false,
+          "detail": "9,066"
         },
         {
           "name": "News catalyst",
@@ -459,12 +460,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.73"
+          "detail": "$3.45"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "22.1M"
+          "ok": true,
+          "detail": "1.8M"
         }
       ],
       "passed": 3,
@@ -607,6 +608,74 @@
       "quality": "low"
     },
     {
+      "symbol": "ETS",
+      "name": "Elite Express Holding Inc. Class A",
+      "legalName": "Elite Express Holding Inc.",
+      "business": "Trucking & Courier Services (No Air)",
+      "sector": "Industrials",
+      "preMarketPrice": 2.4,
+      "preMarketChangePct": 13.475177304964522,
+      "prevClose": 2.115,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 8:49 AM ET",
+      "preMarketVolume": 4099,
+      "preMarketDollarVolume": 9837.6,
+      "relVolume": 0.01936559830675032,
+      "avgVolume50": 211664,
+      "sharesOutstanding": 48716672,
+      "marketCap": 116920012.8,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 35,
+      "float": {
+        "shares": 48716672,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-13"
+      },
+      "floatRotation": 0.00008413957340928379,
+      "daysUp": 0,
+      "priorRunPct": 10.732984293193732,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "4,099"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.40"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "48.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "CITR",
       "name": "CitroTech Inc.",
       "legalName": "CitroTech Inc.",
@@ -680,17 +749,17 @@
       "legalName": "Tonix Pharmaceuticals Holding Corp.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.6699,
-      "preMarketChangePct": 6.8,
-      "prevClose": 2.4999063670411985,
+      "preMarketPrice": 2.7,
+      "preMarketChangePct": 8,
+      "prevClose": 2.5,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:39 AM ET",
-      "preMarketVolume": 4120.19,
-      "preMarketDollarVolume": 11000.495281,
-      "relVolume": 0.008606572444362746,
+      "lastTradeAt": "Dec 14, 2026 9:00 AM ET",
+      "preMarketVolume": 4272.19,
+      "preMarketDollarVolume": 11534.913,
+      "relVolume": 0.008924081833867389,
       "avgVolume50": 478726,
       "sharesOutstanding": 19431516,
-      "marketCap": 51880204.5684,
+      "marketCap": 52465093.2,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 15,
       "float": {
@@ -698,7 +767,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.00021203646694370113,
+      "floatRotation": 0.00021985881081023218,
       "daysUp": 0,
       "priorRunPct": -13.293051359516614,
       "extended": false,
@@ -716,12 +785,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.8%"
+          "detail": "8.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,120"
+          "detail": "4,272"
         },
         {
           "name": "News catalyst",
@@ -731,7 +800,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.67"
+          "detail": "$2.70"
         },
         {
           "name": "Float <10M",
@@ -748,17 +817,17 @@
       "legalName": "SYNTEC OPTICS HOLDINGS, INC.",
       "business": "Optical Instruments & Lenses",
       "sector": "Technology",
-      "preMarketPrice": 7.4998,
-      "preMarketChangePct": 6.38,
-      "prevClose": 7.050009400263207,
+      "preMarketPrice": 7.55,
+      "preMarketChangePct": 7.09,
+      "prevClose": 7.050144738070782,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:38 AM ET",
-      "preMarketVolume": 9439,
-      "preMarketDollarVolume": 70790.6122,
-      "relVolume": 0.02578039007896081,
+      "lastTradeAt": "Dec 14, 2026 9:00 AM ET",
+      "preMarketVolume": 10846,
+      "preMarketDollarVolume": 81887.3,
+      "relVolume": 0.02962327691454698,
       "avgVolume50": 366131,
       "sharesOutstanding": 40279878,
-      "marketCap": 302091029.0244,
+      "marketCap": 304113078.9,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 33,
       "float": {
@@ -766,7 +835,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.00023433536715280023,
+      "floatRotation": 0.00026926595954436603,
       "daysUp": 0,
       "priorRunPct": -22.303370786516858,
       "extended": false,
@@ -784,12 +853,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.4%"
+          "detail": "7.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "9,439"
+          "detail": "10,846"
         },
         {
           "name": "News catalyst",
@@ -799,7 +868,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.50"
+          "detail": "$7.55"
         },
         {
           "name": "Float <10M",
@@ -811,71 +880,139 @@
       "quality": "low"
     },
     {
-      "symbol": "ZYBT",
-      "name": "Zhengye Biotechnology Holding Limited Class A Ordinary Shares",
-      "legalName": "Zhengye Biotechnology Holding Ltd",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.66,
-      "preMarketChangePct": 5.063291139240497,
-      "prevClose": 1.58,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 14, 2026 8:38 AM ET",
-      "preMarketVolume": 125,
-      "preMarketDollarVolume": 207.5,
-      "relVolume": 0.000019096182275962442,
-      "avgVolume50": 6545811,
-      "sharesOutstanding": 47391376,
-      "marketCap": 78669684.16,
+      "symbol": "DFSC",
+      "name": "DEFSEC Technologies Inc.",
+      "legalName": "DEFSEC Technologies Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 5.04,
+      "preMarketChangePct": 6.11,
+      "prevClose": 4.749787955894827,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 8:55 AM ET",
+      "preMarketVolume": 2936,
+      "preMarketDollarVolume": 14797.44,
+      "relVolume": 0.000922475892619533,
+      "avgVolume50": 3182739,
+      "sharesOutstanding": 1579174,
+      "marketCap": 7959036.96,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 84,
+      "bestPriorSpikePct": 86,
       "float": {
-        "shares": 47391376,
+        "shares": 1579174,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
+        "asOf": "2024-09-30"
       },
-      "floatRotation": 0.0000026376106910253037,
+      "floatRotation": 0.0018591998095206735,
       "daysUp": 0,
-      "priorRunPct": -5.389221556886219,
+      "priorRunPct": -20.524017467248907,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Zhengye Biotechnology Holding Limited Announces H5+H7 Avian Influenza Vaccine Technology Transfer Agreement, Expanding Poultry Vaccine Portfolio",
-        "subject": "Contract or partnership",
-        "date": "2026-12-14"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "GlobeNewswire"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.1%"
+          "detail": "6.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "125"
+          "detail": "2,936"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.04"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "OSS",
+      "name": "One Stop Systems Inc.",
+      "legalName": "ONE STOP SYSTEMS, INC.",
+      "business": "Electronic Computers",
+      "sector": "Technology",
+      "preMarketPrice": 5.2587,
+      "preMarketChangePct": 5.915407854984901,
+      "prevClose": 4.965,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 8:58 AM ET",
+      "preMarketVolume": 27153.583844,
+      "preMarketDollarVolume": 142792.5513604428,
+      "relVolume": 0.02791855217355542,
+      "avgVolume50": 972600,
+      "sharesOutstanding": 25037445,
+      "marketCap": 131664412.0215,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 57,
+      "float": {
+        "shares": 25037445,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-23"
+      },
+      "floatRotation": 0.001084518961259825,
+      "daysUp": 0,
+      "priorRunPct": -10.54054054054054,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "27,154"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.66"
+          "ok": true,
+          "detail": "$5.26"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "47.4M"
+          "detail": "25.0M"
         }
       ],
-      "passed": 1,
+      "passed": 2,
       "quality": "low"
     }
   ]
