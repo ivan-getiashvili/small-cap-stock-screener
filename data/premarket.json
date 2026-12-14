@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T11:00:36.793Z",
+  "generatedAt": "2026-12-14T11:20:38.499Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-11",
   "universeChecked": 6147,
   "smallCapsInBand": 2953,
-  "investigated": 81,
-  "liveQuotes": 44,
+  "investigated": 91,
+  "liveQuotes": 53,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 142,
+    "edgarFilings": 159,
     "leads": {
-      "8-K": 57,
-      "PR Newswire": 0,
-      "GlobeNewswire": 0,
+      "8-K": 62,
+      "PR Newswire": 3,
+      "GlobeNewswire": 8,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 81,
-    "answered": 81,
+    "requested": 91,
+    "answered": 91,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,77 +57,149 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
-  "watchlist": [],
-  "alsoRan": [
+  "shortlist": [
     {
-      "symbol": "AVTX",
-      "name": "Avalo Therapeutics Inc.",
-      "legalName": "Avalo Therapeutics, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 8.5,
-      "preMarketChangePct": 19.55,
-      "prevClose": 7.109995817649519,
+      "symbol": "XPON",
+      "name": "Expion Energy Inc.",
+      "legalName": "Expion Energy, Inc.",
+      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+      "sector": "Miscellaneous",
+      "preMarketPrice": 2.9912,
+      "preMarketChangePct": 23.6,
+      "prevClose": 2.420064724919094,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 5:45 AM ET",
-      "preMarketVolume": 1272,
-      "preMarketDollarVolume": 10812,
-      "relVolume": 0.0014231658279088189,
-      "avgVolume50": 893782,
-      "sharesOutstanding": 57823083,
-      "marketCap": 491496205.5,
+      "lastTradeAt": "Dec 14, 2026 6:20 AM ET",
+      "preMarketVolume": 4341970.498966,
+      "preMarketDollarVolume": 12987702.156507099,
+      "relVolume": 1.3632372108410433,
+      "avgVolume50": 3185044,
+      "sharesOutstanding": 1012498,
+      "marketCap": 3028584.0176,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 34,
+      "bestPriorSpikePct": 80,
       "float": {
-        "shares": 57823083,
+        "shares": 1012498,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-02"
+        "asOf": "2026-11-13"
       },
-      "floatRotation": 0.000021998135242979,
+      "floatRotation": 4.288374395767695,
       "daysUp": 0,
-      "priorRunPct": -14.091470951792331,
+      "priorRunPct": -2.570815450643789,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
-        "date": "2026-12-11"
+        "kind": "news",
+        "headline": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-14"
       },
       "leads": [
-        "8-K"
+        "PR Newswire",
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "19.6%"
+          "detail": "23.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,272"
+          "ok": true,
+          "detail": "4,341,970"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$8.50"
+          "detail": "$2.99"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "57.8M"
+          "ok": true,
+          "detail": "1.0M"
         }
       ],
-      "passed": 3,
-      "quality": "low"
-    },
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "STI",
+      "name": "Solidion Technology Inc.",
+      "legalName": "Solidion Technology Inc.",
+      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+      "sector": "Miscellaneous",
+      "preMarketPrice": 2.9293,
+      "preMarketChangePct": 6.91,
+      "prevClose": 2.7399681975493406,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 6:20 AM ET",
+      "preMarketVolume": 69489,
+      "preMarketDollarVolume": 203554.1277,
+      "relVolume": 0.5907220701497866,
+      "avgVolume50": 117634,
+      "sharesOutstanding": 9411893,
+      "marketCap": 27570258.1649,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 294,
+      "float": {
+        "shares": 9411893,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 0.007383105609041667,
+      "daysUp": 1,
+      "priorRunPct": -17.999999999999996,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "PR Newswire",
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "69,489"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.93"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "9.4M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
     {
       "symbol": "ETS",
       "name": "Elite Express Holding Inc. Class A",
@@ -270,17 +342,17 @@
       "legalName": "Greenland Mines Ltd",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 4.34,
-      "preMarketChangePct": 6.242350061199508,
+      "preMarketPrice": 4.29,
+      "preMarketChangePct": 5.018359853121177,
       "prevClose": 4.085,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 14, 2026 5:58 AM ET",
-      "preMarketVolume": 4400,
-      "preMarketDollarVolume": 19096,
-      "relVolume": 0.0006612630454800191,
+      "lastTradeAt": "Dec 14, 2026 6:17 AM ET",
+      "preMarketVolume": 5441,
+      "preMarketDollarVolume": 23341.89,
+      "relVolume": 0.00081771187055836,
       "avgVolume50": 6653933,
       "sharesOutstanding": 14819209,
-      "marketCap": 64315367.059999995,
+      "marketCap": 63574406.61,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 31,
       "float": {
@@ -288,7 +360,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.000296911933693627,
+      "floatRotation": 0.0003671585980061419,
       "daysUp": 0,
       "priorRunPct": -20.058708414872804,
       "extended": false,
@@ -306,12 +378,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.2%"
+          "detail": "5.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,400"
+          "detail": "5,441"
         },
         {
           "name": "News catalyst",
@@ -321,7 +393,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.34"
+          "detail": "$4.29"
         },
         {
           "name": "Float <10M",
