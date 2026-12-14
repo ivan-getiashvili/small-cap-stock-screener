@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T12:20:37.374Z",
+  "generatedAt": "2026-12-14T12:40:36.059Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-11",
   "universeChecked": 6143,
   "smallCapsInBand": 2951,
-  "investigated": 101,
-  "liveQuotes": 70,
+  "investigated": 103,
+  "liveQuotes": 74,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 176,
+    "edgarFilings": 188,
     "leads": {
-      "8-K": 70,
+      "8-K": 73,
       "PR Newswire": 1,
-      "GlobeNewswire": 8,
+      "GlobeNewswire": 7,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 101,
-    "answered": 101,
+    "requested": 103,
+    "answered": 103,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,161 +58,94 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [],
-  "alsoRan": [
+  "watchlist": [
     {
-      "symbol": "DFSC",
-      "name": "DEFSEC Technologies Inc.",
-      "legalName": "DEFSEC Technologies Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 5.43,
-      "preMarketChangePct": 14.32,
-      "prevClose": 4.749825052484255,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:17 AM ET",
-      "preMarketVolume": 731,
-      "preMarketDollarVolume": 3969.33,
-      "relVolume": 0.0002296763887959396,
-      "avgVolume50": 3182739,
-      "sharesOutstanding": 1579174,
-      "marketCap": 8574914.82,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 86,
-      "float": {
-        "shares": 1579174,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2024-09-30"
-      },
-      "floatRotation": 0.00046290022505436385,
-      "daysUp": 0,
-      "priorRunPct": -20.524017467248907,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "14.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "731"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.43"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "1.6M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "PBM",
-      "name": "Psyence Biomedical Ltd. Common Shares",
-      "legalName": "PSYENCE BIOMEDICAL LTD.",
+      "symbol": "CRMD",
+      "name": "CorMedix Inc.",
+      "legalName": "CorMedix Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 1.49,
-      "preMarketChangePct": 12.03,
-      "prevClose": 1.3300008926180487,
+      "preMarketPrice": 6.0916,
+      "preMarketChangePct": 14.72,
+      "prevClose": 5.30997210599721,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:20 AM ET",
-      "preMarketVolume": 20086,
-      "preMarketDollarVolume": 29928.14,
-      "relVolume": 0.22894985808893092,
-      "avgVolume50": 87731,
-      "sharesOutstanding": 2293277,
-      "marketCap": 3416982.73,
+      "lastTradeAt": "Dec 14, 2026 7:39 AM ET",
+      "preMarketVolume": 96738.25872,
+      "preMarketDollarVolume": 589290.7768187519,
+      "relVolume": 0.086241695695237,
+      "avgVolume50": 1121711,
+      "sharesOutstanding": 79537626,
+      "marketCap": 484511402.5416,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 104,
+      "bestPriorSpikePct": 19,
       "float": {
-        "shares": 2293277,
+        "shares": 79537626,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-03-31"
+        "asOf": "2026-11-09"
       },
-      "floatRotation": 0.008758645379515864,
-      "daysUp": 1,
-      "priorRunPct": -36.95652173913044,
+      "floatRotation": 0.0012162578088513731,
+      "daysUp": 0,
+      "priorRunPct": -5.791855203619915,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "Psyence BioMed Announces Export of First Ibogaine Consignment for its U.S. Program in Texas",
-        "subject": null,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
         "date": "2026-12-14"
       },
       "leads": [
-        "GlobeNewswire"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.0%"
+          "detail": "14.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "20,086"
+          "ok": true,
+          "detail": "96,738"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.49"
+          "ok": true,
+          "detail": "$6.09"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "2.3M"
+          "ok": false,
+          "detail": "79.5M"
         }
       ],
-      "passed": 3,
-      "quality": "low"
-    },
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
     {
       "symbol": "SCLX",
       "name": "Scilex Holding Company",
       "legalName": "Scilex Holding Co",
       "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 1.62,
-      "preMarketChangePct": 11.72,
-      "prevClose": 1.4500537056928036,
+      "preMarketPrice": 1.61,
+      "preMarketChangePct": 11.03,
+      "prevClose": 1.4500585427361974,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:11 AM ET",
-      "preMarketVolume": 1783,
-      "preMarketDollarVolume": 2888.46,
-      "relVolume": 0.015856358995793574,
+      "lastTradeAt": "Dec 14, 2026 7:25 AM ET",
+      "preMarketVolume": 2997,
+      "preMarketDollarVolume": 4825.17,
+      "relVolume": 0.02665255631541971,
       "avgVolume50": 112447,
       "sharesOutstanding": 8493000,
-      "marketCap": 13758660,
+      "marketCap": 13673730,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 25,
       "float": {
@@ -220,7 +153,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-08-10"
       },
-      "floatRotation": 0.0002099375956670199,
+      "floatRotation": 0.000352878841398799,
       "daysUp": 0,
       "priorRunPct": -18.543046357615893,
       "extended": false,
@@ -238,12 +171,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.7%"
+          "detail": "11.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,783"
+          "detail": "2,997"
         },
         {
           "name": "News catalyst",
@@ -253,7 +186,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.62"
+          "detail": "$1.61"
         },
         {
           "name": "Float <10M",
@@ -338,17 +271,17 @@
       "legalName": "QUANTUM X LABS INC.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 2.68,
-      "preMarketChangePct": 6.77,
-      "prevClose": 2.5100683712653367,
+      "preMarketPrice": 2.73,
+      "preMarketChangePct": 8.76,
+      "prevClose": 2.5101140125045975,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:20 AM ET",
-      "preMarketVolume": 57043,
-      "preMarketDollarVolume": 152875.24000000002,
-      "relVolume": 0.9875352734449389,
+      "lastTradeAt": "Dec 14, 2026 7:39 AM ET",
+      "preMarketVolume": 63109,
+      "preMarketDollarVolume": 172287.57,
+      "relVolume": 1.0925505946713294,
       "avgVolume50": 57763,
       "sharesOutstanding": 22125921,
-      "marketCap": 59297468.28,
+      "marketCap": 60403764.33,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 14,
       "float": {
@@ -356,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-18"
       },
-      "floatRotation": 0.002578107370084165,
+      "floatRotation": 0.002852265449198702,
       "daysUp": 0,
       "priorRunPct": -37.85714285714286,
       "extended": false,
@@ -374,12 +307,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.8%"
+          "detail": "8.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "57,043"
+          "detail": "63,109"
         },
         {
           "name": "News catalyst",
@@ -389,7 +322,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.68"
+          "detail": "$2.73"
         },
         {
           "name": "Float <10M",
@@ -463,6 +396,74 @@
           "name": "Float <10M",
           "ok": true,
           "detail": "5.3M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "OPI",
+      "name": "Office Properties Income Trust Common shares of beneficial interest",
+      "legalName": "OFFICE PROPERTIES INCOME TRUST",
+      "business": "Real Estate",
+      "sector": "Finance",
+      "preMarketPrice": 14.5,
+      "preMarketChangePct": 18.078175895765476,
+      "prevClose": 12.28,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 7:28 AM ET",
+      "preMarketVolume": 9,
+      "preMarketDollarVolume": 130.5,
+      "relVolume": 0.000021089037918090177,
+      "avgVolume50": 426762,
+      "sharesOutstanding": 21953601,
+      "marketCap": 318327214.5,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 79,
+      "float": {
+        "shares": 21953601,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 4.0995552392520934e-7,
+      "daysUp": 0,
+      "priorRunPct": -6.402439024390243,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "18.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "9"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$14.50"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "22.0M"
         }
       ],
       "passed": 2,
@@ -605,71 +606,139 @@
       "quality": "low"
     },
     {
-      "symbol": "PLYX",
-      "name": "Polaryx Therapeutics Inc.",
-      "legalName": "Polaryx Therapeutics, Inc.",
+      "symbol": "TNXP",
+      "name": "Tonix Pharmaceuticals Holding Corp.",
+      "legalName": "Tonix Pharmaceuticals Holding Corp.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.2106,
-      "preMarketChangePct": 7.31,
-      "prevClose": 2.0600130463144164,
+      "preMarketPrice": 2.6747,
+      "preMarketChangePct": 6.99,
+      "prevClose": 2.4999532666604356,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 6:43 AM ET",
-      "preMarketVolume": 10571,
-      "preMarketDollarVolume": 23368.2526,
-      "relVolume": 0.11083152475911888,
-      "avgVolume50": 95379,
-      "sharesOutstanding": 49845993,
-      "marketCap": 110189552.1258,
+      "lastTradeAt": "Dec 14, 2026 7:39 AM ET",
+      "preMarketVolume": 2989.88,
+      "preMarketDollarVolume": 7997.0320360000005,
+      "relVolume": 0.0062454932466588405,
+      "avgVolume50": 478726,
+      "sharesOutstanding": 19431516,
+      "marketCap": 51973475.8452,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 70,
+      "bestPriorSpikePct": 15,
       "float": {
-        "shares": 49845993,
+        "shares": 19431516,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-31"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 0.0002120732151930447,
+      "floatRotation": 0.0001538675623662096,
       "daysUp": 0,
-      "priorRunPct": 18.656716417910445,
+      "priorRunPct": -13.293051359516614,
       "extended": false,
       "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-14"
       },
       "leads": [
-        "prior-session gainer"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.3%"
+          "detail": "7.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "10,571"
+          "detail": "2,990"
         },
         {
           "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
+          "ok": true,
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.21"
+          "detail": "$2.67"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "49.8M"
+          "detail": "19.4M"
         }
       ],
-      "passed": 1,
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "QUIK",
+      "name": "QuickLogic Corporation",
+      "legalName": "QUICKLOGIC Corp",
+      "business": "Semiconductors & Related Devices",
+      "sector": "Technology",
+      "preMarketPrice": 10.09,
+      "preMarketChangePct": 5.43,
+      "prevClose": 9.57033102532486,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 7:38 AM ET",
+      "preMarketVolume": 1014.070116,
+      "preMarketDollarVolume": 10231.96747044,
+      "relVolume": 0.0035608770107556334,
+      "avgVolume50": 284781,
+      "sharesOutstanding": 18782235,
+      "marketCap": 189512751.15,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 18782235,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.00005399091833320156,
+      "daysUp": 0,
+      "priorRunPct": -14.07464650088777,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-11"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,014"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$10.09"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "18.8M"
+        }
+      ],
+      "passed": 2,
       "quality": "low"
     }
   ]
