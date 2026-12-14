@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T13:00:37.927Z",
+  "generatedAt": "2026-12-14T13:20:47.270Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-11",
   "universeChecked": 6143,
   "smallCapsInBand": 2951,
-  "investigated": 106,
-  "liveQuotes": 78,
+  "investigated": 109,
+  "liveQuotes": 82,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 192,
+    "edgarFilings": 204,
     "leads": {
-      "8-K": 76,
-      "PR Newswire": 1,
-      "GlobeNewswire": 6,
+      "8-K": 81,
+      "PR Newswire": 2,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 106,
-    "answered": 106,
+    "requested": 109,
+    "answered": 109,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,41 +57,40 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
-  "watchlist": [
+  "shortlist": [
     {
-      "symbol": "CRMD",
-      "name": "CorMedix Inc.",
-      "legalName": "CorMedix Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 5.995,
-      "preMarketChangePct": 12.9,
-      "prevClose": 5.310008857395926,
+      "symbol": "MSAI",
+      "name": "MultiSensor AI Holdings Inc.",
+      "legalName": "MultiSensor AI Holdings, Inc.",
+      "business": "Optical Instruments & Lenses",
+      "sector": "Technology",
+      "preMarketPrice": 3.4183,
+      "preMarketChangePct": 61.24,
+      "prevClose": 2.120007442322004,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 8:00 AM ET",
-      "preMarketVolume": 106558.904392,
-      "preMarketDollarVolume": 638820.63183004,
-      "relVolume": 0.09499675441535298,
-      "avgVolume50": 1121711,
-      "sharesOutstanding": 79537626,
-      "marketCap": 476828067.87,
+      "lastTradeAt": "Dec 14, 2026 8:20 AM ET",
+      "preMarketVolume": 8833750.204152,
+      "preMarketDollarVolume": 30196408.32285278,
+      "relVolume": 390.2522620671496,
+      "avgVolume50": 22636,
+      "sharesOutstanding": 2218278,
+      "marketCap": 7582739.6874,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
+      "bestPriorSpikePct": 102,
       "float": {
-        "shares": 79537626,
+        "shares": 2218278,
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-09"
       },
-      "floatRotation": 0.00133972950603278,
+      "floatRotation": 3.9822556975059027,
       "daysUp": 0,
-      "priorRunPct": -5.791855203619915,
+      "priorRunPct": -19.961240310077525,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement)",
-        "subject": "Regulation FD disclosure (company announcement)",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
         "date": "2026-12-14"
       },
       "leads": [
@@ -101,12 +100,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.9%"
+          "detail": "61.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "106,559"
+          "detail": "8,833,750"
         },
         {
           "name": "News catalyst",
@@ -116,7 +115,77 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.00"
+          "detail": "$3.42"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.2M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "CRMD",
+      "name": "CorMedix Inc.",
+      "legalName": "CorMedix Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 6.01,
+      "preMarketChangePct": 13.18,
+      "prevClose": 5.310125463862874,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 8:19 AM ET",
+      "preMarketVolume": 139659.704482,
+      "preMarketDollarVolume": 839354.82393682,
+      "relVolume": 0.12450595962953025,
+      "avgVolume50": 1121711,
+      "sharesOutstanding": 79537626,
+      "marketCap": 478021132.26,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 19,
+      "float": {
+        "shares": 79537626,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.0017558948073456454,
+      "daysUp": 0,
+      "priorRunPct": -5.791855203619915,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "CorMedix's(CRMD) DefenCath Set For Expanded Medicare Advantage Coverage In 2027 ",
+        "subject": null,
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "139,660"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$6.01"
         },
         {
           "name": "Float <10M",
@@ -198,90 +267,22 @@
       "quality": "low"
     },
     {
-      "symbol": "IART",
-      "name": "Integra LifeSciences Holdings Corporation",
-      "legalName": "INTEGRA LIFESCIENCES HOLDINGS CORP",
-      "business": "Surgical & Medical Instruments & Apparatus",
-      "sector": "Health Care",
-      "preMarketPrice": 14.5,
-      "preMarketChangePct": 10.22,
-      "prevClose": 13.155507167483215,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:02 AM ET",
-      "preMarketVolume": 205,
-      "preMarketDollarVolume": 2972.5,
-      "relVolume": 0.00025299990003418586,
-      "avgVolume50": 810277,
-      "sharesOutstanding": 77800976,
-      "marketCap": 1128114152,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 24,
-      "float": {
-        "shares": 77800976,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-22"
-      },
-      "floatRotation": 0.000002634928384445974,
-      "daysUp": 0,
-      "priorRunPct": -4.392666157372034,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
-        "date": "2026-12-11"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "205"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$14.50"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "77.8M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
       "symbol": "QXL",
       "name": "Quantum X Labs Inc.",
       "legalName": "QUANTUM X LABS INC.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 2.71,
-      "preMarketChangePct": 7.97,
-      "prevClose": 2.5099564693896457,
+      "preMarketPrice": 2.66,
+      "preMarketChangePct": 5.98,
+      "prevClose": 2.509907529722589,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:59 AM ET",
-      "preMarketVolume": 70858,
-      "preMarketDollarVolume": 192025.18,
-      "relVolume": 1.2267022142201756,
+      "lastTradeAt": "Dec 14, 2026 8:19 AM ET",
+      "preMarketVolume": 77594,
+      "preMarketDollarVolume": 206400.04,
+      "relVolume": 1.3433166559908591,
       "avgVolume50": 57763,
       "sharesOutstanding": 22125921,
-      "marketCap": 59961245.91,
+      "marketCap": 58854949.86000001,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 14,
       "float": {
@@ -289,7 +290,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-18"
       },
-      "floatRotation": 0.0032024881585720204,
+      "floatRotation": 0.0035069274630421033,
       "daysUp": 0,
       "priorRunPct": -37.85714285714286,
       "extended": false,
@@ -307,12 +308,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.0%"
+          "detail": "6.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "70,858"
+          "detail": "77,594"
         },
         {
           "name": "News catalyst",
@@ -322,7 +323,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.71"
+          "detail": "$2.66"
         },
         {
           "name": "Float <10M",
@@ -331,6 +332,142 @@
         }
       ],
       "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "BLIV",
+      "name": "BeLive Holdings Ordinary Share",
+      "legalName": "BeLive Holdings",
+      "business": "Services-Computer Integrated Systems Design",
+      "sector": "Technology",
+      "preMarketPrice": 3.58,
+      "preMarketChangePct": 37.164750957854416,
+      "prevClose": 2.61,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 8:20 AM ET",
+      "preMarketVolume": 32824,
+      "preMarketDollarVolume": 117509.92,
+      "relVolume": 7.547482179811451,
+      "avgVolume50": 4349,
+      "sharesOutstanding": 10864802,
+      "marketCap": 38895991.160000004,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 19,
+      "float": {
+        "shares": 10864802,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.0030211319083403455,
+      "daysUp": 0,
+      "priorRunPct": -14.705882352941183,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "37.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "32,824"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.58"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "10.9M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "PLYX",
+      "name": "Polaryx Therapeutics Inc.",
+      "legalName": "Polaryx Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.06,
+      "preMarketChangePct": 29.559748427672954,
+      "prevClose": 1.59,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 8:11 AM ET",
+      "preMarketVolume": 14942,
+      "preMarketDollarVolume": 30780.52,
+      "relVolume": 0.15665922268004487,
+      "avgVolume50": 95379,
+      "sharesOutstanding": 49845993,
+      "marketCap": 102682745.58,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 70,
+      "float": {
+        "shares": 49845993,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-31"
+      },
+      "floatRotation": 0.0002997633129708139,
+      "daysUp": 0,
+      "priorRunPct": 18.656716417910445,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "29.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "14,942"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.06"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "49.8M"
+        }
+      ],
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -402,68 +539,68 @@
       "quality": "low"
     },
     {
-      "symbol": "LNZA",
-      "name": "LanzaTech Global Inc.",
-      "legalName": "LanzaTech Global, Inc.",
-      "business": "Industrial Organic Chemicals",
+      "symbol": "ETS",
+      "name": "Elite Express Holding Inc. Class A",
+      "legalName": "Elite Express Holding Inc.",
+      "business": "Trucking & Courier Services (No Air)",
       "sector": "Industrials",
-      "preMarketPrice": 1.6622,
-      "preMarketChangePct": 12.31,
-      "prevClose": 1.4800106847119578,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:51 AM ET",
-      "preMarketVolume": 5686,
-      "preMarketDollarVolume": 9451.269199999999,
-      "relVolume": 0.08023367387255179,
-      "avgVolume50": 70868,
-      "sharesOutstanding": 13089197,
-      "marketCap": 21756863.253399998,
+      "preMarketPrice": 2.4,
+      "preMarketChangePct": 13.475177304964522,
+      "prevClose": 2.115,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 8:20 AM ET",
+      "preMarketVolume": 2821,
+      "preMarketDollarVolume": 6770.4,
+      "relVolume": 0.013327726963489304,
+      "avgVolume50": 211664,
+      "sharesOutstanding": 48716672,
+      "marketCap": 116920012.8,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 53,
+      "bestPriorSpikePct": 35,
       "float": {
-        "shares": 13089197,
+        "shares": 48716672,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
+        "asOf": "2026-10-13"
       },
-      "floatRotation": 0.0004344040356333547,
-      "daysUp": 1,
-      "priorRunPct": -24.901185770750985,
+      "floatRotation": 0.00005790625435169299,
+      "daysUp": 0,
+      "priorRunPct": 10.732984293193732,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Second Bio-fermentation Facility Using LanzaTech Technology Achieves ISCC EU RCF Certification",
+        "found": false,
+        "kind": null,
+        "headline": null,
         "subject": null,
-        "date": "2026-12-14"
+        "date": null
       },
       "leads": [
-        "GlobeNewswire"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.3%"
+          "detail": "13.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,686"
+          "detail": "2,821"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.66"
+          "ok": true,
+          "detail": "$2.40"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "13.1M"
+          "detail": "48.7M"
         }
       ],
       "passed": 2,
@@ -543,17 +680,17 @@
       "legalName": "Tonix Pharmaceuticals Holding Corp.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.68,
-      "preMarketChangePct": 7.2,
+      "preMarketPrice": 2.71,
+      "preMarketChangePct": 8.4,
       "prevClose": 2.5,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:50 AM ET",
-      "preMarketVolume": 3663.54,
-      "preMarketDollarVolume": 9818.2872,
-      "relVolume": 0.007652686505433171,
+      "lastTradeAt": "Dec 14, 2026 8:01 AM ET",
+      "preMarketVolume": 3691.19,
+      "preMarketDollarVolume": 10003.1249,
+      "relVolume": 0.00771044397003714,
       "avgVolume50": 478726,
       "sharesOutstanding": 19431516,
-      "marketCap": 52076462.88,
+      "marketCap": 52659408.36,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 15,
       "float": {
@@ -561,7 +698,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.00018853598453152085,
+      "floatRotation": 0.00018995893063618918,
       "daysUp": 0,
       "priorRunPct": -13.293051359516614,
       "extended": false,
@@ -579,12 +716,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.2%"
+          "detail": "8.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "3,664"
+          "detail": "3,691"
         },
         {
           "name": "News catalyst",
@@ -594,7 +731,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.68"
+          "detail": "$2.71"
         },
         {
           "name": "Float <10M",
@@ -606,39 +743,39 @@
       "quality": "low"
     },
     {
-      "symbol": "QUIK",
-      "name": "QuickLogic Corporation",
-      "legalName": "QUICKLOGIC Corp",
-      "business": "Semiconductors & Related Devices",
-      "sector": "Technology",
-      "preMarketPrice": 10.09,
-      "preMarketChangePct": 5.43,
-      "prevClose": 9.57033102532486,
+      "symbol": "ENVB",
+      "name": "Enveric Biosciences Inc.",
+      "legalName": "Enveric Biosciences, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 0.896,
+      "preMarketChangePct": 7.95,
+      "prevClose": 0.8300138953219084,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:38 AM ET",
-      "preMarketVolume": 1014.070116,
-      "preMarketDollarVolume": 10231.96747044,
-      "relVolume": 0.0035608770107556334,
-      "avgVolume50": 284781,
-      "sharesOutstanding": 18782235,
-      "marketCap": 189512751.15,
+      "lastTradeAt": "Dec 14, 2026 8:20 AM ET",
+      "preMarketVolume": 536.8,
+      "preMarketDollarVolume": 480.97279999999995,
+      "relVolume": 0.004827251308429704,
+      "avgVolume50": 111202,
+      "sharesOutstanding": 4475884,
+      "marketCap": 4010392.0640000002,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 20,
+      "bestPriorSpikePct": 101,
       "float": {
-        "shares": 18782235,
+        "shares": 4475884,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
+        "asOf": "2026-11-11"
       },
-      "floatRotation": 0.00005399091833320156,
+      "floatRotation": 0.0001199316157433928,
       "daysUp": 0,
-      "priorRunPct": -14.07464650088777,
+      "priorRunPct": -19.703052799030377,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract)",
-        "subject": "Entered a material agreement (deal, partnership or contract)",
-        "date": "2026-12-11"
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-14"
       },
       "leads": [
         "8-K"
@@ -647,12 +784,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.4%"
+          "detail": "8.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,014"
+          "detail": "537"
         },
         {
           "name": "News catalyst",
@@ -661,84 +798,16 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$10.09"
+          "ok": false,
+          "detail": "$0.90"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "18.8M"
+          "ok": true,
+          "detail": "4.5M"
         }
       ],
       "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "RPGL",
-      "name": "Republic Power Group Limited Class A Ordinary Shares",
-      "legalName": "Republic Power Group Ltd",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 22,
-      "preMarketChangePct": 5.72,
-      "prevClose": 20.809685962920923,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 7:59 AM ET",
-      "preMarketVolume": 908,
-      "preMarketDollarVolume": 19976,
-      "relVolume": 0.0009923779254929648,
-      "avgVolume50": 914974,
-      "sharesOutstanding": 7046001.978831109,
-      "marketCap": 155012043.53428438,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 174,
-      "float": {
-        "shares": 7046001.978831109,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-14"
-      },
-      "floatRotation": 0.00012886740632886282,
-      "daysUp": 0,
-      "priorRunPct": 92.7437641723356,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "908"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$22.00"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "7.0M"
-        }
-      ],
-      "passed": 1,
       "quality": "low"
     }
   ]
