@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T11:00:34.573Z",
-  "marketStatus": "Market Closed",
+  "generatedAt": "2026-12-14T11:00:36.793Z",
+  "marketStatus": "Pre Market",
   "prevSession": "2026-12-11",
   "universeChecked": 6147,
-  "smallCapsInBand": 2952,
-  "investigated": 83,
-  "liveQuotes": 0,
-  "feedIsLive": false,
+  "smallCapsInBand": 2953,
+  "investigated": 81,
+  "liveQuotes": 44,
+  "feedIsLive": true,
   "discovery": {
     "since": "2026-12-11T20:30:00.000Z",
     "edgarOk": true,
@@ -14,7 +14,7 @@
     "leads": {
       "8-K": 57,
       "PR Newswire": 0,
-      "GlobeNewswire": 2,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 15
+        "inWindow": 20
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 83,
-    "answered": 83,
+    "requested": 81,
+    "answered": 81,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,6 +59,414 @@
   },
   "shortlist": [],
   "watchlist": [],
-  "alsoRan": [],
-  "frozenAfterPreMarket": true
+  "alsoRan": [
+    {
+      "symbol": "AVTX",
+      "name": "Avalo Therapeutics Inc.",
+      "legalName": "Avalo Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 8.5,
+      "preMarketChangePct": 19.55,
+      "prevClose": 7.109995817649519,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 5:45 AM ET",
+      "preMarketVolume": 1272,
+      "preMarketDollarVolume": 10812,
+      "relVolume": 0.0014231658279088189,
+      "avgVolume50": 893782,
+      "sharesOutstanding": 57823083,
+      "marketCap": 491496205.5,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 34,
+      "float": {
+        "shares": 57823083,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-02"
+      },
+      "floatRotation": 0.000021998135242979,
+      "daysUp": 0,
+      "priorRunPct": -14.091470951792331,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Executive or board change",
+        "subject": "Executive or board change",
+        "date": "2026-12-11"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "19.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,272"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$8.50"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "57.8M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "ETS",
+      "name": "Elite Express Holding Inc. Class A",
+      "legalName": "Elite Express Holding Inc.",
+      "business": "Trucking & Courier Services (No Air)",
+      "sector": "Industrials",
+      "preMarketPrice": 2.65,
+      "preMarketChangePct": 10.42,
+      "prevClose": 2.3999275493570003,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 4:34 AM ET",
+      "preMarketVolume": 197,
+      "preMarketDollarVolume": 522.05,
+      "relVolume": 0.000930720387028498,
+      "avgVolume50": 211664,
+      "sharesOutstanding": 48716672,
+      "marketCap": 129099180.8,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 35,
+      "float": {
+        "shares": 48716672,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-13"
+      },
+      "floatRotation": 0.000004043790183368848,
+      "daysUp": 0,
+      "priorRunPct": 10.732984293193732,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "197"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.65"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "48.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "SCLX",
+      "name": "Scilex Holding Company",
+      "legalName": "Scilex Holding Co",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 1.59,
+      "preMarketChangePct": 9.66,
+      "prevClose": 1.4499361663322998,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 5:08 AM ET",
+      "preMarketVolume": 1402,
+      "preMarketDollarVolume": 2229.1800000000003,
+      "relVolume": 0.012468096080820298,
+      "avgVolume50": 112447,
+      "sharesOutstanding": 8493000,
+      "marketCap": 13503870,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 25,
+      "float": {
+        "shares": 8493000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-08-10"
+      },
+      "floatRotation": 0.00016507712233604144,
+      "daysUp": 0,
+      "priorRunPct": -18.543046357615893,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-11"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,402"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.59"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "8.5M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "GRML",
+      "name": "Greenland Mines Ltd.",
+      "legalName": "Greenland Mines Ltd",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 4.34,
+      "preMarketChangePct": 6.242350061199508,
+      "prevClose": 4.085,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 14, 2026 5:58 AM ET",
+      "preMarketVolume": 4400,
+      "preMarketDollarVolume": 19096,
+      "relVolume": 0.0006612630454800191,
+      "avgVolume50": 6653933,
+      "sharesOutstanding": 14819209,
+      "marketCap": 64315367.059999995,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 31,
+      "float": {
+        "shares": 14819209,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.000296911933693627,
+      "daysUp": 0,
+      "priorRunPct": -20.058708414872804,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-11"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "4,400"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.34"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "14.8M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "PLYX",
+      "name": "Polaryx Therapeutics Inc.",
+      "legalName": "Polaryx Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.2043,
+      "preMarketChangePct": 7,
+      "prevClose": 2.060093457943925,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 5:51 AM ET",
+      "preMarketVolume": 10485,
+      "preMarketDollarVolume": 23112.085499999997,
+      "relVolume": 0.10992985877394396,
+      "avgVolume50": 95379,
+      "sharesOutstanding": 49845993,
+      "marketCap": 109875522.3699,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 70,
+      "float": {
+        "shares": 49845993,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-31"
+      },
+      "floatRotation": 0.00021034790098373605,
+      "daysUp": 0,
+      "priorRunPct": 18.656716417910445,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "10,485"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.20"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "49.8M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "PED",
+      "name": "Pedevco Corp.",
+      "legalName": "PEDEVCO CORP",
+      "business": "Crude Petroleum & Natural Gas",
+      "sector": "Energy",
+      "preMarketPrice": 13.08,
+      "preMarketChangePct": 5.14,
+      "prevClose": 12.440555449876356,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 14, 2026 4:49 AM ET",
+      "preMarketVolume": 110.616518,
+      "preMarketDollarVolume": 1446.86405544,
+      "relVolume": 0.004382935177113876,
+      "avgVolume50": 25238,
+      "sharesOutstanding": 13282934,
+      "marketCap": 173740776.72,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 29,
+      "float": {
+        "shares": 13282934,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.000008327717204647708,
+      "daysUp": 0,
+      "priorRunPct": -3.7499999999999942,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "111"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$13.08"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "13.3M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    }
+  ]
 }
