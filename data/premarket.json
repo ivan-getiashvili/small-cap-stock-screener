@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T13:00:35.493Z",
+  "generatedAt": "2026-12-15T13:20:44.254Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-14",
   "universeChecked": 6144,
   "smallCapsInBand": 2958,
-  "investigated": 104,
-  "liveQuotes": 70,
+  "investigated": 107,
+  "liveQuotes": 77,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-14T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 173,
+    "edgarFilings": 183,
     "leads": {
-      "8-K": 75,
-      "PR Newswire": 1,
-      "GlobeNewswire": 5,
+      "8-K": 80,
+      "PR Newswire": 0,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 104,
-    "answered": 104,
+    "requested": 107,
+    "answered": 107,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,22 +59,90 @@
   },
   "shortlist": [
     {
+      "symbol": "SCNX",
+      "name": "Scienture Holdings Inc.",
+      "legalName": "Scienture Holdings, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.1999,
+      "preMarketChangePct": 26.43103448275862,
+      "prevClose": 1.74,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 15, 2026 8:20 AM ET",
+      "preMarketVolume": 771774,
+      "preMarketDollarVolume": 1697825.6226,
+      "relVolume": 0.2409537820215823,
+      "avgVolume50": 3202996,
+      "sharesOutstanding": 1787953,
+      "marketCap": 3933317.8046999997,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 19,
+      "float": {
+        "shares": 1787953,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.43165228616188456,
+      "daysUp": 1,
+      "priorRunPct": -11.82730313165096,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Scienture Holdings, Inc. Announces Approval of $5 Million Share Repurchase Program",
+        "subject": "FDA / clinical",
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "26.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "771,774"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.20"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.8M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    },
+    {
       "symbol": "CNEY",
       "name": "CN Energy Group Inc. Class A Ordinary Shares",
       "legalName": "CN ENERGY GROUP. INC.",
       "business": "Industrial Organic Chemicals",
       "sector": "Industrials",
-      "preMarketPrice": 3.05,
-      "preMarketChangePct": 11.72,
-      "prevClose": 2.7300393841747224,
+      "preMarketPrice": 3.1906,
+      "preMarketChangePct": 16.87,
+      "prevClose": 2.730041926927355,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 8:00 AM ET",
-      "preMarketVolume": 792030.436553,
-      "preMarketDollarVolume": 2415692.83148665,
-      "relVolume": 0.37799091069544316,
+      "lastTradeAt": "Dec 15, 2026 8:20 AM ET",
+      "preMarketVolume": 979583.436553,
+      "preMarketDollarVolume": 3125458.912666002,
+      "relVolume": 0.4674992502766816,
       "avgVolume50": 2095369,
       "sharesOutstanding": 4988337,
-      "marketCap": 15214427.85,
+      "marketCap": 15915788.0322,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 120,
       "float": {
@@ -82,7 +150,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-09-30"
       },
-      "floatRotation": 0.15877644925613485,
+      "floatRotation": 0.19637475105491067,
       "daysUp": 2,
       "priorRunPct": 457.1776155717762,
       "extended": true,
@@ -100,12 +168,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.7%"
+          "detail": "16.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "792,030"
+          "detail": "979,583"
         },
         {
           "name": "News catalyst",
@@ -115,7 +183,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.05"
+          "detail": "$3.19"
         },
         {
           "name": "Float <10M",
@@ -134,17 +202,17 @@
       "legalName": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
       "business": "Retail-Miscellaneous Shopping Goods Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.8095,
-      "preMarketChangePct": 102.12230215827338,
+      "preMarketPrice": 2.8188,
+      "preMarketChangePct": 102.79136690647483,
       "prevClose": 1.39,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 8:00 AM ET",
-      "preMarketVolume": 2773625.112721,
-      "preMarketDollarVolume": 7792499.754189649,
-      "relVolume": 5.79501008668827,
+      "lastTradeAt": "Dec 15, 2026 8:20 AM ET",
+      "preMarketVolume": 3250674.112721,
+      "preMarketDollarVolume": 9163000.188937955,
+      "relVolume": 6.791721485847943,
       "avgVolume50": 478623,
       "sharesOutstanding": 39226876,
-      "marketCap": 110207908.122,
+      "marketCap": 110572718.0688,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 29,
       "float": {
@@ -152,7 +220,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-10"
       },
-      "floatRotation": 0.07070726490483208,
+      "floatRotation": 0.08286854432968355,
       "daysUp": 1,
       "priorRunPct": -15.24390243902439,
       "extended": false,
@@ -170,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "102.1%"
+          "detail": "102.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,773,625"
+          "detail": "3,250,674"
         },
         {
           "name": "News catalyst",
@@ -185,7 +253,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.81"
+          "detail": "$2.82"
         },
         {
           "name": "Float <10M",
@@ -202,17 +270,17 @@
       "legalName": "Dave & Buster's Entertainment, Inc.",
       "business": "Retail-Eating  Places",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 6.0713,
-      "preMarketChangePct": 19.05,
-      "prevClose": 5.099790004199916,
+      "preMarketPrice": 6.0612,
+      "preMarketChangePct": 18.85,
+      "prevClose": 5.099873790492218,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 8:00 AM ET",
-      "preMarketVolume": 77186.02568,
-      "preMarketDollarVolume": 468619.51771098404,
-      "relVolume": 0.051769833166325274,
+      "lastTradeAt": "Dec 15, 2026 8:20 AM ET",
+      "preMarketVolume": 151035.02568,
+      "preMarketDollarVolume": 915453.497651616,
+      "relVolume": 0.10130147280988043,
       "avgVolume50": 1490946,
       "sharesOutstanding": 34881094,
-      "marketCap": 211773586.0022,
+      "marketCap": 211421286.9528,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 16,
       "float": {
@@ -220,7 +288,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-08"
       },
-      "floatRotation": 0.0022128327075979903,
+      "floatRotation": 0.0043299968080129595,
       "daysUp": 0,
       "priorRunPct": -8.85833333333334,
       "extended": false,
@@ -238,12 +306,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "19.1%"
+          "detail": "18.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "77,186"
+          "detail": "151,035"
         },
         {
           "name": "News catalyst",
@@ -253,7 +321,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.07"
+          "detail": "$6.06"
         },
         {
           "name": "Float <10M",
@@ -270,17 +338,17 @@
       "legalName": "SEACOR Marine Holdings Inc.",
       "business": "Deep Sea Foreign Transportation of  Freight",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 9.2065,
-      "preMarketChangePct": 12.137637028014606,
+      "preMarketPrice": 9.23,
+      "preMarketChangePct": 12.42387332521315,
       "prevClose": 8.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 8:00 AM ET",
-      "preMarketVolume": 92221,
-      "preMarketDollarVolume": 849032.6365,
-      "relVolume": 0.8319215537694064,
+      "lastTradeAt": "Dec 15, 2026 8:19 AM ET",
+      "preMarketVolume": 102051.541232,
+      "preMarketDollarVolume": 941935.7255713601,
+      "relVolume": 0.9206024305341308,
       "avgVolume50": 110853,
       "sharesOutstanding": 27151122,
-      "marketCap": 249966804.693,
+      "marketCap": 250604856.06,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -288,7 +356,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-23"
       },
-      "floatRotation": 0.0033965815482689815,
+      "floatRotation": 0.0037586491354574592,
       "daysUp": 0,
       "priorRunPct": 0.24420024420026068,
       "extended": false,
@@ -306,12 +374,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.1%"
+          "detail": "12.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "92,221"
+          "detail": "102,052"
         },
         {
           "name": "News catalyst",
@@ -321,7 +389,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$9.21"
+          "detail": "$9.23"
         },
         {
           "name": "Float <10M",
@@ -334,6 +402,74 @@
     }
   ],
   "alsoRan": [
+    {
+      "symbol": "KYNB",
+      "name": "Kyntra Bio Inc.",
+      "legalName": "KYNTRA BIO, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 1.87,
+      "preMarketChangePct": 12.65,
+      "prevClose": 1.6600088770528185,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 8:17 AM ET",
+      "preMarketVolume": 11291,
+      "preMarketDollarVolume": 21114.170000000002,
+      "relVolume": 0.745526576427864,
+      "avgVolume50": 15145,
+      "sharesOutstanding": 4049985,
+      "marketCap": 7573471.95,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 10,
+      "float": {
+        "shares": 4049985,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-13"
+      },
+      "floatRotation": 0.0027879115601662724,
+      "daysUp": 0,
+      "priorRunPct": -25.104602510460257,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Kyntra Bio, Inc. Receives Panel Decision Regarding Nasdaq Continued Listing",
+        "subject": null,
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "11,291"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.87"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "4.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "CSBR",
       "name": "Champions Oncology Inc.",
@@ -400,210 +536,6 @@
         }
       ],
       "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "KYNB",
-      "name": "Kyntra Bio Inc.",
-      "legalName": "KYNTRA BIO, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.85,
-      "preMarketChangePct": 11.45,
-      "prevClose": 1.6599371915657246,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 7:48 AM ET",
-      "preMarketVolume": 9912,
-      "preMarketDollarVolume": 18337.2,
-      "relVolume": 0.654473423572136,
-      "avgVolume50": 15145,
-      "sharesOutstanding": 4049985,
-      "marketCap": 7492472.25,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 10,
-      "float": {
-        "shares": 4049985,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-13"
-      },
-      "floatRotation": 0.002447416471912859,
-      "daysUp": 0,
-      "priorRunPct": -25.104602510460257,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Kyntra Bio, Inc. Receives Panel Decision Regarding Nasdaq Continued Listing",
-        "subject": null,
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "11.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "9,912"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.85"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "4.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SUPA",
-      "name": "Superplanet Inc.",
-      "legalName": "Superplanet, Inc.",
-      "business": "Services-Computer Integrated Systems Design",
-      "sector": "Technology",
-      "preMarketPrice": 3.3177,
-      "preMarketChangePct": 8.42,
-      "prevClose": 3.060044272274488,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 7:12 AM ET",
-      "preMarketVolume": 16,
-      "preMarketDollarVolume": 53.0832,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 3814299,
-      "marketCap": 12654699.792299999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
-      "float": {
-        "shares": 3814299,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.000004194741943408212,
-      "daysUp": 0,
-      "priorRunPct": 4.199066874028001,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "16"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.32"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "3.8M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SSTK",
-      "name": "Shutterstock Inc.",
-      "legalName": "Shutterstock, Inc.",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.45,
-      "preMarketChangePct": 25.964010282776357,
-      "prevClose": 1.945,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 7:51 AM ET",
-      "preMarketVolume": 5378.585809,
-      "preMarketDollarVolume": 13177.53523205,
-      "relVolume": 0.0044654503353704356,
-      "avgVolume50": 1204489,
-      "sharesOutstanding": 37086271,
-      "marketCap": 90861363.95,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
-      "float": {
-        "shares": 37086271,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.00014502902729152792,
-      "daysUp": 0,
-      "priorRunPct": -10.161662817551962,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "26.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "5,379"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.45"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "37.1M"
-        }
-      ],
-      "passed": 2,
       "quality": "low"
     },
     {
@@ -675,38 +607,38 @@
       "quality": "low"
     },
     {
-      "symbol": "VBIO",
-      "name": "Valion Bio Inc.",
-      "legalName": "Valion Bio, Inc.",
+      "symbol": "LYEL",
+      "name": "Lyell Immunopharma Inc.",
+      "legalName": "Lyell Immunopharma, Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 1.23,
-      "preMarketChangePct": 6.965823115053489,
-      "prevClose": 1.1499,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 8:00 AM ET",
-      "preMarketVolume": 4770,
-      "preMarketDollarVolume": 5867.1,
-      "relVolume": 0.0004269205158130643,
-      "avgVolume50": 11173040,
-      "sharesOutstanding": 2294399,
-      "marketCap": 2822110.77,
+      "preMarketPrice": 14,
+      "preMarketChangePct": 6.71,
+      "prevClose": 13.11967013400806,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 8:20 AM ET",
+      "preMarketVolume": 4155,
+      "preMarketDollarVolume": 58170,
+      "relVolume": 0.02810128636935438,
+      "avgVolume50": 147858,
+      "sharesOutstanding": 24585565,
+      "marketCap": 344197910,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 35,
+      "bestPriorSpikePct": 19,
       "float": {
-        "shares": 2294399,
+        "shares": 24585565,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-19"
+        "asOf": "2026-10-30"
       },
-      "floatRotation": 0.00207897580150619,
-      "daysUp": 0,
-      "priorRunPct": -25.812903225806462,
+      "floatRotation": 0.00016900160724392545,
+      "daysUp": 1,
+      "priorRunPct": -8.190925162050672,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
+        "kind": "news",
+        "headline": "Lyell (LYEL) Reports Improved Response Rates For Ronde-cel In LBCL; Shares Drop 15% ",
+        "subject": null,
         "date": "2026-12-14"
       },
       "leads": [
@@ -716,27 +648,164 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.0%"
+          "detail": "6.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,770"
+          "detail": "4,155"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.23"
+          "ok": true,
+          "detail": "$14.00"
         },
         {
           "name": "Float <10M",
+          "ok": false,
+          "detail": "24.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "INDP",
+      "name": "Indaptus Therapeutics Inc.",
+      "legalName": "Indaptus Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 5.12,
+      "preMarketChangePct": 6.67,
+      "prevClose": 4.799850004687354,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 8:11 AM ET",
+      "preMarketVolume": 7596.026,
+      "preMarketDollarVolume": 38891.65312,
+      "relVolume": 0.009701343700470122,
+      "avgVolume50": 782987,
+      "sharesOutstanding": 153602583,
+      "marketCap": 786445224.96,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 115,
+      "float": {
+        "shares": 153602583,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.00004945246265813121,
+      "daysUp": 3,
+      "priorRunPct": 19.402985074626862,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Indaptus Therapeutics, Inc. Reports Closing and Funding of Series A Note",
+        "subject": "FDA / clinical",
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "8-K",
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "7,596"
+        },
+        {
+          "name": "News catalyst",
           "ok": true,
-          "detail": "2.3M"
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.12"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "153.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "BCSF",
+      "name": "Bain Capital Specialty Finance Inc.",
+      "legalName": "Bain Capital Specialty Finance, Inc.",
+      "business": "Finance/Investors Services",
+      "sector": "Finance",
+      "preMarketPrice": 10.3208,
+      "preMarketChangePct": 6.51,
+      "prevClose": 9.68998216129941,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 8:05 AM ET",
+      "preMarketVolume": 1522.86062,
+      "preMarketDollarVolume": 15717.139886895999,
+      "relVolume": 0.004080351483583321,
+      "avgVolume50": 373218,
+      "sharesOutstanding": 64868507,
+      "marketCap": 669494887.0456,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 4,
+      "float": {
+        "shares": 64868507,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.000023476116384180075,
+      "daysUp": 1,
+      "priorRunPct": -3.61969111969112,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Bain Capital Specialty Finance, Inc. Declares Special Dividend of $0.40 per Share",
+        "subject": null,
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,523"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$10.32"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "64.9M"
         }
       ],
       "passed": 2,
@@ -879,71 +948,72 @@
       "quality": "low"
     },
     {
-      "symbol": "ELRY",
-      "name": "Elroy Air Inc.",
-      "legalName": "Elroy Air, Inc.",
-      "business": "Services-Computer Integrated Systems Design",
+      "symbol": "NKLR",
+      "name": "Terra Innovatum Global N.V. Ordinary shares",
+      "legalName": "Terra Innovatum Global N.V.",
+      "business": "Fabricated Plate Work (Boiler Shops)",
       "sector": "Industrials",
-      "preMarketPrice": 3.7399,
-      "preMarketChangePct": 5.35,
-      "prevClose": 3.549976269577598,
+      "preMarketPrice": 1.53,
+      "preMarketChangePct": 6.25,
+      "prevClose": 1.44,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 7:59 AM ET",
-      "preMarketVolume": 811,
-      "preMarketDollarVolume": 3033.0589,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 98579743.94366197,
-      "marketCap": 368678384.3749014,
+      "lastTradeAt": "Dec 15, 2026 8:09 AM ET",
+      "preMarketVolume": 25090,
+      "preMarketDollarVolume": 38387.7,
+      "relVolume": 0.07232235766850476,
+      "avgVolume50": 346919,
+      "sharesOutstanding": 110559045,
+      "marketCap": 169155338.85,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
+      "bestPriorSpikePct": 21,
       "float": {
-        "shares": 98579743.94366197,
+        "shares": 110559045,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-15"
+        "asOf": "2026-11-13"
       },
-      "floatRotation": 0.000008226842224945158,
+      "floatRotation": 0.0002269375608300524,
       "daysUp": 1,
-      "priorRunPct": 4.8717948717948705,
+      "priorRunPct": -20.860927152317878,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
-        "date": "2026-12-14"
+        "kind": "news",
+        "headline": "Terra Innovatum Founders and Senior Leadership Reinforce Long-Term Conviction Through Open-Market Share Purchases",
+        "subject": null,
+        "date": "2026-12-15"
       },
       "leads": [
-        "8-K"
+        "GlobeNewswire",
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.3%"
+          "detail": "6.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "811"
+          "detail": "25,090"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.74"
+          "ok": false,
+          "detail": "$1.53"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "98.6M"
+          "detail": "110.6M"
         }
       ],
-      "passed": 2,
+      "passed": 1,
       "quality": "low"
     },
     {
