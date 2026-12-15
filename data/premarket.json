@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T14:20:37.581Z",
-  "marketStatus": "Market Open",
-  "prevSession": "2026-12-11",
-  "universeChecked": 6143,
-  "smallCapsInBand": 2951,
-  "investigated": 119,
-  "liveQuotes": 93,
-  "feedIsLive": true,
+  "generatedAt": "2026-12-15T08:28:31.396Z",
+  "marketStatus": "POST_MID_GT",
+  "prevSession": "2026-12-14",
+  "universeChecked": 6147,
+  "smallCapsInBand": 2960,
+  "investigated": 79,
+  "liveQuotes": 26,
+  "feedIsLive": false,
   "discovery": {
-    "since": "2026-12-11T20:30:00.000Z",
+    "since": "2026-12-14T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 221,
+    "edgarFilings": 139,
     "leads": {
-      "8-K": 90,
-      "PR Newswire": 2,
-      "GlobeNewswire": 6,
+      "8-K": 54,
+      "PR Newswire": 1,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 20
+        "inWindow": 14
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 119,
-    "answered": 119,
+    "requested": 79,
+    "answered": 79,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,178 +57,41 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
-    {
-      "symbol": "MSAI",
-      "name": "MultiSensor AI Holdings Inc.",
-      "legalName": "MultiSensor AI Holdings, Inc.",
-      "business": "Optical Instruments & Lenses",
-      "sector": "Technology",
-      "preMarketPrice": 3.61,
-      "preMarketChangePct": 70.28,
-      "prevClose": 2.1200375851538644,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 9:20 AM ET",
-      "preMarketVolume": 22854946.52558,
-      "preMarketDollarVolume": 82506356.9573438,
-      "relVolume": 1009.6724918528008,
-      "avgVolume50": 22636,
-      "sharesOutstanding": 2218278,
-      "marketCap": 8007983.58,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 102,
-      "float": {
-        "shares": 2218278,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
-      },
-      "floatRotation": 10.303012753847804,
-      "daysUp": 0,
-      "priorRunPct": -19.961240310077525,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "70.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "22,854,947"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.61"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "2.2M"
-        }
-      ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
+  "shortlist": [],
   "watchlist": [
     {
-      "symbol": "XLAB",
-      "name": "Exascale Labs Holdings Inc. Class A",
-      "legalName": "Exascale Labs Holdings Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.5055,
-      "preMarketChangePct": 20.46,
-      "prevClose": 2.07994354972605,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 9:20 AM ET",
-      "preMarketVolume": 1809723,
-      "preMarketDollarVolume": 4534260.9765,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 64334789.2243648,
-      "marketCap": 161190814.40164602,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
-      "float": {
-        "shares": 64334789.2243648,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-14"
-      },
-      "floatRotation": 0.0281297727375568,
-      "daysUp": 0,
-      "priorRunPct": -0.8310249307479171,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement)",
-        "subject": "Regulation FD disclosure (company announcement)",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "20.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,809,723"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.51"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "64.3M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "BARK",
-      "name": "BARK Inc. Class A",
-      "legalName": "Bark, Inc.",
-      "business": "Retail-Retail Stores, NEC",
+      "symbol": "SPWH",
+      "name": "Sportsman's Warehouse Holdings Inc.",
+      "legalName": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "business": "Retail-Miscellaneous Shopping Goods Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 9.54,
-      "preMarketChangePct": 13.57,
-      "prevClose": 8.400105661706437,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 9:01 AM ET",
-      "preMarketVolume": 131,
-      "preMarketDollarVolume": 1249.7399999999998,
-      "relVolume": 0.00262125820393789,
-      "avgVolume50": 49976,
-      "sharesOutstanding": 8911437,
-      "marketCap": 85015108.97999999,
+      "preMarketPrice": 2.75,
+      "preMarketChangePct": 97.84172661870505,
+      "prevClose": 1.39,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 15, 2026 3:27 AM ET",
+      "preMarketVolume": 310437.99449,
+      "preMarketDollarVolume": 853704.4848475,
+      "relVolume": 0.6486065117848495,
+      "avgVolume50": 478623,
+      "sharesOutstanding": 39226876,
+      "marketCap": 107873909,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 26,
+      "bestPriorSpikePct": 29,
       "float": {
-        "shares": 8911437,
+        "shares": 39226876,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-03"
+        "asOf": "2026-12-10"
       },
-      "floatRotation": 0.000014700210527213512,
-      "daysUp": 2,
-      "priorRunPct": 0.055710306406693944,
-      "extended": true,
+      "floatRotation": 0.007913910720037966,
+      "daysUp": 1,
+      "priorRunPct": -15.24390243902439,
+      "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement)",
         "date": "2026-12-14"
       },
       "leads": [
@@ -238,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.6%"
+          "detail": "97.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "131"
+          "ok": true,
+          "detail": "310,438"
         },
         {
           "name": "News catalyst",
@@ -253,80 +116,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$9.54"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "8.9M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "CRMD",
-      "name": "CorMedix Inc.",
-      "legalName": "CorMedix Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 5.9,
-      "preMarketChangePct": 11.11,
-      "prevClose": 5.310053100531006,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 9:20 AM ET",
-      "preMarketVolume": 185774.09774,
-      "preMarketDollarVolume": 1096067.1766660002,
-      "relVolume": 0.1656167210092439,
-      "avgVolume50": 1121711,
-      "sharesOutstanding": 79537626,
-      "marketCap": 469271993.40000004,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
-      "float": {
-        "shares": 79537626,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
-      },
-      "floatRotation": 0.0023356756680165433,
-      "daysUp": 0,
-      "priorRunPct": -5.791855203619915,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "CorMedix's(CRMD) DefenCath Set For Expanded Medicare Advantage Coverage In 2027 ",
-        "subject": null,
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "11.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "185,774"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.90"
+          "detail": "$2.75"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "79.5M"
+          "detail": "39.2M"
         }
       ],
       "passed": 4,
@@ -335,326 +130,53 @@
   ],
   "alsoRan": [
     {
-      "symbol": "SMID",
-      "name": "Smith-Midland Corporation",
-      "legalName": "SMITH MIDLAND CORP",
-      "business": "Concrete Products, Except Block & Brick",
-      "sector": "Industrials",
-      "preMarketPrice": 27.8,
-      "preMarketChangePct": 22.900088417329794,
-      "prevClose": 22.62,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 14, 2026 6:43 AM ET",
-      "preMarketVolume": 200,
-      "preMarketDollarVolume": 5560,
-      "relVolume": 0.013619339462036091,
-      "avgVolume50": 14685,
-      "sharesOutstanding": 5306962,
-      "marketCap": 147533543.6,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 14,
-      "float": {
-        "shares": 5306962,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-01"
-      },
-      "floatRotation": 0.00003768634484286867,
-      "daysUp": 0,
-      "priorRunPct": -5.985037406483781,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "22.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "200"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$27.80"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.3M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ETS",
-      "name": "Elite Express Holding Inc. Class A",
-      "legalName": "Elite Express Holding Inc.",
-      "business": "Trucking & Courier Services (No Air)",
-      "sector": "Industrials",
-      "preMarketPrice": 2.4,
-      "preMarketChangePct": 13.475177304964522,
-      "prevClose": 2.115,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 14, 2026 9:06 AM ET",
-      "preMarketVolume": 4109,
-      "preMarketDollarVolume": 9861.6,
-      "relVolume": 0.0194128429964472,
-      "avgVolume50": 211664,
-      "sharesOutstanding": 48716672,
-      "marketCap": 116920012.8,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 35,
-      "float": {
-        "shares": 48716672,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-13"
-      },
-      "floatRotation": 0.00008434484194651063,
-      "daysUp": 0,
-      "priorRunPct": 10.732984293193732,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "13.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,109"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.40"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "48.7M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "SBMT",
-      "name": "Silver Bow Mining Corp. Common Shares",
-      "legalName": "SILVER BOW MINING CORP.",
-      "business": "Gold and Silver Ores",
-      "sector": "Basic Materials",
-      "preMarketPrice": 6.241,
-      "preMarketChangePct": 9.88,
-      "prevClose": 5.6798325445941025,
+      "symbol": "PLAY",
+      "name": "Dave & Buster's Entertainment Inc.",
+      "legalName": "Dave & Buster's Entertainment, Inc.",
+      "business": "Retail-Eating  Places",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 5.76,
+      "preMarketChangePct": 12.94,
+      "prevClose": 5.100053125553391,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 9:11 AM ET",
-      "preMarketVolume": 6,
-      "preMarketDollarVolume": 37.446,
-      "relVolume": 0.00007031607073796716,
-      "avgVolume50": 85329,
-      "sharesOutstanding": 29550399,
-      "marketCap": 184424040.15899998,
+      "lastTradeAt": "Dec 15, 2026 3:27 AM ET",
+      "preMarketVolume": 2605,
+      "preMarketDollarVolume": 15004.8,
+      "relVolume": 0.0017472128433893648,
+      "avgVolume50": 1490946,
+      "sharesOutstanding": 34881094,
+      "marketCap": 200915101.44,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 12,
+      "bestPriorSpikePct": 16,
       "float": {
-        "shares": 29550399,
+        "shares": 34881094,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
+        "asOf": "2026-12-08"
       },
-      "floatRotation": 2.0304294368411067e-7,
+      "floatRotation": 0.00007468229064145752,
       "daysUp": 0,
-      "priorRunPct": -14.215686274509807,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract)",
-        "subject": "Entered a material agreement (deal, partnership or contract)",
-        "date": "2026-12-11"
-      },
-      "leads": [
-        "8-K",
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "6"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$6.24"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "29.6M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "TNXP",
-      "name": "Tonix Pharmaceuticals Holding Corp.",
-      "legalName": "Tonix Pharmaceuticals Holding Corp.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.7,
-      "preMarketChangePct": 8,
-      "prevClose": 2.5,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 14, 2026 9:12 AM ET",
-      "preMarketVolume": 4701.19,
-      "preMarketDollarVolume": 12693.213,
-      "relVolume": 0.009820210308192995,
-      "avgVolume50": 478726,
-      "sharesOutstanding": 19431516,
-      "marketCap": 52465093.2,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 15,
-      "float": {
-        "shares": 19431516,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.00024193634711774416,
-      "daysUp": 0,
-      "priorRunPct": -13.293051359516614,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,701"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.70"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "19.4M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ARVN",
-      "name": "Arvinas Inc.",
-      "legalName": "ARVINAS, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 7.6799,
-      "preMarketChangePct": 5.276216586703222,
-      "prevClose": 7.295,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 14, 2026 9:01 AM ET",
-      "preMarketVolume": 5284,
-      "preMarketDollarVolume": 40580.5916,
-      "relVolume": 0.007280623675529995,
-      "avgVolume50": 725762,
-      "sharesOutstanding": 65485006,
-      "marketCap": 502918297.5794,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
-      "float": {
-        "shares": 65485006,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.00008069022701166126,
-      "daysUp": 0,
-      "priorRunPct": -7.30622617534943,
+      "priorRunPct": -8.85833333333334,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Arvinas Announces Initial Data from Phase 1 Trial of ARV-393 (zaloblideg) Showing 53% ORR and 33% CR Rate in Patients with Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI)",
-        "subject": "FDA / clinical",
+        "headline": "Dave & Buster’s Entertainment, Inc. Reports Third Quarter 2026 Financial Results",
+        "subject": "Earnings or guidance",
         "date": "2026-12-14"
       },
       "leads": [
-        "GlobeNewswire"
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.3%"
+          "ok": true,
+          "detail": "12.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,284"
+          "detail": "2,605"
         },
         {
           "name": "News catalyst",
@@ -664,17 +186,221 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.68"
+          "detail": "$5.76"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "65.5M"
+          "detail": "34.9M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "FFTT",
+      "name": "Masonglory Limited Class A Ordinary Shares",
+      "legalName": "Masonglory Ltd",
+      "business": "Construction - Special Trade Contractors",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 6.5,
+      "preMarketChangePct": 24.045801526717554,
+      "prevClose": 5.24,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 15, 2026 3:05 AM ET",
+      "preMarketVolume": 123,
+      "preMarketDollarVolume": 799.5,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 16957000,
+      "marketCap": 110220500,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 16957000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-03-31"
+      },
+      "floatRotation": 0.000007253641563955888,
+      "daysUp": 3,
+      "priorRunPct": 37.894736842105274,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "24.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "123"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$6.50"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "17.0M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "INDP",
+      "name": "Indaptus Therapeutics Inc.",
+      "legalName": "Indaptus Therapeutics, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 5.16,
+      "preMarketChangePct": 7.5,
+      "prevClose": 4.800000000000001,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 3:00 AM ET",
+      "preMarketVolume": 769,
+      "preMarketDollarVolume": 3968.04,
+      "relVolume": 0.0009821363573086143,
+      "avgVolume50": 782987,
+      "sharesOutstanding": 153602583,
+      "marketCap": 792589328.28,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 115,
+      "float": {
+        "shares": 153602583,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.00000500642622656938,
+      "daysUp": 3,
+      "priorRunPct": 19.402985074626862,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Indaptus Therapeutics, Inc. Reports Closing and Funding of Series A Note",
+        "subject": "FDA / clinical",
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "8-K",
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "769"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.16"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "153.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "CIIT",
+      "name": "Tianci International Inc.",
+      "legalName": "Tianci International, Inc.",
+      "business": "Computer Communications Equipment",
+      "sector": "Telecommunications",
+      "preMarketPrice": 1.4347,
+      "preMarketChangePct": 5.461628932666865,
+      "prevClose": 1.3604,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 15, 2026 12:51 AM ET",
+      "preMarketVolume": 475,
+      "preMarketDollarVolume": 681.4825000000001,
+      "relVolume": 0.001718809932188425,
+      "avgVolume50": 276354,
+      "sharesOutstanding": 1184039,
+      "marketCap": 1698740.7533000002,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 81,
+      "float": {
+        "shares": 1184039,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-14"
+      },
+      "floatRotation": 0.00040116921824365583,
+      "daysUp": 0,
+      "priorRunPct": 34.693069306930695,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Earnings / results released",
+        "subject": "Earnings / results released",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "475"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.43"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.2M"
         }
       ],
       "passed": 2,
       "quality": "low"
     }
-  ],
-  "frozenAfterPreMarket": true
+  ]
 }
