@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-15T11:00:34.246Z",
+  "generatedAt": "2026-12-15T11:20:34.086Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-14",
   "universeChecked": 6147,
   "smallCapsInBand": 2960,
-  "investigated": 78,
-  "liveQuotes": 40,
+  "investigated": 90,
+  "liveQuotes": 44,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-14T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 139,
+    "edgarFilings": 159,
     "leads": {
-      "8-K": 54,
-      "PR Newswire": 1,
+      "8-K": 66,
+      "PR Newswire": 0,
       "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 78,
-    "answered": 78,
+    "requested": 90,
+    "answered": 90,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,76 +57,7 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
-    {
-      "symbol": "CNEY",
-      "name": "CN Energy Group Inc. Class A Ordinary Shares",
-      "legalName": "CN ENERGY GROUP. INC.",
-      "business": "Industrial Organic Chemicals",
-      "sector": "Industrials",
-      "preMarketPrice": 3.1195,
-      "preMarketChangePct": 14.27,
-      "prevClose": 2.7299378664566376,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 6:00 AM ET",
-      "preMarketVolume": 434512,
-      "preMarketDollarVolume": 1355460.184,
-      "relVolume": 0.20736777149991242,
-      "avgVolume50": 2095369,
-      "sharesOutstanding": 4988337,
-      "marketCap": 15561117.271499999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 120,
-      "float": {
-        "shares": 4988337,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
-      },
-      "floatRotation": 0.08710558248169681,
-      "daysUp": 2,
-      "priorRunPct": 457.1776155717762,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "CN Energy Group. Inc. Subsidiary Signs Activated Carbon Supply Contract Valued at Approximately US$ 2.1 Million",
-        "subject": "Contract or partnership",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "14.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "434,512"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.12"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.0M"
-        }
-      ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
+  "shortlist": [],
   "watchlist": [
     {
       "symbol": "SPWH",
@@ -134,17 +65,17 @@
       "legalName": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
       "business": "Retail-Miscellaneous Shopping Goods Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.7705,
-      "preMarketChangePct": 99.31654676258995,
+      "preMarketPrice": 2.7695,
+      "preMarketChangePct": 99.24460431654677,
       "prevClose": 1.39,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 5:59 AM ET",
-      "preMarketVolume": 1381283.072664,
-      "preMarketDollarVolume": 3826844.7528156126,
-      "relVolume": 2.88595214326098,
+      "lastTradeAt": "Dec 15, 2026 6:20 AM ET",
+      "preMarketVolume": 1428334.072664,
+      "preMarketDollarVolume": 3955771.214242948,
+      "relVolume": 2.984257072192519,
       "avgVolume50": 478623,
       "sharesOutstanding": 39226876,
-      "marketCap": 108678059.958,
+      "marketCap": 108638833.08199999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 29,
       "float": {
@@ -152,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-10"
       },
-      "floatRotation": 0.0352126708398599,
+      "floatRotation": 0.03641212908884205,
       "daysUp": 1,
       "priorRunPct": -15.24390243902439,
       "extended": false,
@@ -170,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "99.3%"
+          "detail": "99.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,381,283"
+          "detail": "1,428,334"
         },
         {
           "name": "News catalyst",
@@ -195,6 +126,74 @@
       ],
       "passed": 4,
       "quality": "medium"
+    },
+    {
+      "symbol": "CNEY",
+      "name": "CN Energy Group Inc. Class A Ordinary Shares",
+      "legalName": "CN ENERGY GROUP. INC.",
+      "business": "Industrial Organic Chemicals",
+      "sector": "Industrials",
+      "preMarketPrice": 2.9906,
+      "preMarketChangePct": 9.55,
+      "prevClose": 2.729895025102693,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 6:20 AM ET",
+      "preMarketVolume": 603737,
+      "preMarketDollarVolume": 1805535.8722,
+      "relVolume": 0.28812920301865685,
+      "avgVolume50": 2095369,
+      "sharesOutstanding": 4988337,
+      "marketCap": 14918120.6322,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 120,
+      "float": {
+        "shares": 4988337,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-09-30"
+      },
+      "floatRotation": 0.12102971391066802,
+      "daysUp": 2,
+      "priorRunPct": 457.1776155717762,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "CN Energy Group. Inc. Subsidiary Signs Activated Carbon Supply Contract Valued at Approximately US$ 2.1 Million",
+        "subject": "Contract or partnership",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "603,737"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.99"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.0M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
     }
   ],
   "alsoRan": [
@@ -204,17 +203,17 @@
       "legalName": "Dave & Buster's Entertainment, Inc.",
       "business": "Retail-Eating  Places",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 5.81,
-      "preMarketChangePct": 13.92,
-      "prevClose": 5.100070224719101,
+      "preMarketPrice": 5.83,
+      "preMarketChangePct": 14.31,
+      "prevClose": 5.100166214679381,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 5:53 AM ET",
-      "preMarketVolume": 9322.869534,
-      "preMarketDollarVolume": 54165.87199253999,
-      "relVolume": 0.006252989400018511,
+      "lastTradeAt": "Dec 15, 2026 6:19 AM ET",
+      "preMarketVolume": 9373.869534,
+      "preMarketDollarVolume": 54649.659383219994,
+      "relVolume": 0.006287195870272967,
       "avgVolume50": 1490946,
       "sharesOutstanding": 34881094,
-      "marketCap": 202659156.14,
+      "marketCap": 203356778.02,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 16,
       "float": {
@@ -222,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-08"
       },
-      "floatRotation": 0.0002672757205952313,
+      "floatRotation": 0.0002687378306999201,
       "daysUp": 0,
       "priorRunPct": -8.85833333333334,
       "extended": false,
@@ -240,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.9%"
+          "detail": "14.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "9,323"
+          "detail": "9,374"
         },
         {
           "name": "News catalyst",
@@ -255,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.81"
+          "detail": "$5.83"
         },
         {
           "name": "Float <10M",
@@ -272,17 +271,17 @@
       "legalName": "SEACOR Marine Holdings Inc.",
       "business": "Deep Sea Foreign Transportation of  Freight",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 9.2105,
-      "preMarketChangePct": 12.186358099878182,
+      "preMarketPrice": 9.2028,
+      "preMarketChangePct": 12.09257003654079,
       "prevClose": 8.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 5:54 AM ET",
-      "preMarketVolume": 1772,
-      "preMarketDollarVolume": 16321.006,
-      "relVolume": 0.015985133465039287,
+      "lastTradeAt": "Dec 15, 2026 6:08 AM ET",
+      "preMarketVolume": 2140,
+      "preMarketDollarVolume": 19693.992,
+      "relVolume": 0.019304845155295753,
       "avgVolume50": 110853,
       "sharesOutstanding": 27151122,
-      "marketCap": 250075409.181,
+      "marketCap": 249866345.5416,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -290,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-23"
       },
-      "floatRotation": 0.00006526433787892817,
+      "floatRotation": 0.00007881810556484554,
       "daysUp": 0,
       "priorRunPct": 0.24420024420026068,
       "extended": false,
@@ -308,12 +307,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.2%"
+          "detail": "12.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,772"
+          "detail": "2,140"
         },
         {
           "name": "News catalyst",
@@ -323,7 +322,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$9.21"
+          "detail": "$9.20"
         },
         {
           "name": "Float <10M",
