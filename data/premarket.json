@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T11:20:34.086Z",
+  "generatedAt": "2026-12-15T11:48:01.187Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-14",
-  "universeChecked": 6147,
-  "smallCapsInBand": 2960,
-  "investigated": 90,
-  "liveQuotes": 44,
+  "universeChecked": 6144,
+  "smallCapsInBand": 2958,
+  "investigated": 93,
+  "liveQuotes": 46,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-14T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 159,
+    "edgarFilings": 163,
     "leads": {
-      "8-K": 66,
+      "8-K": 67,
       "PR Newswire": 0,
-      "GlobeNewswire": 0,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 90,
-    "answered": 90,
+    "requested": 93,
+    "answered": 93,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,7 +57,76 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
+  "shortlist": [
+    {
+      "symbol": "CNEY",
+      "name": "CN Energy Group Inc. Class A Ordinary Shares",
+      "legalName": "CN ENERGY GROUP. INC.",
+      "business": "Industrial Organic Chemicals",
+      "sector": "Industrials",
+      "preMarketPrice": 3.0032,
+      "preMarketChangePct": 10.01,
+      "prevClose": 2.7299336423961456,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 15, 2026 6:48 AM ET",
+      "preMarketVolume": 642182.613024,
+      "preMarketDollarVolume": 1928602.8234336767,
+      "relVolume": 0.306477099271775,
+      "avgVolume50": 2095369,
+      "sharesOutstanding": 4988337,
+      "marketCap": 14980973.6784,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 120,
+      "float": {
+        "shares": 4988337,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-09-30"
+      },
+      "floatRotation": 0.1287368140973635,
+      "daysUp": 2,
+      "priorRunPct": 457.1776155717762,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "CN Energy Group. Inc. Subsidiary Signs Activated Carbon Supply Contract Valued at Approximately US$ 2.1 Million",
+        "subject": "Contract or partnership",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "642,183"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.00"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.0M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
   "watchlist": [
     {
       "symbol": "SPWH",
@@ -65,17 +134,17 @@
       "legalName": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
       "business": "Retail-Miscellaneous Shopping Goods Stores",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.7695,
-      "preMarketChangePct": 99.24460431654677,
+      "preMarketPrice": 2.7802,
+      "preMarketChangePct": 100.01438848920863,
       "prevClose": 1.39,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 6:20 AM ET",
-      "preMarketVolume": 1428334.072664,
-      "preMarketDollarVolume": 3955771.214242948,
-      "relVolume": 2.984257072192519,
+      "lastTradeAt": "Dec 15, 2026 6:48 AM ET",
+      "preMarketVolume": 1484583.13933,
+      "preMarketDollarVolume": 4127438.0439652656,
+      "relVolume": 3.1017797709888573,
       "avgVolume50": 478623,
       "sharesOutstanding": 39226876,
-      "marketCap": 108638833.08199999,
+      "marketCap": 109058560.65519999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 29,
       "float": {
@@ -83,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-10"
       },
-      "floatRotation": 0.03641212908884205,
+      "floatRotation": 0.03784607113067071,
       "daysUp": 1,
       "priorRunPct": -15.24390243902439,
       "extended": false,
@@ -101,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "99.2%"
+          "detail": "100.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,428,334"
+          "detail": "1,484,583"
         },
         {
           "name": "News catalyst",
@@ -116,80 +185,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.77"
+          "detail": "$2.78"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "39.2M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "CNEY",
-      "name": "CN Energy Group Inc. Class A Ordinary Shares",
-      "legalName": "CN ENERGY GROUP. INC.",
-      "business": "Industrial Organic Chemicals",
-      "sector": "Industrials",
-      "preMarketPrice": 2.9906,
-      "preMarketChangePct": 9.55,
-      "prevClose": 2.729895025102693,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 6:20 AM ET",
-      "preMarketVolume": 603737,
-      "preMarketDollarVolume": 1805535.8722,
-      "relVolume": 0.28812920301865685,
-      "avgVolume50": 2095369,
-      "sharesOutstanding": 4988337,
-      "marketCap": 14918120.6322,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 120,
-      "float": {
-        "shares": 4988337,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
-      },
-      "floatRotation": 0.12102971391066802,
-      "daysUp": 2,
-      "priorRunPct": 457.1776155717762,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "CN Energy Group. Inc. Subsidiary Signs Activated Carbon Supply Contract Valued at Approximately US$ 2.1 Million",
-        "subject": "Contract or partnership",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "603,737"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.99"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.0M"
         }
       ],
       "passed": 4,
@@ -203,17 +204,17 @@
       "legalName": "Dave & Buster's Entertainment, Inc.",
       "business": "Retail-Eating  Places",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 5.83,
-      "preMarketChangePct": 14.31,
-      "prevClose": 5.100166214679381,
+      "preMarketPrice": 5.86,
+      "preMarketChangePct": 14.9,
+      "prevClose": 5.100087032201915,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 6:19 AM ET",
-      "preMarketVolume": 9373.869534,
-      "preMarketDollarVolume": 54649.659383219994,
-      "relVolume": 0.006287195870272967,
+      "lastTradeAt": "Dec 15, 2026 6:47 AM ET",
+      "preMarketVolume": 12879.869534,
+      "preMarketDollarVolume": 75476.03546924,
+      "relVolume": 0.008638723021491053,
       "avgVolume50": 1490946,
       "sharesOutstanding": 34881094,
-      "marketCap": 203356778.02,
+      "marketCap": 204403210.84,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 16,
       "float": {
@@ -221,7 +222,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-08"
       },
-      "floatRotation": 0.0002687378306999201,
+      "floatRotation": 0.0003692507331908798,
       "daysUp": 0,
       "priorRunPct": -8.85833333333334,
       "extended": false,
@@ -239,12 +240,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.3%"
+          "detail": "14.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "9,374"
+          "detail": "12,880"
         },
         {
           "name": "News catalyst",
@@ -254,7 +255,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.83"
+          "detail": "$5.86"
         },
         {
           "name": "Float <10M",
@@ -266,22 +267,90 @@
       "quality": "low"
     },
     {
+      "symbol": "CSBR",
+      "name": "Champions Oncology Inc.",
+      "legalName": "CHAMPIONS ONCOLOGY, INC.",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 5.65,
+      "preMarketChangePct": 12.460191082802554,
+      "prevClose": 5.024,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 15, 2026 6:39 AM ET",
+      "preMarketVolume": 111,
+      "preMarketDollarVolume": 627.1500000000001,
+      "relVolume": 0.011136751279221431,
+      "avgVolume50": 9967,
+      "sharesOutstanding": 14267540,
+      "marketCap": 80611601,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 22,
+      "float": {
+        "shares": 14267540,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-10"
+      },
+      "floatRotation": 0.000007779897585708538,
+      "daysUp": 1,
+      "priorRunPct": 8.980477223427325,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Champions Oncology Q2 Earnings Call Highlights",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-14"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "111"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.65"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "14.3M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
       "symbol": "SMHI",
       "name": "SEACOR Marine Holdings Inc. Common Stock",
       "legalName": "SEACOR Marine Holdings Inc.",
       "business": "Deep Sea Foreign Transportation of  Freight",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 9.2028,
-      "preMarketChangePct": 12.09257003654079,
+      "preMarketPrice": 9.2,
+      "preMarketChangePct": 12.058465286236277,
       "prevClose": 8.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 6:08 AM ET",
-      "preMarketVolume": 2140,
-      "preMarketDollarVolume": 19693.992,
-      "relVolume": 0.019304845155295753,
+      "lastTradeAt": "Dec 15, 2026 6:43 AM ET",
+      "preMarketVolume": 33031,
+      "preMarketDollarVolume": 303885.19999999995,
+      "relVolume": 0.29797118706755793,
       "avgVolume50": 110853,
       "sharesOutstanding": 27151122,
-      "marketCap": 249866345.5416,
+      "marketCap": 249790322.39999998,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -289,7 +358,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-23"
       },
-      "floatRotation": 0.00007881810556484554,
+      "floatRotation": 0.001216561142482436,
       "daysUp": 0,
       "priorRunPct": 0.24420024420026068,
       "extended": false,
@@ -312,7 +381,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "2,140"
+          "detail": "33,031"
         },
         {
           "name": "News catalyst",
