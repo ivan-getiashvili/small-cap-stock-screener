@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T14:20:38.545Z",
-  "marketStatus": "PRE_MID_GT",
-  "prevSession": "2026-12-14",
-  "universeChecked": 6144,
-  "smallCapsInBand": 2958,
-  "investigated": 114,
-  "liveQuotes": 88,
-  "feedIsLive": true,
+  "generatedAt": "2026-12-16T07:15:45.654Z",
+  "marketStatus": "POST_MID_GT",
+  "prevSession": "2026-12-15",
+  "universeChecked": 6176,
+  "smallCapsInBand": 2972,
+  "investigated": 71,
+  "liveQuotes": 25,
+  "feedIsLive": false,
   "discovery": {
-    "since": "2026-12-14T20:30:00.000Z",
+    "since": "2026-12-15T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 194,
+    "edgarFilings": 158,
     "leads": {
-      "8-K": 84,
-      "PR Newswire": 2,
-      "GlobeNewswire": 4,
+      "8-K": 45,
+      "PR Newswire": 1,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 114,
-    "answered": 114,
+    "requested": 71,
+    "answered": 71,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,589 +57,42 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
-    {
-      "symbol": "CNEY",
-      "name": "CN Energy Group Inc. Class A Ordinary Shares",
-      "legalName": "CN ENERGY GROUP. INC.",
-      "business": "Industrial Organic Chemicals",
-      "sector": "Industrials",
-      "preMarketPrice": 3.3717,
-      "preMarketChangePct": 23.51,
-      "prevClose": 2.7299004129220306,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:20 AM ET",
-      "preMarketVolume": 1784166.436553,
-      "preMarketDollarVolume": 6015673.97412575,
-      "relVolume": 0.8514807828850193,
-      "avgVolume50": 2095369,
-      "sharesOutstanding": 4988337,
-      "marketCap": 16819175.8629,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 120,
-      "float": {
-        "shares": 4988337,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
-      },
-      "floatRotation": 0.35766758271403876,
-      "daysUp": 2,
-      "priorRunPct": 457.1776155717762,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "CN Energy Group. Inc. Subsidiary Signs Activated Carbon Supply Contract Valued at Approximately US$ 2.1 Million",
-        "subject": "Contract or partnership",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "23.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "1,784,166"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.37"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "5.0M"
-        }
-      ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
-  "watchlist": [
-    {
-      "symbol": "SPWH",
-      "name": "Sportsman's Warehouse Holdings Inc.",
-      "legalName": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
-      "business": "Retail-Miscellaneous Shopping Goods Stores",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.81,
-      "preMarketChangePct": 102.15827338129498,
-      "prevClose": 1.39,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 9:20 AM ET",
-      "preMarketVolume": 3645223.702265,
-      "preMarketDollarVolume": 10243078.60336465,
-      "relVolume": 7.616064631797887,
-      "avgVolume50": 478623,
-      "sharesOutstanding": 39226876,
-      "marketCap": 110227521.56,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 29,
-      "float": {
-        "shares": 39226876,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-10"
-      },
-      "floatRotation": 0.09292668889220237,
-      "daysUp": 1,
-      "priorRunPct": -15.24390243902439,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share",
-        "subject": "Merger or acquisition",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "102.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "3,645,224"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.81"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "39.2M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "PLAY",
-      "name": "Dave & Buster's Entertainment Inc.",
-      "legalName": "Dave & Buster's Entertainment, Inc.",
-      "business": "Retail-Eating  Places",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 6.075,
-      "preMarketChangePct": 19.12,
-      "prevClose": 5.099899261249161,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:20 AM ET",
-      "preMarketVolume": 260509.04492,
-      "preMarketDollarVolume": 1582592.447889,
-      "relVolume": 0.17472735090338617,
-      "avgVolume50": 1490946,
-      "sharesOutstanding": 34881094,
-      "marketCap": 211902646.05,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 16,
-      "float": {
-        "shares": 34881094,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-08"
-      },
-      "floatRotation": 0.007468488371379636,
-      "daysUp": 0,
-      "priorRunPct": -8.85833333333334,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Dave & Buster’s Entertainment, Inc. Reports Third Quarter 2026 Financial Results",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "19.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "260,509"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$6.08"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "34.9M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "SMHI",
-      "name": "SEACOR Marine Holdings Inc. Common Stock",
-      "legalName": "SEACOR Marine Holdings Inc.",
-      "business": "Deep Sea Foreign Transportation of  Freight",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 9.23,
-      "preMarketChangePct": 12.42387332521315,
-      "prevClose": 8.21,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 9:19 AM ET",
-      "preMarketVolume": 188549.541232,
-      "preMarketDollarVolume": 1740312.26557136,
-      "relVolume": 1.700897054946641,
-      "avgVolume50": 110853,
-      "sharesOutstanding": 27151122,
-      "marketCap": 250604856.06,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 24,
-      "float": {
-        "shares": 27151122,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-23"
-      },
-      "floatRotation": 0.006944447497676155,
-      "daysUp": 0,
-      "priorRunPct": 0.24420024420026068,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "SEACOR Marine Holdings Inc. to Be Acquired by Britoil in All-Cash Transaction for $9.50 Per Share",
-        "subject": "Merger or acquisition",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "188,550"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$9.23"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "27.2M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
+  "shortlist": [],
+  "watchlist": [],
   "alsoRan": [
     {
-      "symbol": "TAOX",
-      "name": "Tao Synergies Inc.",
-      "legalName": "TAO Synergies Inc.",
+      "symbol": "FRMM",
+      "name": "Forum Markets Incorporated",
+      "legalName": "FORUM MARKETS Inc",
       "business": "Finance Services",
       "sector": "Finance",
-      "preMarketPrice": 1.62,
-      "preMarketChangePct": 13.29,
-      "prevClose": 1.4299585135492983,
+      "preMarketPrice": 2.8651,
+      "preMarketChangePct": 14.6,
+      "prevClose": 2.500087260034904,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:20 AM ET",
-      "preMarketVolume": 4513,
-      "preMarketDollarVolume": 7311.06,
-      "relVolume": 0.04188165856193623,
-      "avgVolume50": 107756,
-      "sharesOutstanding": 8044885,
-      "marketCap": 13032713.700000001,
+      "lastTradeAt": "Dec 16, 2026 12:20 AM ET",
+      "preMarketVolume": 2,
+      "preMarketDollarVolume": 5.7302,
+      "relVolume": 0.000008364630994303686,
+      "avgVolume50": 239102,
+      "sharesOutstanding": 13988345,
+      "marketCap": 40078007.2595,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 38,
+      "bestPriorSpikePct": 81,
       "float": {
-        "shares": 8044885,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
-      },
-      "floatRotation": 0.0005609775652479805,
-      "daysUp": 0,
-      "priorRunPct": -9.765848086807528,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "TAO Synergies Launches the AskLinus Virtual Data Center: A Complete AI Infrastructure Solution Without the Need for New Data Center Construction",
-        "subject": "Hot-sector announcement",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "PR Newswire",
-        "PR Newswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "13.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,513"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.62"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "8.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "CSBR",
-      "name": "Champions Oncology Inc.",
-      "legalName": "CHAMPIONS ONCOLOGY, INC.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 5.65,
-      "preMarketChangePct": 12.460191082802554,
-      "prevClose": 5.024,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 6:39 AM ET",
-      "preMarketVolume": 111,
-      "preMarketDollarVolume": 627.1500000000001,
-      "relVolume": 0.011136751279221431,
-      "avgVolume50": 9967,
-      "sharesOutstanding": 14267540,
-      "marketCap": 80611601,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
-      "float": {
-        "shares": 14267540,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-10"
-      },
-      "floatRotation": 0.000007779897585708538,
-      "daysUp": 1,
-      "priorRunPct": 8.980477223427325,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Champions Oncology Q2 Earnings Call Highlights",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "111"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.65"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.3M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "KYTX",
-      "name": "Kyverna Therapeutics Inc.",
-      "legalName": "Kyverna Therapeutics, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 4.3,
-      "preMarketChangePct": 8.59,
-      "prevClose": 3.959848973201952,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:20 AM ET",
-      "preMarketVolume": 166401.384236,
-      "preMarketDollarVolume": 715525.9522148,
-      "relVolume": 0.18709902699870473,
-      "avgVolume50": 889376,
-      "sharesOutstanding": 63221970,
-      "marketCap": 271854471,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 33,
-      "float": {
-        "shares": 63221970,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.002632018335335011,
-      "daysUp": 0,
-      "priorRunPct": -2.136752136752129,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "166,401"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$4.30"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "63.2M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "GENC",
-      "name": "Gencor Industries Inc.",
-      "legalName": "GENCOR INDUSTRIES INC",
-      "business": "Construction Machinery & Equip",
-      "sector": "Industrials",
-      "preMarketPrice": 18,
-      "preMarketChangePct": 7.72,
-      "prevClose": 16.709988860007428,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:19 AM ET",
-      "preMarketVolume": 4933,
-      "preMarketDollarVolume": 88794,
-      "relVolume": 0.09181603290710444,
-      "avgVolume50": 53727,
-      "sharesOutstanding": 8008632,
-      "marketCap": 144155376,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 12,
-      "float": {
-        "shares": 8008632,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2014-08-04"
-      },
-      "floatRotation": 0.0006159603787513273,
-      "daysUp": 5,
-      "priorRunPct": 8.465608465608451,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Gencor Releases Fourth Quarter and Fiscal Year 2026 Results",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,933"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$18.00"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "8.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SUPA",
-      "name": "Superplanet Inc.",
-      "legalName": "Superplanet, Inc.",
-      "business": "Services-Computer Integrated Systems Design",
-      "sector": "Technology",
-      "preMarketPrice": 3.25,
-      "preMarketChangePct": 6.21,
-      "prevClose": 3.0599755201958385,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 8:24 AM ET",
-      "preMarketVolume": 87,
-      "preMarketDollarVolume": 282.75,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 3814299,
-      "marketCap": 12396471.75,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
-      "float": {
-        "shares": 3814299,
+        "shares": 13988345,
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.000022808909317282153,
-      "daysUp": 0,
-      "priorRunPct": 4.199066874028001,
-      "extended": false,
+      "floatRotation": 1.4297617051910002e-7,
+      "daysUp": 2,
+      "priorRunPct": 27.142857142857135,
+      "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
+        "kind": "news",
+        "headline": "Forum Markets, Incorporated Acquires 100% of Forum Edge AI Following Joint Venture Termination",
+        "subject": "Merger or acquisition",
         "date": "2026-12-15"
       },
       "leads": [
@@ -648,81 +101,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.2%"
+          "ok": true,
+          "detail": "14.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "87"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.25"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "3.8M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "LAES",
-      "name": "SEALSQ Corp Ordinary Shares",
-      "legalName": "SEALSQ Corp",
-      "business": "Semiconductors & Related Devices",
-      "sector": "Technology",
-      "preMarketPrice": 4.181,
-      "preMarketChangePct": 5.31,
-      "prevClose": 3.9701832684455423,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:20 AM ET",
-      "preMarketVolume": 4422608.267315,
-      "preMarketDollarVolume": 18490925.165644016,
-      "relVolume": 0.40500995510841276,
-      "avgVolume50": 10919752,
-      "sharesOutstanding": 191525129,
-      "marketCap": 800766564.349,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 40,
-      "float": {
-        "shares": 191525129,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
-      },
-      "floatRotation": 0.023091530027451387,
-      "daysUp": 3,
-      "priorRunPct": 0.2967359050445041,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "SEALSQ Targets the Next Generation of AI Agents with Hardware-Embedded Post-Quantum Cryptography and Trusted Digital Identities",
-        "subject": "Hot-sector announcement",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "4,422,608"
+          "detail": "2"
         },
         {
           "name": "News catalyst",
@@ -732,45 +117,45 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.18"
+          "detail": "$2.87"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "191.5M"
+          "detail": "14.0M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "SSTK",
-      "name": "Shutterstock Inc.",
-      "legalName": "Shutterstock, Inc.",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.45,
-      "preMarketChangePct": 25.964010282776357,
-      "prevClose": 1.945,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 9:14 AM ET",
-      "preMarketVolume": 6895.951087,
-      "preMarketDollarVolume": 16895.080163150004,
-      "relVolume": 0.005725208853713069,
-      "avgVolume50": 1204489,
-      "sharesOutstanding": 37086271,
-      "marketCap": 90861363.95,
+      "symbol": "IZM",
+      "name": "ICZOOM Group Inc. Class A Ordinary Shares",
+      "legalName": "ICZOOM Group Inc.",
+      "business": "Retail-Radio, Tv & Consumer Electronics Stores",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.24,
+      "preMarketChangePct": 7.69,
+      "prevClose": 2.0800445723836942,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 16, 2026 1:35 AM ET",
+      "preMarketVolume": 182,
+      "preMarketDollarVolume": 407.68000000000006,
+      "relVolume": 0.0002457068797926342,
+      "avgVolume50": 740720,
+      "sharesOutstanding": 2403622.0169361047,
+      "marketCap": 5384113.317936875,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 19,
+      "bestPriorSpikePct": 95,
       "float": {
-        "shares": 37086271,
+        "shares": 2403622.0169361047,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
+        "asOf": "2026-12-16"
       },
-      "floatRotation": 0.00018594350149142794,
-      "daysUp": 0,
-      "priorRunPct": -10.161662817551962,
-      "extended": false,
+      "floatRotation": 0.00007571906011744528,
+      "daysUp": 2,
+      "priorRunPct": 106.15996025832091,
+      "extended": true,
       "catalyst": {
         "found": false,
         "kind": null,
@@ -784,13 +169,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "26.0%"
+          "ok": false,
+          "detail": "7.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "6,896"
+          "detail": "182"
         },
         {
           "name": "News catalyst",
@@ -800,51 +185,51 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.45"
+          "detail": "$2.24"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "37.1M"
+          "ok": true,
+          "detail": "2.4M"
         }
       ],
       "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "KYNB",
-      "name": "Kyntra Bio Inc.",
-      "legalName": "KYNTRA BIO, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.804,
-      "preMarketChangePct": 8.67,
-      "prevClose": 1.6600717769393578,
+      "symbol": "IEP",
+      "name": "Icahn Enterprises L.P.",
+      "legalName": "ICAHN ENTERPRISES L.P.",
+      "business": "Petroleum Refining",
+      "sector": "Energy",
+      "preMarketPrice": 2.4976,
+      "preMarketChangePct": 7.66,
+      "prevClose": 2.319895968790637,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 9:07 AM ET",
-      "preMarketVolume": 11652,
-      "preMarketDollarVolume": 21020.208000000002,
-      "relVolume": 0.7693628260151866,
-      "avgVolume50": 15145,
-      "sharesOutstanding": 4049985,
-      "marketCap": 7306172.94,
+      "lastTradeAt": "Dec 16, 2026 1:25 AM ET",
+      "preMarketVolume": 523,
+      "preMarketDollarVolume": 1306.2448,
+      "relVolume": 0.000515390770661947,
+      "avgVolume50": 1014764,
+      "sharesOutstanding": 756961276,
+      "marketCap": 1890586482.9376,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 10,
+      "bestPriorSpikePct": 9,
       "float": {
-        "shares": 4049985,
+        "shares": 756961276,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-13"
+        "asOf": "2026-11-03"
       },
-      "floatRotation": 0.0028770476927692324,
+      "floatRotation": 6.909204163833606e-7,
       "daysUp": 0,
-      "priorRunPct": -25.104602510460257,
+      "priorRunPct": 29.95780590717299,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Kyntra Bio, Inc. Receives Panel Decision Regarding Nasdaq Continued Listing",
-        "subject": null,
-        "date": "2026-12-15"
+        "headline": "Icahn Enterprises L.P. Announces Resignation of Brett Icahn and CVR Energy's Completion of $4,844 Million Refinery Acquisition",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-16"
       },
       "leads": [
         "8-K"
@@ -853,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.7%"
+          "detail": "7.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,652"
+          "detail": "523"
         },
         {
           "name": "News catalyst",
@@ -867,120 +252,52 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.80"
+          "ok": true,
+          "detail": "$2.50"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "4.0M"
+          "ok": false,
+          "detail": "757.0M"
         }
       ],
       "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "DAKT",
-      "name": "Daktronics Inc.",
-      "legalName": "DAKTRONICS INC /SD/",
-      "business": "Miscellaneous Manufacturing Industries",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 14.97,
-      "preMarketChangePct": 7.005003573981418,
-      "prevClose": 13.99,
+      "symbol": "GNSS",
+      "name": "Genasys Inc.",
+      "legalName": "Genasys Inc.",
+      "business": "Household Audio & Video Equipment",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 1.49,
+      "preMarketChangePct": 8.759124087591232,
+      "prevClose": 1.37,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 15, 2026 7:39 AM ET",
-      "preMarketVolume": 17,
-      "preMarketDollarVolume": 254.49,
-      "relVolume": 0.000029623640362035737,
-      "avgVolume50": 573866,
-      "sharesOutstanding": 47890835,
-      "marketCap": 716925799.95,
+      "lastTradeAt": "Dec 16, 2026 1:53 AM ET",
+      "preMarketVolume": 8223,
+      "preMarketDollarVolume": 12252.27,
+      "relVolume": 0.08732080280344058,
+      "avgVolume50": 94170,
+      "sharesOutstanding": 45542009,
+      "marketCap": 67857593.41,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 16,
+      "bestPriorSpikePct": 13,
       "float": {
-        "shares": 47890835,
+        "shares": 45542009,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-30"
+        "asOf": "2026-08-07"
       },
-      "floatRotation": 3.549739736214664e-7,
-      "daysUp": 0,
-      "priorRunPct": -26.56167979002625,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Daktronics, Inc. Reports Temporary Suspension of Trading and Blackout Period under Employee Benefit Plan",
-        "subject": null,
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "17"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$14.97"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "47.9M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "ARHS",
-      "name": "Arhaus Inc. Class A",
-      "legalName": "Arhaus, Inc.",
-      "business": "Retail-Furniture Stores",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 10.59,
-      "preMarketChangePct": 5.79,
-      "prevClose": 10.010397958219112,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 15, 2026 7:14 AM ET",
-      "preMarketVolume": 579,
-      "preMarketDollarVolume": 6131.61,
-      "relVolume": 0.0004556991913110206,
-      "avgVolume50": 1270575,
-      "sharesOutstanding": 136946392,
-      "marketCap": 1450262291.28,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
-      "float": {
-        "shares": 136946392,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2021-12-01"
-      },
-      "floatRotation": 0.00000422793175887394,
+      "floatRotation": 0.00018055856956156676,
       "daysUp": 1,
-      "priorRunPct": -8.982035928143704,
+      "priorRunPct": -5.5172413793103345,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Arhaus, Inc. Announces Appointment of Joe Berean as Chief Marketing Officer",
-        "subject": null,
-        "date": "2026-12-14"
+        "headline": "Genasys (GNSS) Q4 2026 Earnings Call Transcript",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-16"
       },
       "leads": [
         "8-K"
@@ -989,12 +306,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.8%"
+          "detail": "8.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "579"
+          "detail": "8,223"
         },
         {
           "name": "News catalyst",
@@ -1003,18 +320,17 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$10.59"
+          "ok": false,
+          "detail": "$1.49"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "136.9M"
+          "detail": "45.5M"
         }
       ],
-      "passed": 2,
+      "passed": 1,
       "quality": "low"
     }
-  ],
-  "frozenAfterPreMarket": true
+  ]
 }
