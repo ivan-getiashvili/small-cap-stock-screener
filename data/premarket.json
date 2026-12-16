@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T12:20:35.281Z",
+  "generatedAt": "2026-12-16T12:40:34.913Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-15",
   "universeChecked": 6172,
   "smallCapsInBand": 2988,
   "investigated": 88,
-  "liveQuotes": 62,
+  "liveQuotes": 65,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-15T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 198,
+    "edgarFilings": 203,
     "leads": {
-      "8-K": 57,
+      "8-K": 58,
       "PR Newswire": 1,
-      "GlobeNewswire": 7,
+      "GlobeNewswire": 5,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -65,17 +65,17 @@
       "legalName": "TMC the metals Co Inc.",
       "business": "Metal Mining",
       "sector": "Basic Materials",
-      "preMarketPrice": 2.1396,
-      "preMarketChangePct": 13.856960408684557,
+      "preMarketPrice": 2.12,
+      "preMarketChangePct": 12.813963388676038,
       "prevClose": 1.8792,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 7:20 AM ET",
-      "preMarketVolume": 362886.925384,
-      "preMarketDollarVolume": 776432.8655516065,
-      "relVolume": 0.06606818857476188,
+      "lastTradeAt": "Dec 16, 2026 7:40 AM ET",
+      "preMarketVolume": 410732.925384,
+      "preMarketDollarVolume": 870753.8018140801,
+      "relVolume": 0.07477916251575753,
       "avgVolume50": 5492612,
       "sharesOutstanding": 441291524,
-      "marketCap": 944187344.7504001,
+      "marketCap": 935538030.88,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 21,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-11"
       },
-      "floatRotation": 0.0008223292441574291,
+      "floatRotation": 0.0009307519021915318,
       "daysUp": 1,
       "priorRunPct": -16.48,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.9%"
+          "detail": "12.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "362,887"
+          "detail": "410,733"
         },
         {
           "name": "News catalyst",
@@ -116,12 +116,80 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.14"
+          "detail": "$2.12"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "441.3M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "FOXX",
+      "name": "Foxx Development Holdings Inc.",
+      "legalName": "Foxx Development Holdings Inc.",
+      "business": "Computer Communications Equipment",
+      "sector": "Telecommunications",
+      "preMarketPrice": 2.4,
+      "preMarketChangePct": 10.34,
+      "prevClose": 2.1750951604132682,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 16, 2026 7:29 AM ET",
+      "preMarketVolume": 6566,
+      "preMarketDollarVolume": 15758.4,
+      "relVolume": 0.4556241759766845,
+      "avgVolume50": 14411,
+      "sharesOutstanding": 7099953,
+      "marketCap": 17039887.2,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 84,
+      "float": {
+        "shares": 7099953,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.0009247948542757959,
+      "daysUp": 1,
+      "priorRunPct": 22.051282051282048,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "subject": "Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "6,566"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.40"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "7.1M"
         }
       ],
       "passed": 4,
@@ -135,17 +203,17 @@
       "legalName": "TECOGEN INC.",
       "business": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
       "sector": "Industrials",
-      "preMarketPrice": 1.92,
-      "preMarketChangePct": 14.970059880239523,
+      "preMarketPrice": 1.9588,
+      "preMarketChangePct": 17.293413173652706,
       "prevClose": 1.67,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 7:20 AM ET",
-      "preMarketVolume": 1895904.638943,
-      "preMarketDollarVolume": 3640136.90677056,
-      "relVolume": 8.528087151642055,
+      "lastTradeAt": "Dec 16, 2026 7:40 AM ET",
+      "preMarketVolume": 1994939.416145,
+      "preMarketDollarVolume": 3907687.328344826,
+      "relVolume": 8.973561672709199,
       "avgVolume50": 222313,
       "sharesOutstanding": 30187822,
-      "marketCap": 57960618.239999995,
+      "marketCap": 59131905.733600006,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 27,
       "float": {
@@ -153,7 +221,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.06280362455241058,
+      "floatRotation": 0.06608424470453682,
       "daysUp": 0,
       "priorRunPct": -18.536585365853657,
       "extended": false,
@@ -171,12 +239,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "15.0%"
+          "detail": "17.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,895,905"
+          "detail": "1,994,939"
         },
         {
           "name": "News catalyst",
@@ -186,7 +254,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.92"
+          "detail": "$1.96"
         },
         {
           "name": "Float <10M",
@@ -198,68 +266,68 @@
       "quality": "low"
     },
     {
-      "symbol": "FOXX",
-      "name": "Foxx Development Holdings Inc.",
-      "legalName": "Foxx Development Holdings Inc.",
-      "business": "Computer Communications Equipment",
-      "sector": "Telecommunications",
-      "preMarketPrice": 2.38,
-      "preMarketChangePct": 9.43,
-      "prevClose": 2.1749063328154983,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 16, 2026 5:22 AM ET",
-      "preMarketVolume": 6562,
-      "preMarketDollarVolume": 15617.56,
-      "relVolume": 0.4553466102282978,
-      "avgVolume50": 14411,
-      "sharesOutstanding": 7099953,
-      "marketCap": 16897888.14,
+      "symbol": "KYNB",
+      "name": "Kyntra Bio Inc.",
+      "legalName": "KYNTRA BIO, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.7971,
+      "preMarketChangePct": 5.550943396226415,
+      "prevClose": 2.65,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 7:38 AM ET",
+      "preMarketVolume": 21034.527681,
+      "preMarketDollarVolume": 58835.6773765251,
+      "relVolume": 1.3888760436447671,
+      "avgVolume50": 15145,
+      "sharesOutstanding": 4049985,
+      "marketCap": 11328213.043499999,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 84,
+      "bestPriorSpikePct": 10,
       "float": {
-        "shares": 7099953,
+        "shares": 4049985,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
+        "asOf": "2026-10-13"
       },
-      "floatRotation": 0.0009242314702646624,
+      "floatRotation": 0.00519372977455472,
       "daysUp": 1,
-      "priorRunPct": 22.051282051282048,
+      "priorRunPct": 26.79425837320575,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "subject": "Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "kind": "news",
+        "headline": "Tuesday's Biotech And Small-Cap Stock Movers: PPCB +170%, KYNB +73%, POAS +18%, RLAY +15%, VRXA +12% ",
+        "subject": null,
         "date": "2026-12-15"
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.4%"
+          "detail": "5.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "6,562"
+          "detail": "21,035"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.38"
+          "detail": "$2.80"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "7.1M"
+          "detail": "4.0M"
         }
       ],
       "passed": 3,
@@ -339,17 +407,17 @@
       "legalName": "DEFSEC Technologies Inc.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 7.89,
-      "preMarketChangePct": 9.812108559498958,
+      "preMarketPrice": 7.61,
+      "preMarketChangePct": 5.915100904662501,
       "prevClose": 7.185,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 7:04 AM ET",
-      "preMarketVolume": 643,
-      "preMarketDollarVolume": 5073.2699999999995,
-      "relVolume": 0.00020202724760025876,
+      "lastTradeAt": "Dec 16, 2026 7:39 AM ET",
+      "preMarketVolume": 754,
+      "preMarketDollarVolume": 5737.9400000000005,
+      "relVolume": 0.00023690286888117436,
       "avgVolume50": 3182739,
       "sharesOutstanding": 510399,
-      "marketCap": 4027048.11,
+      "marketCap": 3884136.39,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 86,
       "float": {
@@ -357,7 +425,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-09-30"
       },
-      "floatRotation": 0.0012597987065021679,
+      "floatRotation": 0.0014772756216215157,
       "daysUp": 3,
       "priorRunPct": 79.62499999999999,
       "extended": true,
@@ -375,12 +443,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.8%"
+          "detail": "5.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "643"
+          "detail": "754"
         },
         {
           "name": "News catalyst",
@@ -390,7 +458,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$7.89"
+          "detail": "$7.61"
         },
         {
           "name": "Float <10M",
@@ -411,10 +479,10 @@
       "preMarketChangePct": 5.8823529411764595,
       "prevClose": 1.36,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 7:19 AM ET",
-      "preMarketVolume": 111831,
-      "preMarketDollarVolume": 161036.63999999998,
-      "relVolume": 1.187543803759159,
+      "lastTradeAt": "Dec 16, 2026 7:38 AM ET",
+      "preMarketVolume": 120886,
+      "preMarketDollarVolume": 174075.84,
+      "relVolume": 1.2836996920462993,
       "avgVolume50": 94170,
       "sharesOutstanding": 45542009,
       "marketCap": 65580492.96,
@@ -425,7 +493,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-08-07"
       },
-      "floatRotation": 0.00245555702208921,
+      "floatRotation": 0.0026543844387716844,
       "daysUp": 0,
       "priorRunPct": -4.895104895104884,
       "extended": false,
@@ -448,7 +516,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "111,831"
+          "detail": "120,886"
         },
         {
           "name": "News catalyst",
@@ -475,17 +543,17 @@
       "legalName": "Profusa, Inc.",
       "business": "Surgical & Medical Instruments & Apparatus",
       "sector": "Health Care",
-      "preMarketPrice": 1.78,
-      "preMarketChangePct": 5.3254437869822535,
+      "preMarketPrice": 1.7879,
+      "preMarketChangePct": 5.792899408284029,
       "prevClose": 1.69,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 7:11 AM ET",
-      "preMarketVolume": 186,
-      "preMarketDollarVolume": 331.08,
-      "relVolume": 0.00009951696817811183,
+      "lastTradeAt": "Dec 16, 2026 7:26 AM ET",
+      "preMarketVolume": 206,
+      "preMarketDollarVolume": 368.30740000000003,
+      "relVolume": 0.00011021771744457547,
       "avgVolume50": 1869028,
       "sharesOutstanding": 5681947,
-      "marketCap": 10113865.66,
+      "marketCap": 10158753.0413,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 144,
       "float": {
@@ -493,7 +561,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-13"
       },
-      "floatRotation": 0.00003273525782623456,
+      "floatRotation": 0.00003625517802260387,
       "daysUp": 0,
       "priorRunPct": -7.1428571428571495,
       "extended": false,
@@ -511,12 +579,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.3%"
+          "detail": "5.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "186"
+          "detail": "206"
         },
         {
           "name": "News catalyst",
@@ -526,12 +594,80 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.78"
+          "detail": "$1.79"
         },
         {
           "name": "Float <10M",
           "ok": true,
           "detail": "5.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "CAL",
+      "name": "Caleres Inc.",
+      "legalName": "CALERES INC",
+      "business": "Footwear, (No Rubber)",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 9.34,
+      "preMarketChangePct": 5.7757644394110965,
+      "prevClose": 8.83,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 7:40 AM ET",
+      "preMarketVolume": 48,
+      "preMarketDollarVolume": 448.32,
+      "relVolume": 0.00009382550020719799,
+      "avgVolume50": 511588,
+      "sharesOutstanding": 34512958,
+      "marketCap": 322351027.71999997,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 19,
+      "float": {
+        "shares": 34512958,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-27"
+      },
+      "floatRotation": 0.0000013907819781775876,
+      "daysUp": 0,
+      "priorRunPct": 0.7990867579908708,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Caleres, Inc. Announces Temporary Suspension of Trading Under Employee Benefit Plans and Related Regulation BTR Restrictions",
+        "subject": null,
+        "date": "2026-12-16"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "48"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$9.34"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "34.5M"
         }
       ],
       "passed": 2,
