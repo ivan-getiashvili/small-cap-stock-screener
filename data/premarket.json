@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T11:00:35.558Z",
+  "generatedAt": "2026-12-16T11:20:34.387Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-15",
   "universeChecked": 6176,
   "smallCapsInBand": 2991,
-  "investigated": 71,
-  "liveQuotes": 45,
+  "investigated": 82,
+  "liveQuotes": 52,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-15T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 158,
+    "edgarFilings": 183,
     "leads": {
-      "8-K": 44,
+      "8-K": 54,
       "PR Newswire": 0,
-      "GlobeNewswire": 2,
+      "GlobeNewswire": 3,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 71,
-    "answered": 71,
+    "requested": 82,
+    "answered": 82,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -65,17 +65,17 @@
       "legalName": "Huachen AI Parking Management Technology Holding Co., Ltd",
       "business": "Miscellaneous Manufacturing Industries",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.9195,
-      "preMarketChangePct": 59.32926829268293,
+      "preMarketPrice": 4.5891,
+      "preMarketChangePct": 86.54878048780489,
       "prevClose": 2.46,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 6:00 AM ET",
-      "preMarketVolume": 3588587.537768,
-      "preMarketDollarVolume": 14065468.854281675,
-      "relVolume": 35.91676379454331,
+      "lastTradeAt": "Dec 16, 2026 6:20 AM ET",
+      "preMarketVolume": 5961465.507418,
+      "preMarketDollarVolume": 27357761.360091947,
+      "relVolume": 59.66596780649358,
       "avgVolume50": 99914,
       "sharesOutstanding": 30000000,
-      "marketCap": 117585000,
+      "marketCap": 137673000,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 142,
       "float": {
@@ -83,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2024-12-31"
       },
-      "floatRotation": 0.11961958459226665,
+      "floatRotation": 0.19871551691393333,
       "daysUp": 0,
       "priorRunPct": -19.34426229508196,
       "extended": false,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "59.3%"
+          "detail": "86.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,588,588"
+          "detail": "5,961,466"
         },
         {
           "name": "News catalyst",
@@ -116,12 +116,148 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.92"
+          "detail": "$4.59"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "30.0M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "EXK",
+      "name": "Endeavour Silver Corporation Ordinary Shares (Canada)",
+      "legalName": "ENDEAVOUR SILVER CORP",
+      "business": "Gold and Silver Ores",
+      "sector": "Basic Materials",
+      "preMarketPrice": 7.9163,
+      "preMarketChangePct": 18.24197162061239,
+      "prevClose": 6.695,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 6:20 AM ET",
+      "preMarketVolume": 415631.915088,
+      "preMarketDollarVolume": 3290266.929411134,
+      "relVolume": 0.05306104846861819,
+      "avgVolume50": 7833089,
+      "sharesOutstanding": 262323863,
+      "marketCap": 2076634396.6669,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 16,
+      "float": {
+        "shares": 262323863,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.0015844228212208052,
+      "daysUp": 1,
+      "priorRunPct": -6.232492997198872,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "First Majestic Announces Acquisition of Endeavour Silver to Create the Leading Primary Silver Producer",
+        "subject": "Merger or acquisition",
+        "date": "2026-12-16"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "18.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "415,632"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$7.92"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "262.3M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "TMC",
+      "name": "TMC the metals company Inc.",
+      "legalName": "TMC the metals Co Inc.",
+      "business": "Metal Mining",
+      "sector": "Basic Materials",
+      "preMarketPrice": 2.1098,
+      "preMarketChangePct": 12.271179225202209,
+      "prevClose": 1.8792,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 6:20 AM ET",
+      "preMarketVolume": 284777.925384,
+      "preMarketDollarVolume": 600824.4669751632,
+      "relVolume": 0.05184744988067608,
+      "avgVolume50": 5492612,
+      "sharesOutstanding": 441291524,
+      "marketCap": 931036857.3352,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 21,
+      "float": {
+        "shares": 441291524,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-11"
+      },
+      "floatRotation": 0.0006453283371560973,
+      "daysUp": 1,
+      "priorRunPct": -16.48,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-16"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "284,778"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.11"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "441.3M"
         }
       ],
       "passed": 4,
@@ -192,6 +328,142 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "14.0M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "TGEN",
+      "name": "Tecogen Inc.",
+      "legalName": "TECOGEN INC.",
+      "business": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
+      "sector": "Industrials",
+      "preMarketPrice": 1.89,
+      "preMarketChangePct": 13.173652694610777,
+      "prevClose": 1.67,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 6:20 AM ET",
+      "preMarketVolume": 1573253.738506,
+      "preMarketDollarVolume": 2973449.5657763397,
+      "relVolume": 7.0767509705055485,
+      "avgVolume50": 222313,
+      "sharesOutstanding": 30187822,
+      "marketCap": 57054983.58,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 27,
+      "float": {
+        "shares": 30187822,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.05211550997306132,
+      "daysUp": 0,
+      "priorRunPct": -18.536585365853657,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Other material event (often FDA, clinical or contract news)",
+        "subject": "Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-16"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,573,254"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.89"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "30.2M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "GNSS",
+      "name": "Genasys Inc.",
+      "legalName": "Genasys Inc.",
+      "business": "Household Audio & Video Equipment",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 1.51,
+      "preMarketChangePct": 11.029411764705875,
+      "prevClose": 1.36,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 6:20 AM ET",
+      "preMarketVolume": 78564,
+      "preMarketDollarVolume": 118631.64,
+      "relVolume": 0.8342784326218541,
+      "avgVolume50": 94170,
+      "sharesOutstanding": 45542009,
+      "marketCap": 68768433.59,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 13,
+      "float": {
+        "shares": 45542009,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-08-07"
+      },
+      "floatRotation": 0.0017250885879891685,
+      "daysUp": 0,
+      "priorRunPct": -4.895104895104884,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Genasys (GNSS) Q4 2026 Earnings Call Transcript",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-16"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "78,564"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.51"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "45.5M"
         }
       ],
       "passed": 3,
@@ -334,174 +606,38 @@
       "quality": "low"
     },
     {
-      "symbol": "DFSC",
-      "name": "DEFSEC Technologies Inc.",
-      "legalName": "DEFSEC Technologies Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 7.89,
-      "preMarketChangePct": 9.812108559498958,
-      "prevClose": 7.185,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 5:56 AM ET",
-      "preMarketVolume": 585,
-      "preMarketDollarVolume": 4615.65,
-      "relVolume": 0.0001838039499940146,
-      "avgVolume50": 3182739,
-      "sharesOutstanding": 510399,
-      "marketCap": 4027048.11,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 86,
-      "float": {
-        "shares": 510399,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-30"
-      },
-      "floatRotation": 0.0011461621202235898,
-      "daysUp": 3,
-      "priorRunPct": 79.62499999999999,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "585"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$7.89"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "VBIO",
-      "name": "Valion Bio Inc.",
-      "legalName": "Valion Bio, Inc.",
-      "business": "Pharmaceutical Preparations",
+      "symbol": "PFSA",
+      "name": "Profusa Inc.",
+      "legalName": "Profusa, Inc.",
+      "business": "Surgical & Medical Instruments & Apparatus",
       "sector": "Health Care",
-      "preMarketPrice": 1.1727,
-      "preMarketChangePct": 9.088372093023267,
-      "prevClose": 1.075,
+      "preMarketPrice": 1.7981,
+      "preMarketChangePct": 6.396449704142017,
+      "prevClose": 1.69,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 5:39 AM ET",
-      "preMarketVolume": 557,
-      "preMarketDollarVolume": 653.1939000000001,
-      "relVolume": 0.00004985214408970164,
-      "avgVolume50": 11173040,
-      "sharesOutstanding": 2294399,
-      "marketCap": 2690641.7073000004,
+      "lastTradeAt": "Dec 16, 2026 5:06 AM ET",
+      "preMarketVolume": 153,
+      "preMarketDollarVolume": 275.1093,
+      "relVolume": 0.00008186073188844683,
+      "avgVolume50": 1869028,
+      "sharesOutstanding": 5681947,
+      "marketCap": 10216708.900700001,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 35,
+      "bestPriorSpikePct": 144,
       "float": {
-        "shares": 2294399,
+        "shares": 5681947,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-19"
+        "asOf": "2026-11-13"
       },
-      "floatRotation": 0.00024276509883416092,
+      "floatRotation": 0.000026927389502225207,
       "daysUp": 0,
-      "priorRunPct": -9.663865546218489,
+      "priorRunPct": -7.1428571428571495,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract)",
-        "subject": "Entered a material agreement (deal, partnership or contract)",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "557"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.17"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "2.3M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "GNSS",
-      "name": "Genasys Inc.",
-      "legalName": "Genasys Inc.",
-      "business": "Household Audio & Video Equipment",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 1.47,
-      "preMarketChangePct": 8.088235294117638,
-      "prevClose": 1.36,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 5:58 AM ET",
-      "preMarketVolume": 53939,
-      "preMarketDollarVolume": 79290.33,
-      "relVolume": 0.572783264309228,
-      "avgVolume50": 94170,
-      "sharesOutstanding": 45542009,
-      "marketCap": 66946753.23,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 13,
-      "float": {
-        "shares": 45542009,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-08-07"
-      },
-      "floatRotation": 0.0011843790202579777,
-      "daysUp": 0,
-      "priorRunPct": -4.895104895104884,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Genasys (GNSS) Q4 2026 Earnings Call Transcript",
-        "subject": "Earnings or guidance",
+        "headline": "Shareholder vote results",
+        "subject": "Shareholder vote results",
         "date": "2026-12-16"
       },
       "leads": [
@@ -511,27 +647,27 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.1%"
+          "detail": "6.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "53,939"
+          "ok": false,
+          "detail": "153"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.47"
+          "detail": "$1.80"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "45.5M"
+          "ok": true,
+          "detail": "5.7M"
         }
       ],
       "passed": 2,
@@ -573,6 +709,7 @@
         "date": "2026-12-16"
       },
       "leads": [
+        "8-K",
         "8-K"
       ],
       "checks": [
@@ -600,6 +737,74 @@
           "name": "Float <10M",
           "ok": false,
           "detail": "757.0M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "DFSC",
+      "name": "DEFSEC Technologies Inc.",
+      "legalName": "DEFSEC Technologies Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 7.6,
+      "preMarketChangePct": 5.775922059846904,
+      "prevClose": 7.185,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 16, 2026 6:19 AM ET",
+      "preMarketVolume": 637,
+      "preMarketDollarVolume": 4841.2,
+      "relVolume": 0.00020014207888237144,
+      "avgVolume50": 3182739,
+      "sharesOutstanding": 510399,
+      "marketCap": 3879032.4,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 86,
+      "float": {
+        "shares": 510399,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-09-30"
+      },
+      "floatRotation": 0.0012480431975767977,
+      "daysUp": 3,
+      "priorRunPct": 79.62499999999999,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "637"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$7.60"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "0.5M"
         }
       ],
       "passed": 2,
