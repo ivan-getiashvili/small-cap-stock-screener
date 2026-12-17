@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-17T12:40:34.723Z",
+  "generatedAt": "2026-12-17T13:00:44.456Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-16",
   "universeChecked": 6175,
   "smallCapsInBand": 2985,
-  "investigated": 98,
-  "liveQuotes": 69,
+  "investigated": 100,
+  "liveQuotes": 70,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-16T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 173,
+    "edgarFilings": 178,
     "leads": {
-      "8-K": 68,
-      "PR Newswire": 3,
+      "8-K": 70,
+      "PR Newswire": 2,
       "GlobeNewswire": 7,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 98,
-    "answered": 98,
+    "requested": 100,
+    "answered": 100,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -60,6 +60,74 @@
   "shortlist": [],
   "watchlist": [],
   "alsoRan": [
+    {
+      "symbol": "USGO",
+      "name": "U.S. GoldMining Inc.",
+      "legalName": "U.S. GoldMining Inc.",
+      "business": "Gold and Silver Ores",
+      "sector": "Basic Materials",
+      "preMarketPrice": 3.5507,
+      "preMarketChangePct": 12.01,
+      "prevClose": 3.1699848227836798,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 7:49 AM ET",
+      "preMarketVolume": 295,
+      "preMarketDollarVolume": 1047.4565,
+      "relVolume": 0.003933805389980131,
+      "avgVolume50": 74991,
+      "sharesOutstanding": 14522811,
+      "marketCap": 51566145.0177,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 28,
+      "float": {
+        "shares": 14522811,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-10"
+      },
+      "floatRotation": 0.00002031287193643159,
+      "daysUp": 1,
+      "priorRunPct": -22.24719101123596,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-17"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "295"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.55"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "14.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "ECOR",
       "name": "electroCore Inc.",
@@ -129,101 +197,101 @@
       "quality": "low"
     },
     {
-      "symbol": "DJT",
-      "name": "Trump Media & Technology Group Corp.",
-      "legalName": "Trump Media & Technology Group Corp.",
-      "business": "Services-Computer Programming, Data Processing, Etc.",
+      "symbol": "GIXI",
+      "name": "Gix Internet Ltd. Ordinary Shares",
+      "legalName": "Gix Internet Ltd.",
+      "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 3.21,
-      "preMarketChangePct": 5.59,
-      "prevClose": 3.0400606118003597,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 7:39 AM ET",
-      "preMarketVolume": 246959.589288,
-      "preMarketDollarVolume": 792740.28161448,
-      "relVolume": 0.057227707212218606,
-      "avgVolume50": 4315385,
-      "sharesOutstanding": 278428262,
-      "marketCap": 893754721.02,
+      "preMarketPrice": 2.7993,
+      "preMarketChangePct": 8.92217898832686,
+      "prevClose": 2.57,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 17, 2026 8:00 AM ET",
+      "preMarketVolume": 7681,
+      "preMarketDollarVolume": 21501.423300000002,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 2492350.972762646,
+      "marketCap": 6976838.078054476,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 42,
+      "bestPriorSpikePct": null,
       "float": {
-        "shares": 278428262,
+        "shares": 2492350.972762646,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
+        "asOf": "2026-12-17"
       },
-      "floatRotation": 0.000886977448029324,
-      "daysUp": 0,
-      "priorRunPct": -12.293853073463273,
+      "floatRotation": 0.0030818291981911344,
+      "daysUp": 1,
+      "priorRunPct": -20.8207529730729,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Completed an acquisition or disposal of assets · Changed the rights of shareholders · Change of control of the company · Executive or board change · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
-        "subject": "Completed an acquisition or disposal of assets · Changed the rights of shareholders · Change of control of the company · Executive or board change · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
+        "kind": "news",
+        "headline": "Gix: Deliverz.AI Reports 9,000+ Robotic Deliveries at Sheba Medical Center, Wins The 2026 Supply Chainer Award",
+        "subject": "Contract or partnership",
         "date": "2026-12-17"
       },
       "leads": [
-        "8-K"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.6%"
+          "detail": "8.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "246,960"
+          "ok": false,
+          "detail": "7,681"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.21"
+          "detail": "$2.80"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "278.4M"
+          "ok": true,
+          "detail": "2.5M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "SKIL",
-      "name": "Skillsoft Corp. Class A",
-      "legalName": "Skillsoft Corp.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 3.84,
-      "preMarketChangePct": 5.21,
-      "prevClose": 3.649843170801254,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 7:40 AM ET",
-      "preMarketVolume": 187643.110164,
-      "preMarketDollarVolume": 720549.54302976,
-      "relVolume": 2.5108467499498217,
-      "avgVolume50": 74733,
-      "sharesOutstanding": 9180654,
-      "marketCap": 35253711.36,
+      "symbol": "CD",
+      "name": "Chaince Digital Holdings Inc. Ordinary Shares",
+      "legalName": "Chaince Digital Holdings Inc.",
+      "business": "Finance Services",
+      "sector": "Finance",
+      "preMarketPrice": 5.28,
+      "preMarketChangePct": 21.100917431192656,
+      "prevClose": 4.36,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 17, 2026 7:49 AM ET",
+      "preMarketVolume": 189.587061,
+      "preMarketDollarVolume": 1001.01968208,
+      "relVolume": 0.0008616301236632687,
+      "avgVolume50": 220033,
+      "sharesOutstanding": 110003800,
+      "marketCap": 580820064,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 28,
+      "bestPriorSpikePct": 41,
       "float": {
-        "shares": 9180654,
+        "shares": 110003800,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-02"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.020438969834175213,
-      "daysUp": 0,
-      "priorRunPct": 5.4545454545454595,
-      "extended": false,
+      "floatRotation": 0.0000017234591986822273,
+      "daysUp": 3,
+      "priorRunPct": -8.307045215562557,
+      "extended": true,
       "catalyst": {
         "found": false,
         "kind": null,
@@ -237,13 +305,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.2%"
+          "ok": true,
+          "detail": "21.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "187,643"
+          "ok": false,
+          "detail": "190"
         },
         {
           "name": "News catalyst",
@@ -253,15 +321,15 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.84"
+          "detail": "$5.28"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "9.2M"
+          "ok": false,
+          "detail": "110.0M"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -270,17 +338,17 @@
       "legalName": "METHODE ELECTRONICS INC",
       "business": "Electronic Connectors",
       "sector": "Technology",
-      "preMarketPrice": 6.1779,
-      "preMarketChangePct": 8.95767195767196,
+      "preMarketPrice": 6.21,
+      "preMarketChangePct": 9.523809523809526,
       "prevClose": 5.67,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 17, 2026 7:39 AM ET",
-      "preMarketVolume": 41049.831477,
-      "preMarketDollarVolume": 253601.7538817583,
-      "relVolume": 0.0597455186703693,
+      "lastTradeAt": "Dec 17, 2026 8:00 AM ET",
+      "preMarketVolume": 41928.831477,
+      "preMarketDollarVolume": 260378.04347217,
+      "relVolume": 0.061024849401378006,
       "avgVolume50": 687078,
       "sharesOutstanding": 35693330,
-      "marketCap": 220509823.407,
+      "marketCap": 221655579.3,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 48,
       "float": {
@@ -288,7 +356,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-07"
       },
-      "floatRotation": 0.001150070096485814,
+      "floatRotation": 0.001174696546301508,
       "daysUp": 3,
       "priorRunPct": -43.525896414342625,
       "extended": true,
@@ -307,12 +375,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.0%"
+          "detail": "9.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "41,050"
+          "detail": "41,929"
         },
         {
           "name": "News catalyst",
@@ -322,12 +390,80 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.18"
+          "detail": "$6.21"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "35.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "SABS",
+      "name": "SAB Biotherapeutics Inc.",
+      "legalName": "SAB Biotherapeutics, Inc.",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 3.44,
+      "preMarketChangePct": 7.499999999999993,
+      "prevClose": 3.2,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 17, 2026 7:54 AM ET",
+      "preMarketVolume": 8277,
+      "preMarketDollarVolume": 28472.88,
+      "relVolume": 0.019891422680115067,
+      "avgVolume50": 416109,
+      "sharesOutstanding": 90088831,
+      "marketCap": 309905578.64,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 90088831,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-02"
+      },
+      "floatRotation": 0.00009187598404956548,
+      "daysUp": 1,
+      "priorRunPct": 0,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Regulation FD disclosure (company announcement)",
+        "subject": "Regulation FD disclosure (company announcement)",
+        "date": "2026-12-17"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "8,277"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.44"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "90.1M"
         }
       ],
       "passed": 2,
@@ -402,226 +538,22 @@
       "quality": "low"
     },
     {
-      "symbol": "USGO",
-      "name": "U.S. GoldMining Inc.",
-      "legalName": "U.S. GoldMining Inc.",
-      "business": "Gold and Silver Ores",
-      "sector": "Basic Materials",
-      "preMarketPrice": 3.3704,
-      "preMarketChangePct": 6.32,
-      "prevClose": 3.1700526711813395,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 7:04 AM ET",
-      "preMarketVolume": 290,
-      "preMarketDollarVolume": 977.416,
-      "relVolume": 0.003867130722353349,
-      "avgVolume50": 74991,
-      "sharesOutstanding": 14522811,
-      "marketCap": 48947682.1944,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 28,
-      "float": {
-        "shares": 14522811,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
-      },
-      "floatRotation": 0.000019968585971407328,
-      "daysUp": 1,
-      "priorRunPct": -22.24719101123596,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement)",
-        "subject": "Regulation FD disclosure (company announcement)",
-        "date": "2026-12-17"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "290"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.37"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "SWMR",
-      "name": "Swarmer Inc",
-      "legalName": "Swarmer, Inc",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 5.99,
-      "preMarketChangePct": 5.83,
-      "prevClose": 5.6600207880563165,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 7:38 AM ET",
-      "preMarketVolume": 1123.177119,
-      "preMarketDollarVolume": 6727.83094281,
-      "relVolume": 0.0034854324419936133,
-      "avgVolume50": 322249,
-      "sharesOutstanding": 19402274,
-      "marketCap": 116219621.26,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 77,
-      "float": {
-        "shares": 19402274,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
-      },
-      "floatRotation": 0.00005788894224460494,
-      "daysUp": 0,
-      "priorRunPct": -1.5974440894568633,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-17"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,123"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.99"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "19.4M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "SABS",
-      "name": "SAB Biotherapeutics Inc.",
-      "legalName": "SAB Biotherapeutics, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 3.3727,
-      "preMarketChangePct": 5.396874999999995,
-      "prevClose": 3.2,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 17, 2026 7:40 AM ET",
-      "preMarketVolume": 8068,
-      "preMarketDollarVolume": 27210.9436,
-      "relVolume": 0.019389150438947487,
-      "avgVolume50": 416109,
-      "sharesOutstanding": 90088831,
-      "marketCap": 303842600.3137,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 20,
-      "float": {
-        "shares": 90088831,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-02"
-      },
-      "floatRotation": 0.00008955605162642192,
-      "daysUp": 1,
-      "priorRunPct": 0,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Regulation FD disclosure (company announcement)",
-        "subject": "Regulation FD disclosure (company announcement)",
-        "date": "2026-12-17"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "8,068"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.37"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "90.1M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "ICHR",
       "name": "Ichor Holdings Ordinary Shares",
       "legalName": "ICHOR HOLDINGS, LTD.",
       "business": "Semiconductors & Related Devices",
       "sector": "Technology",
-      "preMarketPrice": 31.575,
-      "preMarketChangePct": 7,
-      "prevClose": 29.50934579439252,
+      "preMarketPrice": 31.58,
+      "preMarketChangePct": 7.01,
+      "prevClose": 29.511260629847676,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 7:38 AM ET",
-      "preMarketVolume": 10076.607673,
-      "preMarketDollarVolume": 318168.887274975,
-      "relVolume": 0.011398800090723367,
+      "lastTradeAt": "Dec 17, 2026 7:56 AM ET",
+      "preMarketVolume": 10918.607673,
+      "preMarketDollarVolume": 344809.63031334,
+      "relVolume": 0.012351282313694704,
       "avgVolume50": 884006,
       "sharesOutstanding": 37576306,
-      "marketCap": 1186471861.95,
+      "marketCap": 1186659743.48,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 33,
       "float": {
@@ -629,7 +561,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-27"
       },
-      "floatRotation": 0.00026816387095101896,
+      "floatRotation": 0.0002905716084226055,
       "daysUp": 0,
       "priorRunPct": -4.050925925925928,
       "extended": false,
@@ -652,7 +584,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "10,077"
+          "detail": "10,919"
         },
         {
           "name": "News catalyst",
@@ -662,7 +594,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$31.57"
+          "detail": "$31.58"
         },
         {
           "name": "Float <10M",
