@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T14:20:35.424Z",
-  "marketStatus": "After Hours",
-  "prevSession": "2026-12-15",
-  "universeChecked": 6172,
-  "smallCapsInBand": 2988,
-  "investigated": 93,
-  "liveQuotes": 72,
+  "generatedAt": "2026-12-17T11:00:35.060Z",
+  "marketStatus": "Pre Market",
+  "prevSession": "2026-12-16",
+  "universeChecked": 6192,
+  "smallCapsInBand": 2994,
+  "investigated": 68,
+  "liveQuotes": 41,
   "feedIsLive": true,
   "discovery": {
-    "since": "2026-12-15T20:30:00.000Z",
+    "since": "2026-12-16T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 235,
+    "edgarFilings": 124,
     "leads": {
-      "8-K": 65,
-      "PR Newswire": 1,
-      "GlobeNewswire": 3,
+      "8-K": 43,
+      "PR Newswire": 0,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 93,
-    "answered": 93,
+    "requested": 68,
+    "answered": 68,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,41 +58,178 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [
+  "watchlist": [],
+  "alsoRan": [
     {
-      "symbol": "HCAI",
-      "name": "Huachen AI Parking Management Technology Holding Co. Ltd. Class A Ordinary Shares",
-      "legalName": "Huachen AI Parking Management Technology Holding Co., Ltd",
-      "business": "Miscellaneous Manufacturing Industries",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.8703,
-      "preMarketChangePct": 57.329268292682926,
-      "prevClose": 2.46,
+      "symbol": "ARAY",
+      "name": "Accuray Incorporated",
+      "legalName": "ACCURAY INC",
+      "business": "Surgical & Medical Instruments & Apparatus",
+      "sector": "Health Care",
+      "preMarketPrice": 5.36,
+      "preMarketChangePct": 25.233644859813086,
+      "prevClose": 4.28,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:20 AM ET",
-      "preMarketVolume": 19305657.642802,
-      "preMarketDollarVolume": 74718686.77493657,
-      "relVolume": 193.22274799129252,
-      "avgVolume50": 99914,
-      "sharesOutstanding": 30000000,
-      "marketCap": 116109000,
+      "lastTradeAt": "Dec 17, 2026 4:07 AM ET",
+      "preMarketVolume": 393,
+      "preMarketDollarVolume": 2106.48,
+      "relVolume": 0.0003770460504666065,
+      "avgVolume50": 1042313,
+      "sharesOutstanding": 120161818,
+      "marketCap": 644067344.48,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 142,
+      "bestPriorSpikePct": 30,
       "float": {
-        "shares": 30000000,
+        "shares": 120161818,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2024-12-31"
+        "asOf": "2026-10-31"
       },
-      "floatRotation": 0.6435219214267334,
-      "daysUp": 0,
-      "priorRunPct": -19.34426229508196,
+      "floatRotation": 0.0000032705896643474553,
+      "daysUp": 1,
+      "priorRunPct": 3.381642512077309,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Huachen AI Parking Management Technology Holding Co., Ltd. (Nasdaq: HCAI) Highlights Previously Reported First-Half 2026 Revenue of US$2.473 Million and Gross Margin of 41%, Up from Approximately 6% in Full-Year 2025",
-        "subject": "Earnings or guidance",
+        "headline": "Healthcare Stocks Advance On Clinical Updates: ALKS +24%, XENE +21%, ARAY +20% ",
+        "subject": "FDA / clinical",
         "date": "2026-12-16"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "25.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "393"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$5.36"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "120.2M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "REED",
+      "name": "Reed's Inc.",
+      "legalName": "REED'S, INC.",
+      "business": "Bottled & Canned Soft Drinks & Carbonated Waters",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 4.33,
+      "preMarketChangePct": 24.89543973001818,
+      "prevClose": 3.4669,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 17, 2026 5:07 AM ET",
+      "preMarketVolume": 368,
+      "preMarketDollarVolume": 1593.44,
+      "relVolume": 0.00597810195263004,
+      "avgVolume50": 61558,
+      "sharesOutstanding": 29278688,
+      "marketCap": 126776719.04,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 29,
+      "float": {
+        "shares": 29278688,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.000012568869206161151,
+      "daysUp": 2,
+      "priorRunPct": 33.342307692307685,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Tuesday Sector Leaders: Department Stores, Beverages & Wineries  ",
+        "subject": null,
+        "date": "2026-12-15"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "24.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "368"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.33"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "29.3M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "FGC",
+      "name": "FG Communities Holdings Inc. Common Stock",
+      "legalName": "FG Communities Holdings Inc.",
+      "business": "Finance Services",
+      "sector": "Finance",
+      "preMarketPrice": 5.457,
+      "preMarketChangePct": 8.71,
+      "prevClose": 5.019777389384601,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 4:52 AM ET",
+      "preMarketVolume": 17,
+      "preMarketDollarVolume": 92.76899999999999,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 4575300,
+      "marketCap": 24967412.099999998,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 4575300,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-04"
+      },
+      "floatRotation": 0.0000037156033484143117,
+      "daysUp": 0,
+      "priorRunPct": 1.0548523206751017,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "FG Communities Holdings Provides Update on Its Common and Preferred Stock Repurchase Programs",
+        "subject": null,
+        "date": "2026-12-17"
       },
       "leads": [
         "GlobeNewswire"
@@ -100,13 +237,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "57.3%"
+          "ok": false,
+          "detail": "8.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "19,305,658"
+          "ok": false,
+          "detail": "17"
         },
         {
           "name": "News catalyst",
@@ -116,595 +253,49 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.87"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "30.0M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "ASTC",
-      "name": "Astrotech Corporation (DE)",
-      "legalName": "ASTROTECH Corp",
-      "business": "Laboratory Analytical Instruments",
-      "sector": "Industrials",
-      "preMarketPrice": 3.16,
-      "preMarketChangePct": 12.351560833392588,
-      "prevClose": 2.8126,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:13 AM ET",
-      "preMarketVolume": 881,
-      "preMarketDollarVolume": 2783.96,
-      "relVolume": 0.005329993768565741,
-      "avgVolume50": 165291,
-      "sharesOutstanding": 2127491,
-      "marketCap": 6722871.5600000005,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 113,
-      "float": {
-        "shares": 2127491,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-11"
-      },
-      "floatRotation": 0.000414102809365586,
-      "daysUp": 1,
-      "priorRunPct": -5.299663299663298,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Executive or board change",
-        "subject": "Executive or board change",
-        "date": "2026-12-15"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "881"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.16"
+          "detail": "$5.46"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "2.1M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
-    {
-      "symbol": "TGEN",
-      "name": "Tecogen Inc.",
-      "legalName": "TECOGEN INC.",
-      "business": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
-      "sector": "Industrials",
-      "preMarketPrice": 1.95,
-      "preMarketChangePct": 16.766467065868266,
-      "prevClose": 1.67,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:20 AM ET",
-      "preMarketVolume": 3000331.670329,
-      "preMarketDollarVolume": 5850646.75714155,
-      "relVolume": 13.495979408891968,
-      "avgVolume50": 222313,
-      "sharesOutstanding": 30187822,
-      "marketCap": 58866252.9,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 27,
-      "float": {
-        "shares": 30187822,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.0993888088491114,
-      "daysUp": 0,
-      "priorRunPct": -18.536585365853657,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Tecogen Inc. and Opus Bloom Capital Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure",
-        "subject": "Contract or partnership",
-        "date": "2026-12-16"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "16.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "3,000,332"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.95"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "30.2M"
+          "detail": "4.6M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "TMC",
-      "name": "TMC the metals company Inc.",
-      "legalName": "TMC the metals Co Inc.",
-      "business": "Metal Mining",
-      "sector": "Basic Materials",
-      "preMarketPrice": 2.05,
-      "preMarketChangePct": 9.088974031502758,
-      "prevClose": 1.8792,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:20 AM ET",
-      "preMarketVolume": 846980.159606,
-      "preMarketDollarVolume": 1736309.3271922998,
-      "relVolume": 0.15420353005200438,
-      "avgVolume50": 5492612,
-      "sharesOutstanding": 441291524,
-      "marketCap": 904647624.1999999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 21,
-      "float": {
-        "shares": 441291524,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-11"
-      },
-      "floatRotation": 0.0019193211596921585,
-      "daysUp": 1,
-      "priorRunPct": -16.48,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "TMC the metals company Inc. Announces NOAA Certification of USA-A Deep-Sea Nodule Application",
-        "subject": null,
-        "date": "2026-12-16"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "846,980"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.05"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "441.3M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "YAAS",
-      "name": "Youxin Technology Ltd Class A Ordinary shares",
-      "legalName": "Youxin Technology Ltd",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 4.27,
-      "preMarketChangePct": 8.238276299112794,
-      "prevClose": 3.945,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:20 AM ET",
-      "preMarketVolume": 286010.376046,
-      "preMarketDollarVolume": 1221264.3057164198,
-      "relVolume": 0.3716737395337353,
-      "avgVolume50": 769520,
-      "sharesOutstanding": 2325550,
-      "marketCap": 9930098.499999998,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 150,
-      "float": {
-        "shares": 2325550,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
-      },
-      "floatRotation": 0.12298612201242716,
-      "daysUp": 3,
-      "priorRunPct": -14.239130434782604,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "286,010"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$4.27"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "2.3M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "CHWM",
-      "name": "Chilwa Minerals Limited American Depository Shares",
-      "legalName": "Chilwa Minerals Ltd",
-      "business": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
-      "sector": null,
-      "preMarketPrice": 3.48,
-      "preMarketChangePct": 42.04,
-      "prevClose": 2.450014080540693,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 16, 2026 9:12 AM ET",
-      "preMarketVolume": 1264,
-      "preMarketDollarVolume": 4398.72,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 98006092,
-      "marketCap": 341061200.16,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
-      "float": {
-        "shares": 98006092,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-06-30"
-      },
-      "floatRotation": 0.000012897157454252946,
-      "daysUp": 3,
-      "priorRunPct": 16.216216216216214,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "42.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,264"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.48"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "98.0M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "CMND",
-      "name": "Clearmind Medicine Inc. Common Shares",
-      "legalName": "Clearmind Medicine Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 3.1799,
-      "preMarketChangePct": 8.16,
-      "prevClose": 2.9399963017751483,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 16, 2026 8:37 AM ET",
-      "preMarketVolume": 151,
-      "preMarketDollarVolume": 480.1649,
-      "relVolume": 0.00018999804968889393,
-      "avgVolume50": 794745,
-      "sharesOutstanding": 158076,
-      "marketCap": 502665.8724,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 58,
-      "float": {
-        "shares": 158076,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-01-19"
-      },
-      "floatRotation": 0.0009552367215769629,
-      "daysUp": 1,
-      "priorRunPct": 7.2512647554806176,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "151"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.18"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "EDSA",
-      "name": "Edesa Biotech Inc. Common Shares",
-      "legalName": "Edesa Biotech, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.1436,
-      "preMarketChangePct": 7.180000000000009,
-      "prevClose": 2,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 8:58 AM ET",
-      "preMarketVolume": 4978,
-      "preMarketDollarVolume": 10670.840800000002,
-      "relVolume": 0.07081081081081081,
-      "avgVolume50": 70300,
-      "sharesOutstanding": 14224882,
-      "marketCap": 30492457.055200003,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 91,
-      "float": {
-        "shares": 14224882,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-15"
-      },
-      "floatRotation": 0.00034995017884858375,
-      "daysUp": 0,
-      "priorRunPct": -9.502262443438912,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Edesa (EDSA) FY26 Net Loss Widens; Expects EB06 Trial Data In Q4 2027; Stock Up ",
-        "subject": "FDA / clinical",
-        "date": "2026-12-16"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "4,978"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.14"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "RSVR",
-      "name": "Reservoir Media Inc.",
-      "legalName": "Reservoir Media, Inc.",
-      "business": "Services-Amusement & Recreation Services",
+      "symbol": "PANL",
+      "name": "Pangaea Logistics Solutions Ltd. Common Shares",
+      "legalName": "Pangaea Logistics Solutions Ltd.",
+      "business": "Deep Sea Foreign Transportation of  Freight",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 11.64,
-      "preMarketChangePct": 6.691109074243817,
-      "prevClose": 10.91,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:15 AM ET",
-      "preMarketVolume": 11486.088432,
-      "preMarketDollarVolume": 133698.06934848,
-      "relVolume": 0.21922944729257726,
-      "avgVolume50": 52393,
-      "sharesOutstanding": 66011327,
-      "marketCap": 768371846.2800001,
+      "preMarketPrice": 8.8,
+      "preMarketChangePct": 6.15,
+      "prevClose": 8.290155440414507,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 5:24 AM ET",
+      "preMarketVolume": 25,
+      "preMarketDollarVolume": 220.00000000000003,
+      "relVolume": 0.00006455527868513808,
+      "avgVolume50": 387265,
+      "sharesOutstanding": 65473772,
+      "marketCap": 576169193.6,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 18,
       "float": {
-        "shares": 66011327,
+        "shares": 65473772,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-26"
+        "asOf": "2026-11-04"
       },
-      "floatRotation": 0.0001740017805126081,
-      "daysUp": 1,
-      "priorRunPct": 2.827521206409055,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Reservoir Media (RSVR) Surges 5.9%: Is This an Indication of Further Gains?",
-        "subject": null,
-        "date": "2026-12-14"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "11,486"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$11.64"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "66.0M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "EGHT",
-      "name": "8x8 Inc",
-      "legalName": "8X8 INC /DE/",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.0552,
-      "preMarketChangePct": 6.487046632124363,
-      "prevClose": 1.93,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 8:54 AM ET",
-      "preMarketVolume": 688,
-      "preMarketDollarVolume": 1413.9776000000002,
-      "relVolume": 0.00042496286207546177,
-      "avgVolume50": 1618965,
-      "sharesOutstanding": 145897920,
-      "marketCap": 299849405.184,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 47,
-      "float": {
-        "shares": 145897920,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.000004715625829346984,
+      "floatRotation": 3.8183228545317353e-7,
       "daysUp": 0,
-      "priorRunPct": -6.082725060827261,
+      "priorRunPct": -15.491452991452984,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "8x8 Secures New Term Loan Facility of Up to $300 Million",
+        "headline": "Pangaea Logistics Solutions Ltd. Appoints Paul M. Leand, Jr. as Chair of the Board",
         "subject": null,
         "date": "2026-12-16"
       },
@@ -715,12 +306,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.5%"
+          "detail": "6.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "688"
+          "detail": "25"
         },
         {
           "name": "News catalyst",
@@ -730,153 +321,16 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.06"
+          "detail": "$8.80"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "145.9M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "GNSS",
-      "name": "Genasys Inc.",
-      "legalName": "Genasys Inc.",
-      "business": "Household Audio & Video Equipment",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 1.4424,
-      "preMarketChangePct": 6.05882352941175,
-      "prevClose": 1.36,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:15 AM ET",
-      "preMarketVolume": 195580,
-      "preMarketDollarVolume": 282104.592,
-      "relVolume": 2.0768822342571944,
-      "avgVolume50": 94170,
-      "sharesOutstanding": 45542009,
-      "marketCap": 65689793.7816,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 13,
-      "float": {
-        "shares": 45542009,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-08-07"
-      },
-      "floatRotation": 0.0042944965383499,
-      "daysUp": 0,
-      "priorRunPct": -4.895104895104884,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Genasys (GNSS) Q4 2026 Earnings Call Transcript",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-16"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "195,580"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.44"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "45.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "DFSC",
-      "name": "DEFSEC Technologies Inc.",
-      "legalName": "DEFSEC Technologies Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 7.62,
-      "preMarketChangePct": 6.054279749478086,
-      "prevClose": 7.185,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 16, 2026 9:15 AM ET",
-      "preMarketVolume": 1717,
-      "preMarketDollarVolume": 13083.54,
-      "relVolume": 0.0005394724481020906,
-      "avgVolume50": 3182739,
-      "sharesOutstanding": 510399,
-      "marketCap": 3889240.38,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 86,
-      "float": {
-        "shares": 510399,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-09-30"
-      },
-      "floatRotation": 0.003364034804143425,
-      "daysUp": 3,
-      "priorRunPct": 79.62499999999999,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,717"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$7.62"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.5M"
+          "detail": "65.5M"
         }
       ],
       "passed": 2,
       "quality": "low"
     }
-  ],
-  "frozenAfterPreMarket": true
+  ]
 }
