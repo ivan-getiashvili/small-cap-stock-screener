@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-17T11:00:35.060Z",
+  "generatedAt": "2026-12-17T11:20:37.710Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-16",
   "universeChecked": 6192,
   "smallCapsInBand": 2994,
-  "investigated": 68,
-  "liveQuotes": 41,
+  "investigated": 87,
+  "liveQuotes": 54,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-16T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 124,
+    "edgarFilings": 152,
     "leads": {
-      "8-K": 43,
-      "PR Newswire": 0,
-      "GlobeNewswire": 1,
+      "8-K": 59,
+      "PR Newswire": 1,
+      "GlobeNewswire": 5,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 68,
-    "answered": 68,
+    "requested": 87,
+    "answered": 87,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -197,53 +197,54 @@
       "quality": "low"
     },
     {
-      "symbol": "FGC",
-      "name": "FG Communities Holdings Inc. Common Stock",
-      "legalName": "FG Communities Holdings Inc.",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 5.457,
-      "preMarketChangePct": 8.71,
-      "prevClose": 5.019777389384601,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 4:52 AM ET",
-      "preMarketVolume": 17,
-      "preMarketDollarVolume": 92.76899999999999,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 4575300,
-      "marketCap": 24967412.099999998,
+      "symbol": "MEI",
+      "name": "Methode Electronics Inc.",
+      "legalName": "METHODE ELECTRONICS INC",
+      "business": "Electronic Connectors",
+      "sector": "Technology",
+      "preMarketPrice": 6.42,
+      "preMarketChangePct": 13.227513227513226,
+      "prevClose": 5.67,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 17, 2026 6:19 AM ET",
+      "preMarketVolume": 19587.42374,
+      "preMarketDollarVolume": 125751.2604108,
+      "relVolume": 0.02850829707835209,
+      "avgVolume50": 687078,
+      "sharesOutstanding": 35693330,
+      "marketCap": 229151178.6,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
+      "bestPriorSpikePct": 48,
       "float": {
-        "shares": 4575300,
+        "shares": 35693330,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
+        "asOf": "2026-12-07"
       },
-      "floatRotation": 0.0000037156033484143117,
-      "daysUp": 0,
-      "priorRunPct": 1.0548523206751017,
-      "extended": false,
+      "floatRotation": 0.0005487698609235955,
+      "daysUp": 3,
+      "priorRunPct": -43.525896414342625,
+      "extended": true,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "FG Communities Holdings Provides Update on Its Common and Preferred Stock Repurchase Programs",
+        "headline": "Methode Electronics Hosts First Investor Day",
         "subject": null,
         "date": "2026-12-17"
       },
       "leads": [
+        "GlobeNewswire",
         "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "8.7%"
+          "ok": true,
+          "detail": "13.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "17"
+          "detail": "19,587"
         },
         {
           "name": "News catalyst",
@@ -253,15 +254,151 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.46"
+          "detail": "$6.42"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "4.6M"
+          "ok": false,
+          "detail": "35.7M"
         }
       ],
       "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "DJT",
+      "name": "Trump Media & Technology Group Corp.",
+      "legalName": "Trump Media & Technology Group Corp.",
+      "business": "Services-Computer Programming, Data Processing, Etc.",
+      "sector": "Technology",
+      "preMarketPrice": 3.209,
+      "preMarketChangePct": 5.56,
+      "prevClose": 3.039977264115195,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 6:19 AM ET",
+      "preMarketVolume": 127804.780662,
+      "preMarketDollarVolume": 410125.54114435805,
+      "relVolume": 0.029616078440741673,
+      "avgVolume50": 4315385,
+      "sharesOutstanding": 278428262,
+      "marketCap": 893476292.758,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 42,
+      "float": {
+        "shares": 278428262,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 0.0004590222980381209,
+      "daysUp": 0,
+      "priorRunPct": -12.293853073463273,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Completed an acquisition or disposal of assets · Changed the rights of shareholders · Change of control of the company · Executive or board change · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
+        "subject": "Completed an acquisition or disposal of assets · Changed the rights of shareholders · Change of control of the company · Executive or board change · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
+        "date": "2026-12-17"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.6%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "127,805"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.21"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "278.4M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "SWMR",
+      "name": "Swarmer Inc",
+      "legalName": "Swarmer, Inc",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 6.2,
+      "preMarketChangePct": 9.54,
+      "prevClose": 5.660032864706957,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 5:38 AM ET",
+      "preMarketVolume": 217.177119,
+      "preMarketDollarVolume": 1346.4981378,
+      "relVolume": 0.0006739419486173735,
+      "avgVolume50": 322249,
+      "sharesOutstanding": 19402274,
+      "marketCap": 120294098.8,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 77,
+      "float": {
+        "shares": 19402274,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-10"
+      },
+      "floatRotation": 0.000011193384806337649,
+      "daysUp": 0,
+      "priorRunPct": -1.5974440894568633,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-17"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "217"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$6.20"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "19.4M"
+        }
+      ],
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -330,6 +467,142 @@
         }
       ],
       "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "XHLD",
+      "name": "TEN Holdings Inc.",
+      "legalName": "TEN Holdings, Inc.",
+      "business": "Services-Business Services, NEC",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.42,
+      "preMarketChangePct": 22.943722943722936,
+      "prevClose": 1.155,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 17, 2026 6:18 AM ET",
+      "preMarketVolume": 12138.678393,
+      "preMarketDollarVolume": 17236.92331806,
+      "relVolume": 0.0025842359755871686,
+      "avgVolume50": 4697202,
+      "sharesOutstanding": 12066848,
+      "marketCap": 17134924.16,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 253,
+      "float": {
+        "shares": 12066848,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.0010059527055449775,
+      "daysUp": 5,
+      "priorRunPct": 63.435686995896425,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "22.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "12,139"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.42"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "12.1M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "NA",
+      "name": "Nano Labs Ltd Class A Ordinary Shares",
+      "legalName": "Nano Labs Ltd",
+      "business": "Semiconductors & Related Devices",
+      "sector": "Technology",
+      "preMarketPrice": 1.29,
+      "preMarketChangePct": 5.74,
+      "prevClose": 1.2199735199546058,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 1:13 AM ET",
+      "preMarketVolume": 1044,
+      "preMarketDollarVolume": 1346.76,
+      "relVolume": 0.0033190377333897104,
+      "avgVolume50": 314549,
+      "sharesOutstanding": 23214090,
+      "marketCap": 29946176.1,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 24,
+      "float": {
+        "shares": 23214090,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-17"
+      },
+      "floatRotation": 0.00004497268684665218,
+      "daysUp": 1,
+      "priorRunPct": 7.14285714285714,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Nano Labs Announces Results of 2026 Annual General Meeting of Shareholders",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-17"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,044"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.29"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "23.2M"
+        }
+      ],
+      "passed": 1,
       "quality": "low"
     }
   ]
