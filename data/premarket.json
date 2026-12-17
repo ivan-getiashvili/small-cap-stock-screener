@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-17T11:40:34.482Z",
+  "generatedAt": "2026-12-17T12:00:35.774Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-16",
-  "universeChecked": 6192,
-  "smallCapsInBand": 2994,
+  "universeChecked": 6175,
+  "smallCapsInBand": 2985,
   "investigated": 89,
-  "liveQuotes": 56,
+  "liveQuotes": 58,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-16T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 155,
+    "edgarFilings": 160,
     "leads": {
-      "8-K": 60,
-      "PR Newswire": 2,
-      "GlobeNewswire": 5,
+      "8-K": 61,
+      "PR Newswire": 3,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -60,74 +60,6 @@
   "shortlist": [],
   "watchlist": [],
   "alsoRan": [
-    {
-      "symbol": "ARAY",
-      "name": "Accuray Incorporated",
-      "legalName": "ACCURAY INC",
-      "business": "Surgical & Medical Instruments & Apparatus",
-      "sector": "Health Care",
-      "preMarketPrice": 5.36,
-      "preMarketChangePct": 25.233644859813086,
-      "prevClose": 4.28,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 17, 2026 4:07 AM ET",
-      "preMarketVolume": 393,
-      "preMarketDollarVolume": 2106.48,
-      "relVolume": 0.0003770460504666065,
-      "avgVolume50": 1042313,
-      "sharesOutstanding": 120161818,
-      "marketCap": 644067344.48,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 30,
-      "float": {
-        "shares": 120161818,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-31"
-      },
-      "floatRotation": 0.0000032705896643474553,
-      "daysUp": 1,
-      "priorRunPct": 3.381642512077309,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Healthcare Stocks Advance On Clinical Updates: ALKS +24%, XENE +21%, ARAY +20% ",
-        "subject": "FDA / clinical",
-        "date": "2026-12-16"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "25.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "393"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.36"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "120.2M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
     {
       "symbol": "REED",
       "name": "Reed's Inc.",
@@ -197,22 +129,158 @@
       "quality": "low"
     },
     {
+      "symbol": "ICHR",
+      "name": "Ichor Holdings Ordinary Shares",
+      "legalName": "ICHOR HOLDINGS, LTD.",
+      "business": "Semiconductors & Related Devices",
+      "sector": "Technology",
+      "preMarketPrice": 32.6007,
+      "preMarketChangePct": 10.47,
+      "prevClose": 29.51090793880692,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 7:00 AM ET",
+      "preMarketVolume": 9604.576951,
+      "preMarketDollarVolume": 313115.9318064657,
+      "relVolume": 0.010864832309961697,
+      "avgVolume50": 884006,
+      "sharesOutstanding": 37576306,
+      "marketCap": 1225013879.0142002,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 33,
+      "float": {
+        "shares": 37576306,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-27"
+      },
+      "floatRotation": 0.0002556019463701408,
+      "daysUp": 0,
+      "priorRunPct": -4.050925925925928,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Wednesday Sector Leaders: Semiconductors, Shipping Stocks  ",
+        "subject": null,
+        "date": "2026-12-16"
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "9,605"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$32.60"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "37.6M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "TMCR",
+      "name": "The Metals Royalty Company Inc.",
+      "legalName": "Metals Royalty Co Inc.",
+      "business": "Gold and Silver Ores",
+      "sector": "Basic Materials",
+      "preMarketPrice": 2.17,
+      "preMarketChangePct": 10.15,
+      "prevClose": 1.9700408533817522,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 17, 2026 7:00 AM ET",
+      "preMarketVolume": 7965,
+      "preMarketDollarVolume": 17284.05,
+      "relVolume": 0.10982268427874142,
+      "avgVolume50": 72526,
+      "sharesOutstanding": 50926632,
+      "marketCap": 110510791.44,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 25,
+      "float": {
+        "shares": 50926632,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.00015640146789993887,
+      "daysUp": 1,
+      "priorRunPct": -22.543352601156062,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "7,965"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.17"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "50.9M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "MEI",
       "name": "Methode Electronics Inc.",
       "legalName": "METHODE ELECTRONICS INC",
       "business": "Electronic Connectors",
       "sector": "Technology",
-      "preMarketPrice": 6.27,
-      "preMarketChangePct": 10.582010582010575,
+      "preMarketPrice": 6.2013,
+      "preMarketChangePct": 9.370370370370368,
       "prevClose": 5.67,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 17, 2026 6:40 AM ET",
-      "preMarketVolume": 25429.831477,
-      "preMarketDollarVolume": 159445.04336078998,
-      "relVolume": 0.037011564155743595,
+      "lastTradeAt": "Dec 17, 2026 7:00 AM ET",
+      "preMarketVolume": 36748.831477,
+      "preMarketDollarVolume": 227890.5286383201,
+      "relVolume": 0.05348567626528575,
       "avgVolume50": 687078,
       "sharesOutstanding": 35693330,
-      "marketCap": 223797179.1,
+      "marketCap": 221345047.329,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 48,
       "float": {
@@ -220,7 +288,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-07"
       },
-      "floatRotation": 0.0007124533204663168,
+      "floatRotation": 0.001029571392666361,
       "daysUp": 3,
       "priorRunPct": -43.525896414342625,
       "extended": true,
@@ -234,18 +302,19 @@
       "leads": [
         "GlobeNewswire",
         "GlobeNewswire",
+        "8-K",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.6%"
+          "ok": false,
+          "detail": "9.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "25,430"
+          "detail": "36,749"
         },
         {
           "name": "News catalyst",
@@ -255,7 +324,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.27"
+          "detail": "$6.20"
         },
         {
           "name": "Float <10M",
@@ -263,7 +332,7 @@
           "detail": "35.7M"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -272,17 +341,17 @@
       "legalName": "Swarmer, Inc",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 6.2,
-      "preMarketChangePct": 9.54,
-      "prevClose": 5.660032864706957,
+      "preMarketPrice": 6.04,
+      "preMarketChangePct": 6.71,
+      "prevClose": 5.660200543529192,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 5:38 AM ET",
-      "preMarketVolume": 217.177119,
-      "preMarketDollarVolume": 1346.4981378,
-      "relVolume": 0.0006739419486173735,
+      "lastTradeAt": "Dec 17, 2026 7:00 AM ET",
+      "preMarketVolume": 240.177119,
+      "preMarketDollarVolume": 1450.66979876,
+      "relVolume": 0.0007453153275882935,
       "avgVolume50": 322249,
       "sharesOutstanding": 19402274,
-      "marketCap": 120294098.8,
+      "marketCap": 117189734.96,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 77,
       "float": {
@@ -290,7 +359,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 0.000011193384806337649,
+      "floatRotation": 0.000012378812864925009,
       "daysUp": 0,
       "priorRunPct": -1.5974440894568633,
       "extended": false,
@@ -308,12 +377,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.5%"
+          "detail": "6.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "217"
+          "detail": "240"
         },
         {
           "name": "News catalyst",
@@ -323,7 +392,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.20"
+          "detail": "$6.04"
         },
         {
           "name": "Float <10M",
