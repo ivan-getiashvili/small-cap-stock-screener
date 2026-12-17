@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-17T11:20:37.710Z",
+  "generatedAt": "2026-12-17T11:40:34.482Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-16",
   "universeChecked": 6192,
   "smallCapsInBand": 2994,
-  "investigated": 87,
-  "liveQuotes": 54,
+  "investigated": 89,
+  "liveQuotes": 56,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-16T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 152,
+    "edgarFilings": 155,
     "leads": {
-      "8-K": 59,
-      "PR Newswire": 1,
+      "8-K": 60,
+      "PR Newswire": 2,
       "GlobeNewswire": 5,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 87,
-    "answered": 87,
+    "requested": 89,
+    "answered": 89,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -202,17 +202,17 @@
       "legalName": "METHODE ELECTRONICS INC",
       "business": "Electronic Connectors",
       "sector": "Technology",
-      "preMarketPrice": 6.42,
-      "preMarketChangePct": 13.227513227513226,
+      "preMarketPrice": 6.27,
+      "preMarketChangePct": 10.582010582010575,
       "prevClose": 5.67,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 17, 2026 6:19 AM ET",
-      "preMarketVolume": 19587.42374,
-      "preMarketDollarVolume": 125751.2604108,
-      "relVolume": 0.02850829707835209,
+      "lastTradeAt": "Dec 17, 2026 6:40 AM ET",
+      "preMarketVolume": 25429.831477,
+      "preMarketDollarVolume": 159445.04336078998,
+      "relVolume": 0.037011564155743595,
       "avgVolume50": 687078,
       "sharesOutstanding": 35693330,
-      "marketCap": 229151178.6,
+      "marketCap": 223797179.1,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 48,
       "float": {
@@ -220,31 +220,32 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-07"
       },
-      "floatRotation": 0.0005487698609235955,
+      "floatRotation": 0.0007124533204663168,
       "daysUp": 3,
       "priorRunPct": -43.525896414342625,
       "extended": true,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Methode Electronics Hosts First Investor Day",
+        "headline": "Methode Electronics To Sell Hetronic Business To Allgon For About $100 Mln; Shares Jump In Premarket ",
         "subject": null,
         "date": "2026-12-17"
       },
       "leads": [
         "GlobeNewswire",
-        "GlobeNewswire"
+        "GlobeNewswire",
+        "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.2%"
+          "detail": "10.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "19,587"
+          "detail": "25,430"
         },
         {
           "name": "News catalyst",
@@ -254,80 +255,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.42"
+          "detail": "$6.27"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "35.7M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "DJT",
-      "name": "Trump Media & Technology Group Corp.",
-      "legalName": "Trump Media & Technology Group Corp.",
-      "business": "Services-Computer Programming, Data Processing, Etc.",
-      "sector": "Technology",
-      "preMarketPrice": 3.209,
-      "preMarketChangePct": 5.56,
-      "prevClose": 3.039977264115195,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 17, 2026 6:19 AM ET",
-      "preMarketVolume": 127804.780662,
-      "preMarketDollarVolume": 410125.54114435805,
-      "relVolume": 0.029616078440741673,
-      "avgVolume50": 4315385,
-      "sharesOutstanding": 278428262,
-      "marketCap": 893476292.758,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 42,
-      "float": {
-        "shares": 278428262,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.0004590222980381209,
-      "daysUp": 0,
-      "priorRunPct": -12.293853073463273,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Completed an acquisition or disposal of assets · Changed the rights of shareholders · Change of control of the company · Executive or board change · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
-        "subject": "Completed an acquisition or disposal of assets · Changed the rights of shareholders · Change of control of the company · Executive or board change · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
-        "date": "2026-12-17"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "127,805"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.21"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "278.4M"
         }
       ],
       "passed": 3,
@@ -467,74 +400,6 @@
         }
       ],
       "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "XHLD",
-      "name": "TEN Holdings Inc.",
-      "legalName": "TEN Holdings, Inc.",
-      "business": "Services-Business Services, NEC",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.42,
-      "preMarketChangePct": 22.943722943722936,
-      "prevClose": 1.155,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 17, 2026 6:18 AM ET",
-      "preMarketVolume": 12138.678393,
-      "preMarketDollarVolume": 17236.92331806,
-      "relVolume": 0.0025842359755871686,
-      "avgVolume50": 4697202,
-      "sharesOutstanding": 12066848,
-      "marketCap": 17134924.16,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 253,
-      "float": {
-        "shares": 12066848,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
-      },
-      "floatRotation": 0.0010059527055449775,
-      "daysUp": 5,
-      "priorRunPct": 63.435686995896425,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "22.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "12,139"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.42"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "12.1M"
-        }
-      ],
-      "passed": 1,
       "quality": "low"
     },
     {
