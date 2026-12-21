@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-21T11:40:42.660Z",
+  "generatedAt": "2026-12-21T12:00:38.176Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-18",
-  "universeChecked": 6022,
-  "smallCapsInBand": 2906,
-  "investigated": 103,
-  "liveQuotes": 63,
+  "universeChecked": 6020,
+  "smallCapsInBand": 2905,
+  "investigated": 104,
+  "liveQuotes": 68,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-18T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 178,
+    "edgarFilings": 179,
     "leads": {
       "8-K": 76,
       "PR Newswire": 2,
-      "GlobeNewswire": 5,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 103,
-    "answered": 103,
+    "requested": 104,
+    "answered": 104,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -129,90 +129,22 @@
       "quality": "low"
     },
     {
-      "symbol": "BESS",
-      "name": "Bimergen Energy Corporation",
-      "legalName": "Bimergen Energy Corp",
-      "business": "Electric Services",
-      "sector": "Utilities",
-      "preMarketPrice": 3.1997,
-      "preMarketChangePct": 12.67,
-      "prevClose": 2.839886393893672,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 21, 2026 4:25 AM ET",
-      "preMarketVolume": 50,
-      "preMarketDollarVolume": 159.985,
-      "relVolume": 0.0005930072584088429,
-      "avgVolume50": 84316,
-      "sharesOutstanding": 7397573,
-      "marketCap": 23670014.3281,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 40,
-      "float": {
-        "shares": 7397573,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
-      },
-      "floatRotation": 0.000006758973517395503,
-      "daysUp": 2,
-      "priorRunPct": 3.4146341463414775,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "50"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.20"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "7.4M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
       "symbol": "EUDA",
       "name": "EUDA Health Holdings Limited Class A Ordinary Shares",
       "legalName": "EUDA Health Holdings Ltd",
       "business": "Services-Health Services",
       "sector": "Health Care",
-      "preMarketPrice": 4.34,
-      "preMarketChangePct": 11,
-      "prevClose": 3.9099099099099095,
+      "preMarketPrice": 4.6048,
+      "preMarketChangePct": 17.77,
+      "prevClose": 3.9099940562112594,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 21, 2026 6:39 AM ET",
-      "preMarketVolume": 14497.22096,
-      "preMarketDollarVolume": 62917.9389664,
-      "relVolume": 1.3011327373900556,
+      "lastTradeAt": "Dec 21, 2026 7:00 AM ET",
+      "preMarketVolume": 34771.22096,
+      "preMarketDollarVolume": 160114.518276608,
+      "relVolume": 3.1207342451983484,
       "avgVolume50": 11142,
       "sharesOutstanding": 1890375,
-      "marketCap": 8204227.5,
+      "marketCap": 8704798.8,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 90,
       "float": {
@@ -220,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-12-31"
       },
-      "floatRotation": 0.0076689656602525955,
+      "floatRotation": 0.018393821839582093,
       "daysUp": 1,
       "priorRunPct": -6.666666666666668,
       "extended": false,
@@ -238,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.0%"
+          "detail": "17.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "14,497"
+          "detail": "34,771"
         },
         {
           "name": "News catalyst",
@@ -253,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.34"
+          "detail": "$4.60"
         },
         {
           "name": "Float <10M",
@@ -333,22 +265,90 @@
       "quality": "low"
     },
     {
+      "symbol": "NTHI",
+      "name": "NeOnc Technologies Holdings Inc.",
+      "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.545,
+      "preMarketChangePct": 8.41,
+      "prevClose": 3.2699935430310854,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 21, 2026 7:00 AM ET",
+      "preMarketVolume": 24696.844954,
+      "preMarketDollarVolume": 87550.31536193,
+      "relVolume": 0.13991199121897607,
+      "avgVolume50": 176517,
+      "sharesOutstanding": 28850588,
+      "marketCap": 102275334.46,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 31,
+      "float": {
+        "shares": 28850588,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.000856025705749914,
+      "daysUp": 1,
+      "priorRunPct": 5.190311418685118,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "NeOnc (NTHI) Reports FDA Alignment On NEO212 Trial Design And Accelerated Approval Pathway ",
+        "subject": "FDA / clinical",
+        "date": "2026-12-21"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "24,697"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.54"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "28.9M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "VBIO",
       "name": "Valion Bio Inc.",
       "legalName": "Valion Bio, Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 1.8056,
-      "preMarketChangePct": 7.48,
-      "prevClose": 1.6799404540379608,
+      "preMarketPrice": 1.8055,
+      "preMarketChangePct": 7.47,
+      "prevClose": 1.6800037219689217,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 21, 2026 6:18 AM ET",
-      "preMarketVolume": 7652.471538,
-      "preMarketDollarVolume": 13817.3026090128,
-      "relVolume": 0.000684905051624267,
+      "lastTradeAt": "Dec 21, 2026 7:00 AM ET",
+      "preMarketVolume": 8206.471538,
+      "preMarketDollarVolume": 14816.784361859001,
+      "relVolume": 0.0007344886922449038,
       "avgVolume50": 11173040,
       "sharesOutstanding": 2294399,
-      "marketCap": 4142766.8344,
+      "marketCap": 4142537.3945000004,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 35,
       "float": {
@@ -356,7 +356,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-19"
       },
-      "floatRotation": 0.0033352836790811013,
+      "floatRotation": 0.0035767412459646293,
       "daysUp": 1,
       "priorRunPct": 47.553078121157476,
       "extended": false,
@@ -379,7 +379,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "7,652"
+          "detail": "8,206"
         },
         {
           "name": "News catalyst",
@@ -401,32 +401,32 @@
       "quality": "low"
     },
     {
-      "symbol": "BGDE",
-      "name": "Big Digital Energy Inc.",
-      "legalName": "Big Digital Energy, Inc.",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 2.99,
-      "preMarketChangePct": 6.41,
-      "prevClose": 2.8098862888826237,
+      "symbol": "ARAI",
+      "name": "Arrive AI Inc.",
+      "legalName": "Arrive AI Inc.",
+      "business": "Services-To Dwellings & Other Buildings",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.15,
+      "preMarketChangePct": 5.91,
+      "prevClose": 2.030025493343405,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 21, 2026 5:49 AM ET",
-      "preMarketVolume": 1466,
-      "preMarketDollarVolume": 4383.34,
-      "relVolume": 0.02000600453069134,
-      "avgVolume50": 73278,
-      "sharesOutstanding": 6419242,
-      "marketCap": 19193533.580000002,
+      "lastTradeAt": "Dec 21, 2026 6:51 AM ET",
+      "preMarketVolume": 2699.523632,
+      "preMarketDollarVolume": 5803.9758088,
+      "relVolume": 0.005740076700957273,
+      "avgVolume50": 470294,
+      "sharesOutstanding": 1432782,
+      "marketCap": 3080481.3,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 33,
+      "bestPriorSpikePct": 86,
       "float": {
-        "shares": 6419242,
+        "shares": 1432782,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
+        "asOf": "2026-11-12"
       },
-      "floatRotation": 0.00022837587366234208,
+      "floatRotation": 0.0018841133068394215,
       "daysUp": 2,
-      "priorRunPct": 3.4210526315789567,
+      "priorRunPct": 4.316546762589932,
       "extended": true,
       "catalyst": {
         "found": false,
@@ -442,12 +442,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.4%"
+          "detail": "5.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,466"
+          "detail": "2,700"
         },
         {
           "name": "News catalyst",
@@ -457,12 +457,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.99"
+          "detail": "$2.15"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "6.4M"
+          "detail": "1.4M"
         }
       ],
       "passed": 2,
@@ -673,71 +673,71 @@
       "quality": "low"
     },
     {
-      "symbol": "ELDN",
-      "name": "Eledon Pharmaceuticals Inc.",
-      "legalName": "Eledon Pharmaceuticals, Inc.",
-      "business": "Pharmaceutical Preparations",
+      "symbol": "TVGN",
+      "name": "Tevogen Inc.",
+      "legalName": "Tevogen Inc.",
+      "business": "Biological Products, (No Diagnostic Substances)",
       "sector": "Health Care",
-      "preMarketPrice": 1.4809,
-      "preMarketChangePct": 5.03,
-      "prevClose": 1.4099781014948112,
+      "preMarketPrice": 1.9566,
+      "preMarketChangePct": 6.34,
+      "prevClose": 1.8399473387248448,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 21, 2026 4:00 AM ET",
-      "preMarketVolume": 5465.378148,
-      "preMarketDollarVolume": 8093.6784993732,
-      "relVolume": 0.0052270807630914245,
-      "avgVolume50": 1045589,
-      "sharesOutstanding": 84459713,
-      "marketCap": 125076388.9817,
+      "lastTradeAt": "Dec 21, 2026 7:00 AM ET",
+      "preMarketVolume": 2017,
+      "preMarketDollarVolume": 3946.4622,
+      "relVolume": 0.17479850940289454,
+      "avgVolume50": 11539,
+      "sharesOutstanding": 68678743,
+      "marketCap": 134376828.5538,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 21,
+      "bestPriorSpikePct": 39,
       "float": {
-        "shares": 84459713,
+        "shares": 68678743,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
+        "asOf": "2026-11-16"
       },
-      "floatRotation": 0.00006470988301842797,
-      "daysUp": 1,
-      "priorRunPct": -1.7751479289940846,
+      "floatRotation": 0.00002936862137968949,
+      "daysUp": 0,
+      "priorRunPct": -71.3265306122449,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Eledon (ELDN) Prices $110 Mln Offering; Breakthrough T1D Commits $20 Mln For Tegoprubart Trial ",
-        "subject": "FDA / clinical",
-        "date": "2026-12-20"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.0%"
+          "detail": "6.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,465"
+          "detail": "2,017"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.48"
+          "detail": "$1.96"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "84.5M"
+          "detail": "68.7M"
         }
       ],
-      "passed": 1,
+      "passed": 0,
       "quality": "low"
     }
   ]
