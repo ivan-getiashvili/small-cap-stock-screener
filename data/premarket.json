@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T13:40:39.137Z",
+  "generatedAt": "2026-12-22T14:00:54.080Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-21",
   "universeChecked": 6069,
   "smallCapsInBand": 2922,
-  "investigated": 105,
-  "liveQuotes": 79,
+  "investigated": 110,
+  "liveQuotes": 83,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-21T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 162,
+    "edgarFilings": 167,
     "leads": {
-      "8-K": 78,
+      "8-K": 81,
       "PR Newswire": 0,
-      "GlobeNewswire": 5,
+      "GlobeNewswire": 9,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 105,
-    "answered": 105,
+    "requested": 110,
+    "answered": 110,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,7 +57,76 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
+  "shortlist": [
+    {
+      "symbol": "PMAX",
+      "name": "Powell Max Limited Class A Ordinary Shares",
+      "legalName": "Powell Max Ltd",
+      "business": "Services-Miscellaneous Business Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.0583,
+      "preMarketChangePct": 87.11818181818181,
+      "prevClose": 1.1,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 22, 2026 9:00 AM ET",
+      "preMarketVolume": 14936222,
+      "preMarketDollarVolume": 30743225.7426,
+      "relVolume": 31.54675655753459,
+      "avgVolume50": 473463,
+      "sharesOutstanding": 1095740.909090909,
+      "marketCap": 2255363.5131818177,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 95,
+      "float": {
+        "shares": 1095740.909090909,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-22"
+      },
+      "floatRotation": 13.631162144335715,
+      "daysUp": 0,
+      "priorRunPct": 43.22916666666667,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Remington: From an American Icon to an American Opportunity",
+        "subject": null,
+        "date": "2026-12-22"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "87.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "14,936,222"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.06"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.1M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
   "watchlist": [
     {
       "symbol": "SIF",
@@ -65,17 +134,17 @@
       "legalName": "SIFCO INDUSTRIES INC",
       "business": "Aircraft Engines & Engine Parts",
       "sector": "Industrials",
-      "preMarketPrice": 31.81,
-      "preMarketChangePct": 46.7928011075219,
+      "preMarketPrice": 31.7901,
+      "preMarketChangePct": 46.70096908167973,
       "prevClose": 21.67,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:40 AM ET",
-      "preMarketVolume": 280107.184314,
-      "preMarketDollarVolume": 8910209.53302834,
-      "relVolume": 2.0101126259535413,
+      "lastTradeAt": "Dec 22, 2026 9:00 AM ET",
+      "preMarketVolume": 304012.713082,
+      "preMarketDollarVolume": 9664594.550148087,
+      "relVolume": 2.1816641173025997,
       "avgVolume50": 139349,
       "sharesOutstanding": 6252128,
-      "marketCap": 198880191.67999998,
+      "marketCap": 198755774.3328,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 36,
       "float": {
@@ -83,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-01"
       },
-      "floatRotation": 0.044801895340914326,
+      "floatRotation": 0.0486254780903398,
       "daysUp": 0,
       "priorRunPct": 16.505376344086024,
       "extended": false,
@@ -101,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "46.8%"
+          "detail": "46.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "280,107"
+          "detail": "304,013"
         },
         {
           "name": "News catalyst",
@@ -116,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$31.81"
+          "detail": "$31.79"
         },
         {
           "name": "Float <10M",
@@ -133,17 +202,17 @@
       "legalName": "WIDEPOINT CORP",
       "business": "Services-Computer Integrated Systems Design",
       "sector": "Technology",
-      "preMarketPrice": 12.5359,
-      "preMarketChangePct": 43.26742857142857,
+      "preMarketPrice": 11.32,
+      "preMarketChangePct": 29.371428571428577,
       "prevClose": 8.75,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:40 AM ET",
-      "preMarketVolume": 2414770.358038,
-      "preMarketDollarVolume": 30271319.731328562,
-      "relVolume": 15.819103682552784,
+      "lastTradeAt": "Dec 22, 2026 9:00 AM ET",
+      "preMarketVolume": 3271889.158716,
+      "preMarketDollarVolume": 37037785.27666512,
+      "relVolume": 21.43406873753513,
       "avgVolume50": 152649,
       "sharesOutstanding": 10017612,
-      "marketCap": 125579782.2708,
+      "marketCap": 113399367.84,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 29,
       "float": {
@@ -151,7 +220,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.24105249415110105,
+      "floatRotation": 0.32661368385160056,
       "daysUp": 0,
       "priorRunPct": 7.626076260762598,
       "extended": false,
@@ -169,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "43.3%"
+          "detail": "29.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,414,770"
+          "detail": "3,271,889"
         },
         {
           "name": "News catalyst",
@@ -184,7 +253,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$12.54"
+          "detail": "$11.32"
         },
         {
           "name": "Float <10M",
@@ -266,71 +335,142 @@
       "quality": "low"
     },
     {
-      "symbol": "XRX",
-      "name": "Xerox Holdings Corporation",
-      "legalName": "Xerox Holdings Corp",
-      "business": "Computer Peripheral Equipment, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 1.23,
-      "preMarketChangePct": 14.953271028037374,
-      "prevClose": 1.07,
+      "symbol": "CLNN",
+      "name": "Clene Inc.",
+      "legalName": "Clene Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 5.4,
+      "preMarketChangePct": 7.1428571428571495,
+      "prevClose": 5.04,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:40 AM ET",
-      "preMarketVolume": 4581164.039778,
-      "preMarketDollarVolume": 5634831.76892694,
-      "relVolume": 1.487670101654791,
-      "avgVolume50": 3079422,
-      "sharesOutstanding": 133208753,
-      "marketCap": 163846766.19,
+      "lastTradeAt": "Dec 22, 2026 9:00 AM ET",
+      "preMarketVolume": 94774.967985,
+      "preMarketDollarVolume": 511784.827119,
+      "relVolume": 1.1507682069137182,
+      "avgVolume50": 82358,
+      "sharesOutstanding": 14400175,
+      "marketCap": 77760945,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 43,
+      "bestPriorSpikePct": 32,
       "float": {
-        "shares": 133208753,
+        "shares": 14400175,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
+        "asOf": "2026-11-02"
       },
-      "floatRotation": 0.034390863487611806,
-      "daysUp": 3,
-      "priorRunPct": 72.24726336123634,
-      "extended": true,
+      "floatRotation": 0.006581515015268912,
+      "daysUp": 1,
+      "priorRunPct": 42.3728813559322,
+      "extended": false,
       "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
+        "found": true,
+        "kind": "news",
+        "headline": "Clene Announces Pricing of Underwritten Offering and Concurrent Registered Direct Offering of Common Stock for Aggregate Gross Proceeds of Approximately $22 Million",
+        "subject": "Share offering (dilution)",
+        "date": "2026-12-22"
       },
       "leads": [
+        "GlobeNewswire",
+        "GlobeNewswire",
+        "8-K",
         "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "15.0%"
+          "ok": false,
+          "detail": "7.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "4,581,164"
+          "detail": "94,775"
         },
         {
           "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
+          "ok": true,
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.23"
+          "ok": true,
+          "detail": "$5.40"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "133.2M"
+          "detail": "14.4M"
         }
       ],
-      "passed": 2,
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "ZONE",
+      "name": "Zone Frontier Inc. Class B",
+      "legalName": "Zone Frontier Inc.",
+      "business": "Specialty Cleaning, Polishing and Sanitation Preparations",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 3.022,
+      "preMarketChangePct": 5.296167247386749,
+      "prevClose": 2.87,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 22, 2026 8:52 AM ET",
+      "preMarketVolume": 5186,
+      "preMarketDollarVolume": 15672.091999999999,
+      "relVolume": 0.0007204530880291982,
+      "avgVolume50": 7198248,
+      "sharesOutstanding": 8498283,
+      "marketCap": 25681811.226,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 26,
+      "float": {
+        "shares": 8498283,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-17"
+      },
+      "floatRotation": 0.0006102409157237997,
+      "daysUp": 4,
+      "priorRunPct": 19.087136929460577,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Zone Frontier Strengthens Board of Directors as It Accelerates AI Data Center Buildout",
+        "subject": "Hot-sector announcement",
+        "date": "2026-12-22"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "5,186"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.02"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "8.5M"
+        }
+      ],
+      "passed": 3,
       "quality": "low"
     },
     {
@@ -343,10 +483,10 @@
       "preMarketChangePct": 8.856088560885594,
       "prevClose": 16.26,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:36 AM ET",
-      "preMarketVolume": 11108,
-      "preMarketDollarVolume": 196611.6,
-      "relVolume": 0.07705755036350519,
+      "lastTradeAt": "Dec 22, 2026 8:55 AM ET",
+      "preMarketVolume": 11120,
+      "preMarketDollarVolume": 196824,
+      "relVolume": 0.07714079582662745,
       "avgVolume50": 144152,
       "sharesOutstanding": 14678208,
       "marketCap": 259804281.6,
@@ -357,7 +497,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.0007567681286434966,
+      "floatRotation": 0.0007575856671332087,
       "daysUp": 1,
       "priorRunPct": -5.684454756380493,
       "extended": false,
@@ -380,7 +520,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "11,108"
+          "detail": "11,120"
         },
         {
           "name": "News catalyst",
@@ -402,90 +542,22 @@
       "quality": "low"
     },
     {
-      "symbol": "XBP",
-      "name": "XBP Global Holdings Inc.",
-      "legalName": "XBP Global Holdings, Inc.",
-      "business": "Services-Business Services, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 2.7693,
-      "preMarketChangePct": 6.922779922779923,
-      "prevClose": 2.59,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:27 AM ET",
-      "preMarketVolume": 1125,
-      "preMarketDollarVolume": 3115.4624999999996,
-      "relVolume": 0.04935076329180558,
-      "avgVolume50": 22796,
-      "sharesOutstanding": 14215851,
-      "marketCap": 39367956.1743,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 27,
-      "float": {
-        "shares": 14215851,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
-      },
-      "floatRotation": 0.00007913701402751056,
-      "daysUp": 0,
-      "priorRunPct": 4.435483870967737,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "XBP Global Holdings, Inc. Announces Departure of James G. Reynolds from Board of Directors",
-        "subject": null,
-        "date": "2026-12-21"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,125"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.77"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises Inc. Class A",
       "legalName": "Eos Energy Enterprises, Inc.",
       "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
       "sector": "Miscellaneous",
-      "preMarketPrice": 1.4724,
-      "preMarketChangePct": 5.928057553956837,
+      "preMarketPrice": 1.5103,
+      "preMarketChangePct": 8.654676258992811,
       "prevClose": 1.39,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:40 AM ET",
-      "preMarketVolume": 1504297.990006,
-      "preMarketDollarVolume": 2214928.3604848343,
-      "relVolume": 0.05555814664770234,
+      "lastTradeAt": "Dec 22, 2026 9:00 AM ET",
+      "preMarketVolume": 2870354.357061,
+      "preMarketDollarVolume": 4335096.185469229,
+      "relVolume": 0.10601062379923165,
       "avgVolume50": 27076101,
       "sharesOutstanding": 366363999,
-      "marketCap": 539434352.1276,
+      "marketCap": 553319547.6897,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 30,
       "float": {
@@ -493,7 +565,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-03"
       },
-      "floatRotation": 0.004106020226092138,
+      "floatRotation": 0.007834706370974514,
       "daysUp": 0,
       "priorRunPct": 19.31330472103003,
       "extended": false,
@@ -511,12 +583,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.9%"
+          "detail": "8.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,504,298"
+          "detail": "2,870,354"
         },
         {
           "name": "News catalyst",
@@ -526,7 +598,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.47"
+          "detail": "$1.51"
         },
         {
           "name": "Float <10M",
@@ -538,124 +610,53 @@
       "quality": "low"
     },
     {
-      "symbol": "CLNN",
-      "name": "Clene Inc.",
-      "legalName": "Clene Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 5.3013,
-      "preMarketChangePct": 5.1845238095238155,
-      "prevClose": 5.04,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:40 AM ET",
-      "preMarketVolume": 8568.852294,
-      "preMarketDollarVolume": 45426.0566661822,
-      "relVolume": 0.10404395801257924,
-      "avgVolume50": 82358,
-      "sharesOutstanding": 14400175,
-      "marketCap": 76339647.7275,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 32,
-      "float": {
-        "shares": 14400175,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-02"
-      },
-      "floatRotation": 0.0005950519555491513,
-      "daysUp": 1,
-      "priorRunPct": 42.3728813559322,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "FDA Accepts Clene’s New Drug Application for CNM-Au8 in ALS and Grants Priority Review",
-        "subject": "FDA / clinical",
-        "date": "2026-12-22"
-      },
-      "leads": [
-        "GlobeNewswire",
-        "8-K",
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "8,569"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$5.30"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.4M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "PHUN",
-      "name": "Phunware Inc.",
-      "legalName": "Phunware, Inc.",
-      "business": "Services-Computer Processing & Data Preparation",
+      "symbol": "XBP",
+      "name": "XBP Global Holdings Inc.",
+      "legalName": "XBP Global Holdings, Inc.",
+      "business": "Services-Business Services, NEC",
       "sector": "Technology",
-      "preMarketPrice": 1.6,
-      "preMarketChangePct": 5.263157894736847,
-      "prevClose": 1.52,
+      "preMarketPrice": 2.75,
+      "preMarketChangePct": 6.177606177606183,
+      "prevClose": 2.59,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 7:58 AM ET",
-      "preMarketVolume": 7712,
-      "preMarketDollarVolume": 12339.2,
-      "relVolume": 0.08266872480919303,
-      "avgVolume50": 93288,
-      "sharesOutstanding": 20676345,
-      "marketCap": 33082152,
+      "lastTradeAt": "Dec 22, 2026 8:44 AM ET",
+      "preMarketVolume": 1135,
+      "preMarketDollarVolume": 3121.25,
+      "relVolume": 0.0497894367432883,
+      "avgVolume50": 22796,
+      "sharesOutstanding": 14215851,
+      "marketCap": 39093590.25,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 12,
+      "bestPriorSpikePct": 27,
       "float": {
-        "shares": 20676345,
+        "shares": 14215851,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
+        "asOf": "2026-11-16"
       },
-      "floatRotation": 0.0003729866182828735,
+      "floatRotation": 0.00007984045415219954,
       "daysUp": 0,
-      "priorRunPct": 10.144927536231894,
+      "priorRunPct": 4.435483870967737,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "Phunware Announces Final Results of 2026 Annual Meeting of Stockholders",
-        "subject": "Earnings or guidance",
-        "date": "2026-12-22"
+        "headline": "XBP Global Holdings, Inc. Announces Departure of James G. Reynolds from Board of Directors",
+        "subject": null,
+        "date": "2026-12-21"
       },
       "leads": [
-        "8-K",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.3%"
+          "detail": "6.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "7,712"
+          "detail": "1,135"
         },
         {
           "name": "News catalyst",
@@ -664,45 +665,45 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.60"
+          "ok": true,
+          "detail": "$2.75"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "20.7M"
+          "detail": "14.2M"
         }
       ],
-      "passed": 1,
+      "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "MEGL",
-      "name": "Magic Empire Global Limited Class A Ordinary Shares",
-      "legalName": "Magic Empire Global Ltd",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 16.77,
-      "preMarketChangePct": 5.009392611145891,
-      "prevClose": 15.97,
+      "symbol": "XRX",
+      "name": "Xerox Holdings Corporation",
+      "legalName": "Xerox Holdings Corp",
+      "business": "Computer Peripheral Equipment, NEC",
+      "sector": "Technology",
+      "preMarketPrice": 1.1587,
+      "preMarketChangePct": 8.289719626168225,
+      "prevClose": 1.07,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 7:59 AM ET",
-      "preMarketVolume": 229,
-      "preMarketDollarVolume": 3840.33,
-      "relVolume": 0.016517599538372764,
-      "avgVolume50": 13864,
-      "sharesOutstanding": 20256099,
-      "marketCap": 339694780.23,
+      "lastTradeAt": "Dec 22, 2026 9:01 AM ET",
+      "preMarketVolume": 5585955.63466,
+      "preMarketDollarVolume": 6472446.793880543,
+      "relVolume": 1.813962371724304,
+      "avgVolume50": 3079422,
+      "sharesOutstanding": 133208753,
+      "marketCap": 154348982.1011,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 17,
+      "bestPriorSpikePct": 43,
       "float": {
-        "shares": 20256099,
+        "shares": 133208753,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2024-12-31"
+        "asOf": "2026-10-30"
       },
-      "floatRotation": 0.000011305237005407605,
-      "daysUp": 1,
-      "priorRunPct": 11226.241134751774,
+      "floatRotation": 0.041933848255902524,
+      "daysUp": 3,
+      "priorRunPct": 72.24726336123634,
       "extended": true,
       "catalyst": {
         "found": false,
@@ -718,12 +719,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.0%"
+          "detail": "8.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "229"
+          "ok": true,
+          "detail": "5,585,956"
         },
         {
           "name": "News catalyst",
@@ -732,13 +733,13 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$16.77"
+          "ok": false,
+          "detail": "$1.16"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "20.3M"
+          "detail": "133.2M"
         }
       ],
       "passed": 1,
