@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T12:20:39.555Z",
+  "generatedAt": "2026-12-22T12:40:40.888Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-21",
   "universeChecked": 6069,
   "smallCapsInBand": 2922,
   "investigated": 96,
-  "liveQuotes": 65,
+  "liveQuotes": 68,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-21T20:30:00.000Z",
@@ -14,7 +14,7 @@
     "leads": {
       "8-K": 66,
       "PR Newswire": 2,
-      "GlobeNewswire": 5,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -129,142 +129,6 @@
       "quality": "low"
     },
     {
-      "symbol": "PBM",
-      "name": "Psyence Biomedical Ltd. Common Shares",
-      "legalName": "PSYENCE BIOMEDICAL LTD.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.0556,
-      "preMarketChangePct": 7.6230366492146695,
-      "prevClose": 1.91,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 7:20 AM ET",
-      "preMarketVolume": 1883,
-      "preMarketDollarVolume": 3870.6948,
-      "relVolume": 0.021463336790872097,
-      "avgVolume50": 87731,
-      "sharesOutstanding": 2293277,
-      "marketCap": 4714060.2012,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 104,
-      "float": {
-        "shares": 2293277,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-03-31"
-      },
-      "floatRotation": 0.0008210957507531799,
-      "daysUp": 0,
-      "priorRunPct": 45.43516332901851,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Pacific Booker Minerals Inc. Announces Name Change to Libra Copper Corporation Effective December 23, 2026",
-        "subject": null,
-        "date": "2026-12-21"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,883"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.06"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "2.3M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "GLSI",
-      "name": "Greenwich LifeSciences Inc.",
-      "legalName": "Greenwich LifeSciences, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 17.4,
-      "preMarketChangePct": 7.011070110701088,
-      "prevClose": 16.26,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 7:00 AM ET",
-      "preMarketVolume": 1816,
-      "preMarketDollarVolume": 31598.399999999998,
-      "relVolume": 0.012597813419168656,
-      "avgVolume50": 144152,
-      "sharesOutstanding": 14678208,
-      "marketCap": 255400819.2,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
-      "float": {
-        "shares": 14678208,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.00012372082477643046,
-      "daysUp": 1,
-      "priorRunPct": -5.684454756380493,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-22"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.0%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,816"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$17.40"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.7M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
       "symbol": "XBP",
       "name": "XBP Global Holdings Inc.",
       "legalName": "XBP Global Holdings, Inc.",
@@ -333,38 +197,38 @@
       "quality": "low"
     },
     {
-      "symbol": "SPAI",
-      "name": "Safe Pro Group Inc.",
-      "legalName": "Safe Pro Group Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.55,
-      "preMarketChangePct": 5.154639175257732,
-      "prevClose": 2.425,
+      "symbol": "GLSI",
+      "name": "Greenwich LifeSciences Inc.",
+      "legalName": "Greenwich LifeSciences, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 17.22,
+      "preMarketChangePct": 5.904059040590388,
+      "prevClose": 16.26,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 5:05 AM ET",
-      "preMarketVolume": 12,
-      "preMarketDollarVolume": 30.599999999999998,
-      "relVolume": 0.00004461447516646776,
-      "avgVolume50": 268971,
-      "sharesOutstanding": 20342862,
-      "marketCap": 51874298.099999994,
+      "lastTradeAt": "Dec 22, 2026 7:37 AM ET",
+      "preMarketVolume": 2978,
+      "preMarketDollarVolume": 51281.159999999996,
+      "relVolume": 0.02065874909817415,
+      "avgVolume50": 144152,
+      "sharesOutstanding": 14678208,
+      "marketCap": 252758741.76,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 38,
+      "bestPriorSpikePct": 22,
       "float": {
-        "shares": 20342862,
+        "shares": 14678208,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-13"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 5.898874996055128e-7,
-      "daysUp": 4,
-      "priorRunPct": 5.895196506550209,
-      "extended": true,
+      "floatRotation": 0.00020288580186355175,
+      "daysUp": 1,
+      "priorRunPct": -5.684454756380493,
+      "extended": false,
       "catalyst": {
         "found": true,
         "kind": "8-K",
-        "headline": "Shareholder vote results",
-        "subject": "Shareholder vote results",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Other material event (often FDA, clinical or contract news)",
         "date": "2026-12-22"
       },
       "leads": [
@@ -374,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.2%"
+          "detail": "5.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "12"
+          "detail": "2,978"
         },
         {
           "name": "News catalyst",
@@ -389,12 +253,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.55"
+          "detail": "$17.22"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "20.3M"
+          "detail": "14.7M"
         }
       ],
       "passed": 2,
