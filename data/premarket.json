@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T11:00:38.403Z",
+  "generatedAt": "2026-12-22T11:20:37.572Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-21",
-  "universeChecked": 6020,
-  "smallCapsInBand": 2920,
-  "investigated": 86,
-  "liveQuotes": 47,
+  "universeChecked": 6073,
+  "smallCapsInBand": 2923,
+  "investigated": 92,
+  "liveQuotes": 54,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-21T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 118,
+    "edgarFilings": 135,
     "leads": {
-      "8-K": 59,
+      "8-K": 63,
       "PR Newswire": 1,
-      "GlobeNewswire": 2,
+      "GlobeNewswire": 4,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 86,
-    "answered": 86,
+    "requested": 92,
+    "answered": 92,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -61,32 +61,100 @@
   "watchlist": [],
   "alsoRan": [
     {
-      "symbol": "JLHL",
-      "name": "Julong Holding Limited Class A Ordinary Shares",
-      "legalName": "Julong Holding Ltd",
-      "business": "Services-Engineering Services",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 13.96,
-      "preMarketChangePct": 7.055214723926394,
-      "prevClose": 13.04,
+      "symbol": "SPAI",
+      "name": "Safe Pro Group Inc.",
+      "legalName": "Safe Pro Group Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 2.55,
+      "preMarketChangePct": 5.154639175257732,
+      "prevClose": 2.425,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 5:56 AM ET",
-      "preMarketVolume": 1828,
-      "preMarketDollarVolume": 25518.88,
-      "relVolume": 0.0005043295644722445,
-      "avgVolume50": 3624614,
-      "sharesOutstanding": 21448632,
-      "marketCap": 299422902.72,
+      "lastTradeAt": "Dec 22, 2026 5:05 AM ET",
+      "preMarketVolume": 12,
+      "preMarketDollarVolume": 30.599999999999998,
+      "relVolume": 0.00004461447516646776,
+      "avgVolume50": 268971,
+      "sharesOutstanding": 20342862,
+      "marketCap": 51874298.099999994,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 73,
+      "bestPriorSpikePct": 38,
       "float": {
-        "shares": 21448632,
+        "shares": 20342862,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-09-30"
+        "asOf": "2026-11-13"
       },
-      "floatRotation": 0.00008522688067005858,
-      "daysUp": 0,
-      "priorRunPct": 34.85005170630816,
+      "floatRotation": 5.898874996055128e-7,
+      "daysUp": 4,
+      "priorRunPct": 5.895196506550209,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Shareholder vote results",
+        "subject": "Shareholder vote results",
+        "date": "2026-12-22"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "12"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.55"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "20.3M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "BUUU",
+      "name": "BUUU Group Limited Class A Ordinary Share",
+      "legalName": "BUUU Group Ltd",
+      "business": "Services-Amusement & Recreation Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 3.6032,
+      "preMarketChangePct": 5.049562682215744,
+      "prevClose": 3.43,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 22, 2026 6:20 AM ET",
+      "preMarketVolume": 465,
+      "preMarketDollarVolume": 1675.488,
+      "relVolume": 0.0060992405461771535,
+      "avgVolume50": 76239,
+      "sharesOutstanding": 198780000,
+      "marketCap": 716244096,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 25,
+      "float": {
+        "shares": 198780000,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-22"
+      },
+      "floatRotation": 0.0000023392695442197405,
+      "daysUp": 1,
+      "priorRunPct": -6.9199457259158725,
       "extended": false,
       "catalyst": {
         "found": false,
@@ -102,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.1%"
+          "detail": "5.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,828"
+          "detail": "465"
         },
         {
           "name": "News catalyst",
@@ -117,12 +185,12 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$13.96"
+          "detail": "$3.60"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "21.4M"
+          "detail": "198.8M"
         }
       ],
       "passed": 1,
