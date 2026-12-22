@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T11:40:38.092Z",
+  "generatedAt": "2026-12-22T12:00:39.170Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-21",
-  "universeChecked": 6073,
-  "smallCapsInBand": 2923,
-  "investigated": 90,
-  "liveQuotes": 55,
+  "universeChecked": 6070,
+  "smallCapsInBand": 2922,
+  "investigated": 91,
+  "liveQuotes": 56,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-21T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 136,
+    "edgarFilings": 139,
     "leads": {
-      "8-K": 63,
-      "PR Newswire": 0,
-      "GlobeNewswire": 3,
+      "8-K": 64,
+      "PR Newswire": 2,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 90,
-    "answered": 90,
+    "requested": 91,
+    "answered": 91,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -60,6 +60,74 @@
   "shortlist": [],
   "watchlist": [],
   "alsoRan": [
+    {
+      "symbol": "GLSI",
+      "name": "Greenwich LifeSciences Inc.",
+      "legalName": "Greenwich LifeSciences, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 17.4,
+      "preMarketChangePct": 7.011070110701088,
+      "prevClose": 16.26,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 22, 2026 7:00 AM ET",
+      "preMarketVolume": 1816,
+      "preMarketDollarVolume": 31598.399999999998,
+      "relVolume": 0.012597813419168656,
+      "avgVolume50": 144152,
+      "sharesOutstanding": 14678208,
+      "marketCap": 255400819.2,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 22,
+      "float": {
+        "shares": 14678208,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-06"
+      },
+      "floatRotation": 0.00012372082477643046,
+      "daysUp": 1,
+      "priorRunPct": -5.684454756380493,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Greenwich LifeSciences Announces $1.0 Million Private Placement with Lock Up",
+        "subject": null,
+        "date": "2026-12-22"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,816"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$17.40"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "14.7M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
     {
       "symbol": "SPAI",
       "name": "Safe Pro Group Inc.",
@@ -126,6 +194,75 @@
         }
       ],
       "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "PHUN",
+      "name": "Phunware Inc.",
+      "legalName": "Phunware, Inc.",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 1.61,
+      "preMarketChangePct": 5.921052631578952,
+      "prevClose": 1.52,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 22, 2026 6:47 AM ET",
+      "preMarketVolume": 4661,
+      "preMarketDollarVolume": 7504.21,
+      "relVolume": 0.04996355372609553,
+      "avgVolume50": 93288,
+      "sharesOutstanding": 20676345,
+      "marketCap": 33288915.450000003,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 12,
+      "float": {
+        "shares": 20676345,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.00022542668929155516,
+      "daysUp": 0,
+      "priorRunPct": 10.144927536231894,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Phunware, Inc. Appoints Aaron Burcell as Chief Operating Officer Effective December 16, 2026",
+        "subject": null,
+        "date": "2026-12-21"
+      },
+      "leads": [
+        "8-K",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "4,661"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.61"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "20.7M"
+        }
+      ],
+      "passed": 1,
       "quality": "low"
     },
     {
