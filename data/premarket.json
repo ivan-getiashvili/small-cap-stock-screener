@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T14:20:41.054Z",
-  "marketStatus": "Market Open",
-  "prevSession": "2026-12-21",
-  "universeChecked": 6069,
-  "smallCapsInBand": 2922,
-  "investigated": 112,
-  "liveQuotes": 87,
+  "generatedAt": "2026-12-23T11:00:50.369Z",
+  "marketStatus": "Pre Market",
+  "prevSession": "2026-12-22",
+  "universeChecked": 5976,
+  "smallCapsInBand": 2902,
+  "investigated": 68,
+  "liveQuotes": 38,
   "feedIsLive": true,
   "discovery": {
-    "since": "2026-12-21T20:30:00.000Z",
+    "since": "2026-12-22T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 174,
+    "edgarFilings": 129,
     "leads": {
-      "8-K": 82,
+      "8-K": 42,
       "PR Newswire": 2,
-      "GlobeNewswire": 7,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,10 +42,10 @@
     ]
   },
   "fetch": {
-    "requested": 112,
-    "answered": 112,
-    "failed": 0,
-    "answerRatePct": 100,
+    "requested": 68,
+    "answered": 66,
+    "failed": 2,
+    "answerRatePct": 97.05882352941177,
     "reliable": true
   },
   "gate": {
@@ -57,108 +57,39 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
-  "watchlist": [
+  "shortlist": [
     {
-      "symbol": "SIF",
-      "name": "SIFCO Industries Inc.",
-      "legalName": "SIFCO INDUSTRIES INC",
-      "business": "Aircraft Engines & Engine Parts",
-      "sector": "Industrials",
-      "preMarketPrice": 31.84,
-      "preMarketChangePct": 46.93124134748499,
-      "prevClose": 21.67,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:20 AM ET",
-      "preMarketVolume": 342701.612438,
-      "preMarketDollarVolume": 10911619.340025919,
-      "relVolume": 2.4593044258516388,
-      "avgVolume50": 139349,
-      "sharesOutstanding": 6252128,
-      "marketCap": 199067755.52,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 36,
-      "float": {
-        "shares": 6252128,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-01"
-      },
-      "floatRotation": 0.05481359505723491,
-      "daysUp": 0,
-      "priorRunPct": 16.505376344086024,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "SIFCO Industries, Inc. Enters Into Merger Agreement to Be Acquired by Affiliates of Arcline Investment Management for $32.34 Per Share in Cash",
-        "subject": "Merger or acquisition",
-        "date": "2026-12-22"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "46.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "342,702"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$31.84"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "6.3M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
-      "symbol": "WYY",
-      "name": "WidePoint Corporation",
-      "legalName": "WIDEPOINT CORP",
-      "business": "Services-Computer Integrated Systems Design",
+      "symbol": "HTCR",
+      "name": "Heartcore Enterprises Inc.",
+      "legalName": "HeartCore Enterprises, Inc.",
+      "business": "Services-Computer Processing & Data Preparation",
       "sector": "Technology",
-      "preMarketPrice": 12.21,
-      "preMarketChangePct": 39.54285714285715,
-      "prevClose": 8.75,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:20 AM ET",
-      "preMarketVolume": 3784060.830409,
-      "preMarketDollarVolume": 46203382.739293896,
-      "relVolume": 24.789293283342833,
-      "avgVolume50": 152649,
-      "sharesOutstanding": 10017612,
-      "marketCap": 122315042.52000001,
+      "preMarketPrice": 2.2387,
+      "preMarketChangePct": 103.52,
+      "prevClose": 1.0999901729559751,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 6:00 AM ET",
+      "preMarketVolume": 7130468.895659,
+      "preMarketDollarVolume": 15962980.716711804,
+      "relVolume": 259.19552510574334,
+      "avgVolume50": 27510,
+      "sharesOutstanding": 1553308,
+      "marketCap": 3477390.6196000003,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 29,
+      "bestPriorSpikePct": 18,
       "float": {
-        "shares": 10017612,
+        "shares": 1553308,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
+        "asOf": "2026-11-16"
       },
-      "floatRotation": 0.37774080593348996,
-      "daysUp": 0,
-      "priorRunPct": 7.626076260762598,
-      "extended": false,
+      "floatRotation": 4.59050548613604,
+      "daysUp": 2,
+      "priorRunPct": 10.377358490566026,
+      "extended": true,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "WidePoint Corporation Announces Award of DHS CWMS 3.0 Contract",
+        "headline": "HeartCore Enterprises, Inc. Enters into a Distribution Agreement with Cipher Core",
         "subject": "Contract or partnership",
         "date": "2026-12-22"
       },
@@ -169,12 +100,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "39.5%"
+          "detail": "103.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,784,061"
+          "detail": "7,130,469"
         },
         {
           "name": "News catalyst",
@@ -184,121 +115,54 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$12.21"
+          "detail": "$2.24"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "10.0M"
+          "ok": true,
+          "detail": "1.6M"
         }
       ],
-      "passed": 4,
-      "quality": "medium"
+      "passed": 5,
+      "quality": "high"
     }
   ],
+  "watchlist": [],
   "alsoRan": [
     {
-      "symbol": "XBP",
-      "name": "XBP Global Holdings Inc.",
-      "legalName": "XBP Global Holdings, Inc.",
-      "business": "Services-Business Services, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 2.9131,
-      "preMarketChangePct": 12.474903474903481,
-      "prevClose": 2.59,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:05 AM ET",
-      "preMarketVolume": 1136,
-      "preMarketDollarVolume": 3309.2816000000003,
-      "relVolume": 0.049833304088436566,
-      "avgVolume50": 22796,
-      "sharesOutstanding": 14215851,
-      "marketCap": 41412195.5481,
+      "symbol": "AIIO",
+      "name": "Robo.ai Inc. Class B Ordinary Shares",
+      "legalName": "ROBO.AI INC.",
+      "business": "Motor Vehicles & Passenger Car Bodies",
+      "sector": "Industrials",
+      "preMarketPrice": 8.83,
+      "preMarketChangePct": 9.69,
+      "prevClose": 8.049958975294011,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 6:00 AM ET",
+      "preMarketVolume": 3168,
+      "preMarketDollarVolume": 27973.44,
+      "relVolume": 0.0036528164044663984,
+      "avgVolume50": 867276,
+      "sharesOutstanding": 9447380,
+      "marketCap": 83420365.4,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 27,
+      "bestPriorSpikePct": 116,
       "float": {
-        "shares": 14215851,
+        "shares": 9447380,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
+        "asOf": "2026-12-23"
       },
-      "floatRotation": 0.00007991079816466844,
+      "floatRotation": 0.000335331065332399,
       "daysUp": 0,
-      "priorRunPct": 4.435483870967737,
+      "priorRunPct": 10.097323600973237,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "XBP Global Holdings, Inc. Announces Departure of James G. Reynolds from Board of Directors",
-        "subject": null,
-        "date": "2026-12-21"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,136"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.91"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "14.2M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "FLO",
-      "name": "Flowers Foods Inc.",
-      "legalName": "FLOWERS FOODS INC",
-      "business": "Food and Kindred Products",
-      "sector": "Consumer Staples",
-      "preMarketPrice": 4.9979,
-      "preMarketChangePct": 9.603070175438596,
-      "prevClose": 4.56,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:20 AM ET",
-      "preMarketVolume": 315542.86805,
-      "preMarketDollarVolume": 1577051.7002270948,
-      "relVolume": 0.05214957938938577,
-      "avgVolume50": 6050727,
-      "sharesOutstanding": 212081435,
-      "marketCap": 1059961803.9864999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 13,
-      "float": {
-        "shares": 212081435,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.001487838235581535,
-      "daysUp": 5,
-      "priorRunPct": 15.151515151515143,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "FLOWERS FOODS HIGHLIGHTS COMMITMENT TO LONG-TERM VALUE CREATION",
-        "subject": null,
-        "date": "2026-12-22"
+        "headline": "Robo.ai Inc. Announces Results of Extraordinary General Meeting",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-23"
       },
       "leads": [
         "PR Newswire"
@@ -307,12 +171,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.6%"
+          "detail": "9.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "315,543"
+          "ok": false,
+          "detail": "3,168"
         },
         {
           "name": "News catalyst",
@@ -322,385 +186,180 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.00"
+          "detail": "$8.83"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "212.1M"
+          "ok": true,
+          "detail": "9.4M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "BGDE",
-      "name": "Big Digital Energy Inc.",
-      "legalName": "Big Digital Energy, Inc.",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 2.88,
-      "preMarketChangePct": 9.090909090909081,
-      "prevClose": 2.64,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:14 AM ET",
-      "preMarketVolume": 390,
-      "preMarketDollarVolume": 1123.2,
-      "relVolume": 0.0053221976582330304,
-      "avgVolume50": 73278,
-      "sharesOutstanding": 6419242,
-      "marketCap": 18487416.96,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 33,
-      "float": {
-        "shares": 6419242,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
-      },
-      "floatRotation": 0.000060754836786025516,
-      "daysUp": 0,
-      "priorRunPct": 47.486033519553075,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Mawson Infrastructure Group Inc. subsidiary Big Digital Energy, Inc. Appoints Joe Poore as Chief Financial Officer",
-        "subject": null,
-        "date": "2026-12-21"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "390"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.88"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "6.4M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "CLNN",
-      "name": "Clene Inc.",
-      "legalName": "Clene Inc.",
+      "symbol": "JUNS",
+      "name": "Jupiter Neurosciences Inc.",
+      "legalName": "JUPITER NEUROSCIENCES, INC.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 5.45,
-      "preMarketChangePct": 8.134920634920638,
-      "prevClose": 5.04,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:18 AM ET",
-      "preMarketVolume": 117789.180516,
-      "preMarketDollarVolume": 641951.0338122,
-      "relVolume": 1.4302093362636294,
-      "avgVolume50": 82358,
-      "sharesOutstanding": 14400175,
-      "marketCap": 78480953.75,
+      "preMarketPrice": 3.05,
+      "preMarketChangePct": 7.39,
+      "prevClose": 2.8401154669894773,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 5:56 AM ET",
+      "preMarketVolume": 103052.874598,
+      "preMarketDollarVolume": 314311.26752389997,
+      "relVolume": 0.010091412090241832,
+      "avgVolume50": 10211938,
+      "sharesOutstanding": 1318521,
+      "marketCap": 4021489.05,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 32,
       "float": {
-        "shares": 14400175,
+        "shares": 1318521,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-02"
+        "asOf": "2026-11-16"
       },
-      "floatRotation": 0.008179704796365322,
-      "daysUp": 1,
-      "priorRunPct": 42.3728813559322,
-      "extended": false,
+      "floatRotation": 0.07815793195406065,
+      "daysUp": 0,
+      "priorRunPct": 176.17212588310852,
+      "extended": true,
       "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Other material event (often FDA, clinical or contract news)",
-        "subject": "Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-22"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "8-K",
         "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.1%"
+          "detail": "7.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "117,789"
+          "detail": "103,053"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.45"
+          "detail": "$3.05"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "14.4M"
+          "ok": true,
+          "detail": "1.3M"
         }
       ],
       "passed": 3,
       "quality": "low"
     },
     {
-      "symbol": "XRX",
-      "name": "Xerox Holdings Corporation",
-      "legalName": "Xerox Holdings Corp",
-      "business": "Computer Peripheral Equipment, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 1.1978,
-      "preMarketChangePct": 11.943925233644851,
-      "prevClose": 1.07,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:20 AM ET",
-      "preMarketVolume": 6046844.1849,
-      "preMarketDollarVolume": 7242909.964673219,
-      "relVolume": 1.9636295983142291,
-      "avgVolume50": 3079422,
-      "sharesOutstanding": 133208753,
-      "marketCap": 159557444.3434,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 43,
-      "float": {
-        "shares": 133208753,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
-      },
-      "floatRotation": 0.045393745146011535,
-      "daysUp": 3,
-      "priorRunPct": 72.24726336123634,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "11.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "6,046,844"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.20"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "133.2M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "NTHI",
-      "name": "NeOnc Technologies Holdings Inc.",
-      "legalName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 3.38,
-      "preMarketChangePct": 9.385113268608416,
-      "prevClose": 3.09,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:20 AM ET",
-      "preMarketVolume": 7873.000521,
-      "preMarketDollarVolume": 26610.74176098,
-      "relVolume": 0.044601939308961745,
-      "avgVolume50": 176517,
-      "sharesOutstanding": 28850588,
-      "marketCap": 97514987.44,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 31,
-      "float": {
-        "shares": 28850588,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
-      },
-      "floatRotation": 0.0002728887369990518,
-      "daysUp": 0,
-      "priorRunPct": -4.62962962962964,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "NeOnc (NTHI) Reports FDA Alignment On NEO212 Trial Design And Accelerated Approval Pathway ",
-        "subject": "FDA / clinical",
-        "date": "2026-12-21"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "7,873"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.38"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "28.9M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "GLSI",
-      "name": "Greenwich LifeSciences Inc.",
-      "legalName": "Greenwich LifeSciences, Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 17.7,
-      "preMarketChangePct": 8.856088560885594,
-      "prevClose": 16.26,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 8:55 AM ET",
-      "preMarketVolume": 11120,
-      "preMarketDollarVolume": 196824,
-      "relVolume": 0.07714079582662745,
-      "avgVolume50": 144152,
-      "sharesOutstanding": 14678208,
-      "marketCap": 259804281.6,
+      "symbol": "NB",
+      "name": "NioCorp Developments Ltd.",
+      "legalName": "NIOCORP DEVELOPMENTS LTD",
+      "business": "Metal Mining",
+      "sector": "Basic Materials",
+      "preMarketPrice": 2.71,
+      "preMarketChangePct": 6.69,
+      "prevClose": 2.540069359827538,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 5:48 AM ET",
+      "preMarketVolume": 74942.945793,
+      "preMarketDollarVolume": 203095.38309903,
+      "relVolume": 0.02327750320946072,
+      "avgVolume50": 3219544,
+      "sharesOutstanding": 146472789,
+      "marketCap": 396941258.19,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 22,
       "float": {
-        "shares": 14678208,
+        "shares": 146472789,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
+        "asOf": "2026-11-05"
       },
-      "floatRotation": 0.0007575856671332087,
-      "daysUp": 1,
-      "priorRunPct": -5.684454756380493,
+      "floatRotation": 0.0005116509783465651,
+      "daysUp": 0,
+      "priorRunPct": 0.23094688221708512,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Greenwich LifeSciences Announces $1.0 Million Private Placement with Lock Up",
+        "found": false,
+        "kind": null,
+        "headline": null,
         "subject": null,
-        "date": "2026-12-22"
+        "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.9%"
+          "detail": "6.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "11,120"
+          "ok": true,
+          "detail": "74,943"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$17.70"
+          "detail": "$2.71"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "14.7M"
+          "detail": "146.5M"
         }
       ],
       "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "EUDA",
-      "name": "EUDA Health Holdings Limited Class A Ordinary Shares",
-      "legalName": "EUDA Health Holdings Ltd",
-      "business": "Services-Health Services",
-      "sector": "Health Care",
-      "preMarketPrice": 6.2,
-      "preMarketChangePct": 8.108108108108105,
-      "prevClose": 5.735,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:20 AM ET",
-      "preMarketVolume": 25549,
-      "preMarketDollarVolume": 158403.80000000002,
-      "relVolume": 2.293035361694489,
-      "avgVolume50": 11142,
-      "sharesOutstanding": 1890375,
-      "marketCap": 11720325,
+      "symbol": "UAMY",
+      "name": "United States Antimony Corporation",
+      "legalName": "UNITED STATES ANTIMONY CORP",
+      "business": "Primary Smelting & Refining of  Nonferrous Metals",
+      "sector": "Industrials",
+      "preMarketPrice": 3.16,
+      "preMarketChangePct": 6.4,
+      "prevClose": 2.969924812030075,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 5:58 AM ET",
+      "preMarketVolume": 342107.583417,
+      "preMarketDollarVolume": 1081059.96359772,
+      "relVolume": 0.052805071554148,
+      "avgVolume50": 6478688,
+      "sharesOutstanding": 149329434,
+      "marketCap": 471881011.44,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 90,
+      "bestPriorSpikePct": 37,
       "float": {
-        "shares": 1890375,
+        "shares": 149329434,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2025-12-31"
+        "asOf": "2026-11-09"
       },
-      "floatRotation": 0.013515307809297097,
+      "floatRotation": 0.0022909588167125848,
       "daysUp": 3,
-      "priorRunPct": 185.32338308457716,
+      "priorRunPct": 14.73684210526317,
       "extended": true,
       "catalyst": {
         "found": false,
@@ -716,12 +375,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.1%"
+          "detail": "6.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "25,549"
+          "ok": true,
+          "detail": "342,108"
         },
         {
           "name": "News catalyst",
@@ -731,85 +390,152 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.20"
+          "detail": "$3.16"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "1.9M"
+          "ok": false,
+          "detail": "149.3M"
         }
       ],
       "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "RCT",
-      "name": "RedCloud Holdings plc Ordinary Shares",
-      "legalName": "RedCloud Holdings plc",
+      "symbol": "RENT",
+      "name": "Rent the Runway Inc. Class A",
+      "legalName": "Rent the Runway, Inc.",
       "business": "Retail-Retail Stores, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 1.11,
-      "preMarketChangePct": 5.714285714285719,
-      "prevClose": 1.05,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 22, 2026 9:18 AM ET",
-      "preMarketVolume": 7426,
-      "preMarketDollarVolume": 8242.86,
-      "relVolume": 0.005081199288933167,
-      "avgVolume50": 1461466,
-      "sharesOutstanding": 68380615,
-      "marketCap": 75902482.65,
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.563,
+      "preMarketChangePct": 12.45,
+      "prevClose": 1.3899510893730547,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 5:21 AM ET",
+      "preMarketVolume": 174.134869,
+      "preMarketDollarVolume": 272.172800247,
+      "relVolume": 0.0023805502330858934,
+      "avgVolume50": 73149,
+      "sharesOutstanding": 38035960,
+      "marketCap": 59450205.48,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 77,
+      "bestPriorSpikePct": 18,
       "float": {
-        "shares": 68380615,
+        "shares": 38035960,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-07-20"
+        "asOf": "2026-12-04"
       },
-      "floatRotation": 0.00010859802884194593,
-      "daysUp": 1,
-      "priorRunPct": 2.9411764705882377,
-      "extended": false,
+      "floatRotation": 0.000004578164163596765,
+      "daysUp": 2,
+      "priorRunPct": 26.08695652173912,
+      "extended": true,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "RedCloud Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+        "found": false,
+        "kind": null,
+        "headline": null,
         "subject": null,
-        "date": "2026-12-22"
+        "date": null
       },
       "leads": [
-        "GlobeNewswire"
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "174"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.56"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "38.0M"
+        }
+      ],
+      "passed": 1,
+      "quality": "low"
+    },
+    {
+      "symbol": "AREC",
+      "name": "American Resources Corporation Class A",
+      "legalName": "American Resources Corp",
+      "business": "Silver Ores",
+      "sector": "Energy",
+      "preMarketPrice": 1.64,
+      "preMarketChangePct": 5.13,
+      "prevClose": 1.5599733663083801,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 5:52 AM ET",
+      "preMarketVolume": 67240,
+      "preMarketDollarVolume": 110273.59999999999,
+      "relVolume": 0.029380715344388825,
+      "avgVolume50": 2288576,
+      "sharesOutstanding": 107000433,
+      "marketCap": 175480710.11999997,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 37,
+      "float": {
+        "shares": 107000433,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-04"
+      },
+      "floatRotation": 0.000628408671953692,
+      "daysUp": 1,
+      "priorRunPct": 24.4019138755981,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.7%"
+          "detail": "5.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "7,426"
+          "ok": true,
+          "detail": "67,240"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.11"
+          "detail": "$1.64"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "68.4M"
+          "detail": "107.0M"
         }
       ],
       "passed": 1,
       "quality": "low"
     }
-  ],
-  "frozenAfterPreMarket": true
+  ]
 }
