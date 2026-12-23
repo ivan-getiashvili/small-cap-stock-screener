@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23T13:20:39.056Z",
+  "generatedAt": "2026-12-23T13:40:39.248Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-22",
   "universeChecked": 5974,
   "smallCapsInBand": 2902,
-  "investigated": 87,
-  "liveQuotes": 66,
+  "investigated": 86,
+  "liveQuotes": 69,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-22T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 157,
+    "edgarFilings": 159,
     "leads": {
       "8-K": 58,
       "PR Newswire": 0,
-      "GlobeNewswire": 10,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 87,
-    "answered": 87,
+    "requested": 86,
+    "answered": 86,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "HeartCore Enterprises, Inc.",
       "business": "Services-Computer Processing & Data Preparation",
       "sector": "Technology",
-      "preMarketPrice": 2.501,
-      "preMarketChangePct": 127.36,
-      "prevClose": 1.1000175932441942,
+      "preMarketPrice": 2.52,
+      "preMarketChangePct": 129.09,
+      "prevClose": 1.100004365096687,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:20 AM ET",
-      "preMarketVolume": 29758199.69254,
-      "preMarketDollarVolume": 74425257.43104254,
-      "relVolume": 1081.7229986383134,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 30573193.451053,
+      "preMarketDollarVolume": 77044447.49665356,
+      "relVolume": 1111.3483624519447,
       "avgVolume50": 27510,
       "sharesOutstanding": 1553308,
-      "marketCap": 3884823.3079999997,
+      "marketCap": 3914336.16,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 18,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 19.157951734324424,
+      "floatRotation": 19.68263438484383,
       "daysUp": 2,
       "priorRunPct": 10.377358490566026,
       "extended": true,
@@ -100,12 +100,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "127.4%"
+          "detail": "129.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "29,758,200"
+          "detail": "30,573,193"
         },
         {
           "name": "News catalyst",
@@ -115,7 +115,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.50"
+          "detail": "$2.52"
         },
         {
           "name": "Float <10M",
@@ -129,90 +129,22 @@
   ],
   "watchlist": [
     {
-      "symbol": "LONA",
-      "name": "LeonaBio Inc.",
-      "legalName": "LeonaBio, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 2.95,
-      "preMarketChangePct": 21.4,
-      "prevClose": 2.4299835255354205,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:20 AM ET",
-      "preMarketVolume": 76521,
-      "preMarketDollarVolume": 225736.95,
-      "relVolume": 1.5763549842407762,
-      "avgVolume50": 48543,
-      "sharesOutstanding": 13076348,
-      "marketCap": 38575226.6,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 34,
-      "float": {
-        "shares": 13076348,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.005851863226644014,
-      "daysUp": 0,
-      "priorRunPct": -6.296296296296309,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Executive or board change · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Executive or board change · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-23"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "21.4%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "76,521"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.95"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "13.1M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
       "symbol": "JUNS",
       "name": "Jupiter Neurosciences Inc.",
       "legalName": "JUPITER NEUROSCIENCES, INC.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 3.25,
-      "preMarketChangePct": 14.44,
-      "prevClose": 2.8399161132471162,
+      "preMarketPrice": 3.3,
+      "preMarketChangePct": 16.2,
+      "prevClose": 2.8399311531841653,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:20 AM ET",
-      "preMarketVolume": 3004098.78849,
-      "preMarketDollarVolume": 9763321.0625925,
-      "relVolume": 0.29417518873400916,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 3116701.78849,
+      "preMarketDollarVolume": 10285115.902017,
+      "relVolume": 0.30520179308667955,
       "avgVolume50": 10211938,
       "sharesOutstanding": 1318521,
-      "marketCap": 4285193.25,
+      "marketCap": 4351119.3,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 32,
       "float": {
@@ -220,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 2.2783852426241222,
+      "floatRotation": 2.3637862335829314,
       "daysUp": 0,
       "priorRunPct": 176.17212588310852,
       "extended": true,
@@ -238,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "14.4%"
+          "detail": "16.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,004,099"
+          "detail": "3,116,702"
         },
         {
           "name": "News catalyst",
@@ -253,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.25"
+          "detail": "$3.30"
         },
         {
           "name": "Float <10M",
@@ -270,17 +202,17 @@
       "legalName": "New ERA Energy & Digital, Inc.",
       "business": "Crude Petroleum & Natural Gas",
       "sector": "Energy",
-      "preMarketPrice": 5.68,
-      "preMarketChangePct": 11.15,
-      "prevClose": 5.1102114260009,
+      "preMarketPrice": 5.9305,
+      "preMarketChangePct": 16.06,
+      "prevClose": 5.1098569705324834,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:20 AM ET",
-      "preMarketVolume": 3605367.889126,
-      "preMarketDollarVolume": 20478489.61023568,
-      "relVolume": 0.5275287615219254,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 4759805.530542,
+      "preMarketDollarVolume": 28228026.698879335,
+      "relVolume": 0.6964433017182954,
       "avgVolume50": 6834448,
       "sharesOutstanding": 140569465,
-      "marketCap": 798434561.1999999,
+      "marketCap": 833647212.1825,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 84,
       "float": {
@@ -288,41 +220,40 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.025648300568875324,
+      "floatRotation": 0.03386087818248437,
       "daysUp": 0,
       "priorRunPct": 15.207373271889404,
       "extended": false,
       "catalyst": {
         "found": true,
-        "kind": "news",
-        "headline": "New Era Energy & Digital Signs 15-Year Triple-Net Powered Land Lease with a Leading AI Company",
-        "subject": "Hot-sector announcement",
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
         "date": "2026-12-23"
       },
       "leads": [
-        "GlobeNewswire",
         "8-K"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "11.2%"
+          "detail": "16.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,605,368"
+          "detail": "4,759,806"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "news"
+          "detail": "8-K"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.68"
+          "detail": "$5.93"
         },
         {
           "name": "Float <10M",
@@ -336,33 +267,169 @@
   ],
   "alsoRan": [
     {
-      "symbol": "UAMY",
-      "name": "United States Antimony Corporation",
-      "legalName": "UNITED STATES ANTIMONY CORP",
-      "business": "Primary Smelting & Refining of  Nonferrous Metals",
-      "sector": "Industrials",
-      "preMarketPrice": 2.97,
-      "preMarketChangePct": 36.23853211009174,
-      "prevClose": 2.18,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 23, 2026 8:20 AM ET",
-      "preMarketVolume": 1014219.666577,
-      "preMarketDollarVolume": 3012232.4097336903,
-      "relVolume": 0.15654707659590955,
-      "avgVolume50": 6478688,
-      "sharesOutstanding": 149329434,
-      "marketCap": 443508418.98,
+      "symbol": "NUAIW",
+      "name": "New Era Energy & Digital Inc. Warrants",
+      "legalName": "New ERA Energy & Digital, Inc.",
+      "business": "Crude Petroleum & Natural Gas",
+      "sector": "Energy",
+      "preMarketPrice": 2.3668,
+      "preMarketChangePct": 14.34,
+      "prevClose": 2.0699667657862517,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 2530,
+      "preMarketDollarVolume": 5988.004,
+      "relVolume": 0.1423988292902572,
+      "avgVolume50": 17767,
+      "sharesOutstanding": 140569465,
+      "marketCap": 332699809.762,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 37,
+      "bestPriorSpikePct": 76,
       "float": {
-        "shares": 149329434,
+        "shares": 140569465,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
+        "asOf": "2026-11-06"
       },
-      "floatRotation": 0.006791826898486738,
+      "floatRotation": 0.000017998218887722166,
+      "daysUp": 0,
+      "priorRunPct": 29.67741935483869,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-23"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "14.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,530"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.37"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "140.6M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "FABC",
+      "name": "Fabric.AI Inc.",
+      "legalName": "Fabric.AI, Inc.",
+      "business": "Communications Services, NEC",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.4,
+      "preMarketChangePct": 12.9,
+      "prevClose": 1.2400354295837024,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 8:37 AM ET",
+      "preMarketVolume": 35,
+      "preMarketDollarVolume": 49,
+      "relVolume": 0.0001246065991654918,
+      "avgVolume50": 280884,
+      "sharesOutstanding": 7591447,
+      "marketCap": 10628025.799999999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 29,
+      "float": {
+        "shares": 7591447,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-13"
+      },
+      "floatRotation": 0.00000461045173601291,
       "daysUp": 3,
-      "priorRunPct": 14.73684210526317,
+      "priorRunPct": -13.33333333333333,
       "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Kopin and Fabric.AI to Showcase New Neural I/o™ Ultra High-Speed Optical Interconnect Technology for Data Centers at CES 2027",
+        "subject": "Hot-sector announcement",
+        "date": "2026-12-23"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "35"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.40"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "7.6M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "NB",
+      "name": "NioCorp Developments Ltd.",
+      "legalName": "NIOCORP DEVELOPMENTS LTD",
+      "business": "Metal Mining",
+      "sector": "Basic Materials",
+      "preMarketPrice": 2.8,
+      "preMarketChangePct": 10.24,
+      "prevClose": 2.5399129172714074,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 196932.906034,
+      "preMarketDollarVolume": 551412.1368952,
+      "relVolume": 0.06116794988172238,
+      "avgVolume50": 3219544,
+      "sharesOutstanding": 146472789,
+      "marketCap": 410123809.2,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 22,
+      "float": {
+        "shares": 146472789,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-05"
+      },
+      "floatRotation": 0.001344501646882685,
+      "daysUp": 0,
+      "priorRunPct": 0.23094688221708512,
+      "extended": false,
       "catalyst": {
         "found": false,
         "kind": null,
@@ -377,12 +444,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "36.2%"
+          "detail": "10.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,014,220"
+          "detail": "196,933"
         },
         {
           "name": "News catalyst",
@@ -392,12 +459,80 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.97"
+          "detail": "$2.80"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "149.3M"
+          "detail": "146.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "LONA",
+      "name": "LeonaBio Inc.",
+      "legalName": "LeonaBio, Inc.",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 2.6439,
+      "preMarketChangePct": 8.8,
+      "prevClose": 2.430055147058823,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 150499.463867,
+      "preMarketDollarVolume": 397905.53251796134,
+      "relVolume": 3.100332980388522,
+      "avgVolume50": 48543,
+      "sharesOutstanding": 13076348,
+      "marketCap": 34572556.4772,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 34,
+      "float": {
+        "shares": 13076348,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.011509288668900523,
+      "daysUp": 0,
+      "priorRunPct": -6.296296296296309,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Executive or board change · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Executive or board change · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-23"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "150,499"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.64"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "13.1M"
         }
       ],
       "passed": 3,
@@ -409,17 +544,17 @@
       "legalName": "Tonix Pharmaceuticals Holding Corp.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.61,
-      "preMarketChangePct": 5.67,
-      "prevClose": 2.469953629223053,
+      "preMarketPrice": 2.6,
+      "preMarketChangePct": 5.26,
+      "prevClose": 2.470074102223067,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:15 AM ET",
-      "preMarketVolume": 78621.445326,
-      "preMarketDollarVolume": 205201.97230085998,
-      "relVolume": 0.16423057307520378,
+      "lastTradeAt": "Dec 23, 2026 8:35 AM ET",
+      "preMarketVolume": 79223.445326,
+      "preMarketDollarVolume": 205980.95784760002,
+      "relVolume": 0.16548807736784715,
       "avgVolume50": 478726,
       "sharesOutstanding": 19431516,
-      "marketCap": 50716256.76,
+      "marketCap": 50521941.6,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 15,
       "float": {
@@ -427,7 +562,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.004046078819892386,
+      "floatRotation": 0.004077059418626936,
       "daysUp": 0,
       "priorRunPct": 3.853955375253558,
       "extended": false,
@@ -445,12 +580,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.7%"
+          "detail": "5.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "78,621"
+          "detail": "79,223"
         },
         {
           "name": "News catalyst",
@@ -460,7 +595,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.61"
+          "detail": "$2.60"
         },
         {
           "name": "Float <10M",
@@ -472,136 +607,68 @@
       "quality": "low"
     },
     {
-      "symbol": "NB",
-      "name": "NioCorp Developments Ltd.",
-      "legalName": "NIOCORP DEVELOPMENTS LTD",
-      "business": "Metal Mining",
-      "sector": "Basic Materials",
-      "preMarketPrice": 2.79,
-      "preMarketChangePct": 9.84,
-      "prevClose": 2.5400582665695555,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:19 AM ET",
-      "preMarketVolume": 180326.906034,
-      "preMarketDollarVolume": 503112.06783486006,
-      "relVolume": 0.05601007659283427,
-      "avgVolume50": 3219544,
-      "sharesOutstanding": 146472789,
-      "marketCap": 408659081.31,
+      "symbol": "INBS",
+      "name": "Intelligent Bio Solutions Inc.",
+      "legalName": "INTELLIGENT BIO SOLUTIONS INC.",
+      "business": "Surgical & Medical Instruments & Apparatus",
+      "sector": "Health Care",
+      "preMarketPrice": 1.6,
+      "preMarketChangePct": 9.58904109589042,
+      "prevClose": 1.46,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 23, 2026 8:31 AM ET",
+      "preMarketVolume": 2586,
+      "preMarketDollarVolume": 4137.6,
+      "relVolume": 0.013446619106054618,
+      "avgVolume50": 192316,
+      "sharesOutstanding": 3316803,
+      "marketCap": 5306884.800000001,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 22,
+      "bestPriorSpikePct": 132,
       "float": {
-        "shares": 146472789,
+        "shares": 3316803,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-05"
+        "asOf": "2026-11-10"
       },
-      "floatRotation": 0.001231129053151299,
-      "daysUp": 0,
-      "priorRunPct": 0.23094688221708512,
-      "extended": false,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "180,327"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.79"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "146.5M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "NUAIW",
-      "name": "New Era Energy & Digital Inc. Warrants",
-      "legalName": "New ERA Energy & Digital, Inc.",
-      "business": "Crude Petroleum & Natural Gas",
-      "sector": "Energy",
-      "preMarketPrice": 2.2088,
-      "preMarketChangePct": 6.71,
-      "prevClose": 2.0699090994283575,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:08 AM ET",
-      "preMarketVolume": 1400,
-      "preMarketDollarVolume": 3092.32,
-      "relVolume": 0.07879777114875894,
-      "avgVolume50": 17767,
-      "sharesOutstanding": 140569465,
-      "marketCap": 310489834.292,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 76,
-      "float": {
-        "shares": 140569465,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-06"
-      },
-      "floatRotation": 0.00000995948871257353,
-      "daysUp": 0,
-      "priorRunPct": 29.67741935483869,
-      "extended": false,
+      "floatRotation": 0.0007796664438617548,
+      "daysUp": 2,
+      "priorRunPct": -3.3112582781456985,
+      "extended": true,
       "catalyst": {
         "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Regulation FD disclosure (company announcement) · Other material event (often FDA, clinical or contract news)",
+        "kind": "news",
+        "headline": "Intelligent Bio Solutions Receives First Prototype of Next-Generation Drug Screening Reader",
+        "subject": null,
         "date": "2026-12-23"
       },
       "leads": [
-        "8-K"
+        "GlobeNewswire"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.7%"
+          "detail": "9.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,400"
+          "detail": "2,586"
         },
         {
           "name": "News catalyst",
           "ok": true,
-          "detail": "8-K"
+          "detail": "news"
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.21"
+          "ok": false,
+          "detail": "$1.60"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "140.6M"
+          "ok": true,
+          "detail": "3.3M"
         }
       ],
       "passed": 2,
@@ -681,17 +748,17 @@
       "legalName": "American Resources Corp",
       "business": "Silver Ores",
       "sector": "Energy",
-      "preMarketPrice": 1.6997,
-      "preMarketChangePct": 8.96,
-      "prevClose": 1.5599302496328928,
+      "preMarketPrice": 1.7045,
+      "preMarketChangePct": 9.26,
+      "prevClose": 1.5600402709134173,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:20 AM ET",
-      "preMarketVolume": 213085.654048,
-      "preMarketDollarVolume": 362181.68618538557,
-      "relVolume": 0.09310840192678765,
+      "lastTradeAt": "Dec 23, 2026 8:40 AM ET",
+      "preMarketVolume": 251310.654048,
+      "preMarketDollarVolume": 428359.00982481596,
+      "relVolume": 0.10981092786431387,
       "avgVolume50": 2288576,
       "sharesOutstanding": 106979466,
-      "marketCap": 181832998.3602,
+      "marketCap": 182346499.797,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 37,
       "float": {
@@ -699,7 +766,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-22"
       },
-      "floatRotation": 0.0019918369572717812,
+      "floatRotation": 0.0023491485183521105,
       "daysUp": 1,
       "priorRunPct": 24.4019138755981,
       "extended": false,
@@ -717,12 +784,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.0%"
+          "detail": "9.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "213,086"
+          "detail": "251,311"
         },
         {
           "name": "News catalyst",
@@ -749,17 +816,17 @@
       "legalName": "Li Bang International Corp Inc.",
       "business": "Refrigeration & Service Industry Machinery",
       "sector": "Industrials",
-      "preMarketPrice": 3.75,
-      "preMarketChangePct": 6.23,
-      "prevClose": 3.530076249646992,
+      "preMarketPrice": 3.8285,
+      "preMarketChangePct": 8.46,
+      "prevClose": 3.529872764152683,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 8:14 AM ET",
-      "preMarketVolume": 5316,
-      "preMarketDollarVolume": 19935,
-      "relVolume": 0.00011987026681845123,
+      "lastTradeAt": "Dec 23, 2026 8:35 AM ET",
+      "preMarketVolume": 7636,
+      "preMarketDollarVolume": 29234.426,
+      "relVolume": 0.00017218385203643597,
       "avgVolume50": 44347945,
       "sharesOutstanding": 18748000,
-      "marketCap": 70305000,
+      "marketCap": 71776718,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 39,
       "float": {
@@ -767,7 +834,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-06-30"
       },
-      "floatRotation": 0.000283550245359505,
+      "floatRotation": 0.00040729677832302113,
       "daysUp": 2,
       "priorRunPct": 16.470588235294134,
       "extended": true,
@@ -785,12 +852,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.2%"
+          "detail": "8.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,316"
+          "detail": "7,636"
         },
         {
           "name": "News catalyst",
@@ -800,7 +867,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.75"
+          "detail": "$3.83"
         },
         {
           "name": "Float <10M",
