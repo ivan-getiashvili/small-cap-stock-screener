@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T11:20:40.169Z",
+  "generatedAt": "2026-12-23T11:40:37.962Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-22",
   "universeChecked": 5976,
   "smallCapsInBand": 2902,
   "investigated": 77,
-  "liveQuotes": 50,
+  "liveQuotes": 49,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-22T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 140,
+    "edgarFilings": 141,
     "leads": {
       "8-K": 48,
       "PR Newswire": 3,
@@ -43,9 +43,9 @@
   },
   "fetch": {
     "requested": 77,
-    "answered": 77,
-    "failed": 0,
-    "answerRatePct": 100,
+    "answered": 72,
+    "failed": 5,
+    "answerRatePct": 93.5064935064935,
     "reliable": true
   },
   "gate": {
@@ -57,76 +57,7 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [
-    {
-      "symbol": "HTCR",
-      "name": "Heartcore Enterprises Inc.",
-      "legalName": "HeartCore Enterprises, Inc.",
-      "business": "Services-Computer Processing & Data Preparation",
-      "sector": "Technology",
-      "preMarketPrice": 2.52,
-      "preMarketChangePct": 129.09,
-      "prevClose": 1.100004365096687,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:20 AM ET",
-      "preMarketVolume": 9691603.242507,
-      "preMarketDollarVolume": 24422840.171117637,
-      "relVolume": 352.29382924416575,
-      "avgVolume50": 27510,
-      "sharesOutstanding": 1553308,
-      "marketCap": 3914336.16,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
-      "float": {
-        "shares": 1553308,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
-      },
-      "floatRotation": 6.239331312596729,
-      "daysUp": 2,
-      "priorRunPct": 10.377358490566026,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "HeartCore Enterprises, Inc. Enters into a Distribution Agreement with Cipher Core",
-        "subject": "Contract or partnership",
-        "date": "2026-12-22"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "129.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "9,691,603"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.52"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "1.6M"
-        }
-      ],
-      "passed": 5,
-      "quality": "high"
-    }
-  ],
+  "shortlist": [],
   "watchlist": [],
   "alsoRan": [
     {
@@ -135,17 +66,17 @@
       "legalName": "JUPITER NEUROSCIENCES, INC.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 3.02,
-      "preMarketChangePct": 6.34,
-      "prevClose": 2.839947338724845,
+      "preMarketPrice": 3.0405,
+      "preMarketChangePct": 7.06,
+      "prevClose": 2.8399962637773215,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:20 AM ET",
-      "preMarketVolume": 108400.874598,
-      "preMarketDollarVolume": 327370.64128596,
-      "relVolume": 0.010615112880434643,
+      "lastTradeAt": "Dec 23, 2026 6:40 AM ET",
+      "preMarketVolume": 113618.874598,
+      "preMarketDollarVolume": 345458.188215219,
+      "relVolume": 0.01112608347191297,
       "avgVolume50": 10211938,
       "sharesOutstanding": 1318521,
-      "marketCap": 3981933.42,
+      "marketCap": 4008963.1005,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 32,
       "float": {
@@ -153,145 +84,9 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 0.08221399173619533,
+      "floatRotation": 0.08617145619827063,
       "daysUp": 0,
       "priorRunPct": 176.17212588310852,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "108,401"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$3.02"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "1.3M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "SNAL",
-      "name": "Snail Inc. Class A",
-      "legalName": "Snail, Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.13,
-      "preMarketChangePct": 5.45,
-      "prevClose": 2.0199146514935986,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:18 AM ET",
-      "preMarketVolume": 1586,
-      "preMarketDollarVolume": 3378.18,
-      "relVolume": 0.005641518158858891,
-      "avgVolume50": 281130,
-      "sharesOutstanding": 8965614.851485148,
-      "marketCap": 19096759.633663364,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 115,
-      "float": {
-        "shares": 8965614.851485148,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-23"
-      },
-      "floatRotation": 0.00017689807406095302,
-      "daysUp": 2,
-      "priorRunPct": 3.4344819703983105,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
-        "date": "2026-12-23"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,586"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.13"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "9.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "UAMY",
-      "name": "United States Antimony Corporation",
-      "legalName": "UNITED STATES ANTIMONY CORP",
-      "business": "Primary Smelting & Refining of  Nonferrous Metals",
-      "sector": "Industrials",
-      "preMarketPrice": 3.18,
-      "preMarketChangePct": 7.07,
-      "prevClose": 2.9700196133370693,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:18 AM ET",
-      "preMarketVolume": 360496.949654,
-      "preMarketDollarVolume": 1146380.2998997201,
-      "relVolume": 0.05564351141064364,
-      "avgVolume50": 6478688,
-      "sharesOutstanding": 149329434,
-      "marketCap": 474867600.12,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 37,
-      "float": {
-        "shares": 149329434,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-09"
-      },
-      "floatRotation": 0.00241410510974012,
-      "daysUp": 3,
-      "priorRunPct": 14.73684210526317,
       "extended": true,
       "catalyst": {
         "found": false,
@@ -312,7 +107,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "360,497"
+          "detail": "113,619"
         },
         {
           "name": "News catalyst",
@@ -322,15 +117,83 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.18"
+          "detail": "$3.04"
         },
         {
           "name": "Float <10M",
-          "ok": false,
-          "detail": "149.3M"
+          "ok": true,
+          "detail": "1.3M"
         }
       ],
-      "passed": 2,
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "SNAL",
+      "name": "Snail Inc. Class A",
+      "legalName": "Snail, Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 2.14,
+      "preMarketChangePct": 5.94,
+      "prevClose": 2.020011327166321,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 6:33 AM ET",
+      "preMarketVolume": 2432,
+      "preMarketDollarVolume": 5204.4800000000005,
+      "relVolume": 0.008650802120015651,
+      "avgVolume50": 281130,
+      "sharesOutstanding": 8965614.851485148,
+      "marketCap": 19186415.78217822,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 115,
+      "float": {
+        "shares": 8965614.851485148,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-23"
+      },
+      "floatRotation": 0.00027125858519308813,
+      "daysUp": 2,
+      "priorRunPct": 3.4344819703983105,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution) · Amended the charter or bylaws · Other material event (often FDA, clinical or contract news)",
+        "date": "2026-12-23"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "2,432"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.14"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "9.0M"
+        }
+      ],
+      "passed": 3,
       "quality": "low"
     },
     {
@@ -339,17 +202,17 @@
       "legalName": "NIOCORP DEVELOPMENTS LTD",
       "business": "Metal Mining",
       "sector": "Basic Materials",
-      "preMarketPrice": 2.68,
-      "preMarketChangePct": 5.51,
-      "prevClose": 2.5400435977632454,
+      "preMarketPrice": 2.71,
+      "preMarketChangePct": 6.69,
+      "prevClose": 2.540069359827538,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:08 AM ET",
-      "preMarketVolume": 75542.945793,
-      "preMarketDollarVolume": 202455.09472524002,
-      "relVolume": 0.023463865004795713,
+      "lastTradeAt": "Dec 23, 2026 6:37 AM ET",
+      "preMarketVolume": 77176.945793,
+      "preMarketDollarVolume": 209149.52309903002,
+      "relVolume": 0.02397139029409134,
       "avgVolume50": 3219544,
       "sharesOutstanding": 146472789,
-      "marketCap": 392547074.52000004,
+      "marketCap": 396941258.19,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 22,
       "float": {
@@ -357,7 +220,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.0005157473023402319,
+      "floatRotation": 0.000526902958016318,
       "daysUp": 0,
       "priorRunPct": 0.23094688221708512,
       "extended": false,
@@ -375,12 +238,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.5%"
+          "detail": "6.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "75,543"
+          "detail": "77,177"
         },
         {
           "name": "News catalyst",
@@ -390,12 +253,80 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.68"
+          "detail": "$2.71"
         },
         {
           "name": "Float <10M",
           "ok": false,
           "detail": "146.5M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "UAMY",
+      "name": "United States Antimony Corporation",
+      "legalName": "UNITED STATES ANTIMONY CORP",
+      "business": "Primary Smelting & Refining of  Nonferrous Metals",
+      "sector": "Industrials",
+      "preMarketPrice": 3.1497,
+      "preMarketChangePct": 6.05,
+      "prevClose": 2.97001414427157,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 23, 2026 6:40 AM ET",
+      "preMarketVolume": 420738.488877,
+      "preMarketDollarVolume": 1325200.018415887,
+      "relVolume": 0.06494192788370115,
+      "avgVolume50": 6478688,
+      "sharesOutstanding": 149329434,
+      "marketCap": 470342918.2698,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 37,
+      "float": {
+        "shares": 149329434,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-09"
+      },
+      "floatRotation": 0.002817518807959856,
+      "daysUp": 3,
+      "priorRunPct": 14.73684210526317,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "420,738"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.15"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "149.3M"
         }
       ],
       "passed": 2,
@@ -411,10 +342,10 @@
       "preMarketChangePct": 5.5,
       "prevClose": 1.0900473933649288,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:03 AM ET",
-      "preMarketVolume": 36309,
-      "preMarketDollarVolume": 41755.35,
-      "relVolume": 0.27773188306025975,
+      "lastTradeAt": "Dec 23, 2026 6:34 AM ET",
+      "preMarketVolume": 36938,
+      "preMarketDollarVolume": 42478.7,
+      "relVolume": 0.28254317928006484,
       "avgVolume50": 130734,
       "sharesOutstanding": 5061593,
       "marketCap": 5820831.949999999,
@@ -425,7 +356,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 0.007173433344008497,
+      "floatRotation": 0.0072977025217159895,
       "daysUp": 0,
       "priorRunPct": -1.8691588785046744,
       "extended": false,
@@ -448,7 +379,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "36,309"
+          "detail": "36,938"
         },
         {
           "name": "News catalyst",
@@ -470,90 +401,22 @@
       "quality": "low"
     },
     {
-      "symbol": "RENT",
-      "name": "Rent the Runway Inc. Class A",
-      "legalName": "Rent the Runway, Inc.",
-      "business": "Retail-Retail Stores, NEC",
-      "sector": "Consumer Discretionary",
-      "preMarketPrice": 1.39,
-      "preMarketChangePct": 19.82758620689655,
-      "prevClose": 1.16,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 23, 2026 6:17 AM ET",
-      "preMarketVolume": 231.88903,
-      "preMarketDollarVolume": 322.32575169999996,
-      "relVolume": 0.003170091593870046,
-      "avgVolume50": 73149,
-      "sharesOutstanding": 38035960,
-      "marketCap": 52869984.4,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 18,
-      "float": {
-        "shares": 38035960,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-04"
-      },
-      "floatRotation": 0.00000609657361086719,
-      "daysUp": 2,
-      "priorRunPct": 26.08695652173912,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "19.8%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "232"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.39"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "38.0M"
-        }
-      ],
-      "passed": 1,
-      "quality": "low"
-    },
-    {
       "symbol": "AREC",
       "name": "American Resources Corporation Class A",
       "legalName": "American Resources Corp",
       "business": "Silver Ores",
       "sector": "Energy",
-      "preMarketPrice": 1.6436,
-      "preMarketChangePct": 5.36,
-      "prevClose": 1.5599848139711463,
+      "preMarketPrice": 1.64,
+      "preMarketChangePct": 5.13,
+      "prevClose": 1.5599733663083801,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 23, 2026 6:10 AM ET",
-      "preMarketVolume": 76951.812606,
-      "preMarketDollarVolume": 126477.99919922161,
-      "relVolume": 0.033624320366026736,
+      "lastTradeAt": "Dec 23, 2026 6:31 AM ET",
+      "preMarketVolume": 77370.812606,
+      "preMarketDollarVolume": 126888.13267384001,
+      "relVolume": 0.033807403645760514,
       "avgVolume50": 2288576,
       "sharesOutstanding": 106979466,
-      "marketCap": 175831450.31759998,
+      "marketCap": 175446324.23999998,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 37,
       "float": {
@@ -561,7 +424,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-22"
       },
-      "floatRotation": 0.0007193138597831476,
+      "floatRotation": 0.0007232304992623538,
       "daysUp": 1,
       "priorRunPct": 24.4019138755981,
       "extended": false,
@@ -579,12 +442,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.4%"
+          "detail": "5.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "76,952"
+          "detail": "77,371"
         },
         {
           "name": "News catalyst",
