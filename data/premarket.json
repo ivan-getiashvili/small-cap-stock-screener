@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28T13:00:42.990Z",
+  "generatedAt": "2026-12-28T13:20:40.407Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-24",
   "universeChecked": 5924,
   "smallCapsInBand": 2858,
-  "investigated": 42,
-  "liveQuotes": 37,
+  "investigated": 54,
+  "liveQuotes": 41,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-24T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 20,
+    "edgarFilings": 36,
     "leads": {
-      "8-K": 10,
-      "PR Newswire": 1,
-      "GlobeNewswire": 9,
+      "8-K": 22,
+      "PR Newswire": 2,
+      "GlobeNewswire": 7,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 10
+        "inWindow": 12
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 42,
-    "answered": 42,
+    "requested": 54,
+    "answered": 54,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -66,17 +66,17 @@
       "legalName": "HCW Biologics Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2,
-      "preMarketChangePct": 6.382978723404261,
+      "preMarketPrice": 2.0132,
+      "preMarketChangePct": 7.085106382978723,
       "prevClose": 1.88,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 7:58 AM ET",
-      "preMarketVolume": 51981,
-      "preMarketDollarVolume": 103962,
-      "relVolume": 0.2875818801451713,
+      "lastTradeAt": "Dec 28, 2026 8:17 AM ET",
+      "preMarketVolume": 55590,
+      "preMarketDollarVolume": 111913.788,
+      "relVolume": 0.3075484641940338,
       "avgVolume50": 180752,
       "sharesOutstanding": 3139938,
-      "marketCap": 6279876,
+      "marketCap": 6321323.1816,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 262,
       "float": {
@@ -84,7 +84,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-11"
       },
-      "floatRotation": 0.016554785476655908,
+      "floatRotation": 0.01770417122885866,
       "daysUp": 2,
       "priorRunPct": 45.73643410852712,
       "extended": true,
@@ -102,12 +102,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.4%"
+          "detail": "7.1%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "51,981"
+          "detail": "55,590"
         },
         {
           "name": "News catalyst",
@@ -117,7 +117,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.00"
+          "detail": "$2.01"
         },
         {
           "name": "Float <10M",
@@ -126,6 +126,74 @@
         }
       ],
       "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "AADX",
+      "name": "Applied Aerospace & Defense Inc.",
+      "legalName": "Applied Aerospace & Defense, Inc.",
+      "business": "Aircraft Parts & Auxiliary Equipment, NEC",
+      "sector": "Industrials",
+      "preMarketPrice": 9.4,
+      "preMarketChangePct": 9.684947491248543,
+      "prevClose": 8.57,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 28, 2026 8:11 AM ET",
+      "preMarketVolume": 5156,
+      "preMarketDollarVolume": 48466.4,
+      "relVolume": 0.003952232865928395,
+      "avgVolume50": 1304579,
+      "sharesOutstanding": 172393518,
+      "marketCap": 1620499069.2,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 20,
+      "float": {
+        "shares": 172393518,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-04"
+      },
+      "floatRotation": 0.000029908317086492777,
+      "daysUp": 0,
+      "priorRunPct": 6.459627329192541,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+        "subject": null,
+        "date": "2026-12-25"
+      },
+      "leads": [
+        "PR Newswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.7%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "5,156"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$9.40"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "172.4M"
+        }
+      ],
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -194,142 +262,6 @@
         }
       ],
       "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "MEGL",
-      "name": "Magic Empire Global Limited Class A Ordinary Shares",
-      "legalName": "Magic Empire Global Ltd",
-      "business": "Finance Services",
-      "sector": "Finance",
-      "preMarketPrice": 19,
-      "preMarketChangePct": 5.614230127848814,
-      "prevClose": 17.99,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 7:17 AM ET",
-      "preMarketVolume": 1399,
-      "preMarketDollarVolume": 26581,
-      "relVolume": 0.10090882862088864,
-      "avgVolume50": 13864,
-      "sharesOutstanding": 20256099,
-      "marketCap": 384865881,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 17,
-      "float": {
-        "shares": 20256099,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2024-12-31"
-      },
-      "floatRotation": 0.00006906561821207529,
-      "daysUp": 4,
-      "priorRunPct": 38.38355089576233,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "MEGL Enters into Strategic Cooperation with Texas-Based MUSTARD SEED FOREST INC Targeting USD 100 Million Timber Trade",
-        "subject": null,
-        "date": "2026-12-28"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "1,399"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$19.00"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "20.3M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "LGVN",
-      "name": "Longeveron Inc. Class A",
-      "legalName": "Longeveron Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 1.7947,
-      "preMarketChangePct": 6.19526627218935,
-      "prevClose": 1.69,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 7:56 AM ET",
-      "preMarketVolume": 2531,
-      "preMarketDollarVolume": 4542.3857,
-      "relVolume": 0.006853246830610267,
-      "avgVolume50": 369314,
-      "sharesOutstanding": 3373340.236686391,
-      "marketCap": 6054133.722781066,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 68,
-      "float": {
-        "shares": 3373340.236686391,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-28"
-      },
-      "floatRotation": 0.0007502949072478334,
-      "daysUp": 2,
-      "priorRunPct": 14.96598639455782,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,531"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.79"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "3.4M"
-        }
-      ],
-      "passed": 1,
       "quality": "low"
     }
   ]
