@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28T11:00:37.853Z",
+  "generatedAt": "2026-12-28T11:20:38.779Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-24",
   "universeChecked": 5927,
   "smallCapsInBand": 2859,
-  "investigated": 27,
-  "liveQuotes": 25,
+  "investigated": 33,
+  "liveQuotes": 27,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-24T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 0,
+    "edgarFilings": 9,
     "leads": {
-      "8-K": 0,
+      "8-K": 5,
       "PR Newswire": 2,
-      "GlobeNewswire": 0,
+      "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 6
+        "inWindow": 8
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 27,
-    "answered": 27,
+    "requested": 33,
+    "answered": 33,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -60,6 +60,74 @@
   "shortlist": [],
   "watchlist": [],
   "alsoRan": [
+    {
+      "symbol": "HCWB",
+      "name": "HCW Biologics Inc.",
+      "legalName": "HCW Biologics Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.09,
+      "preMarketChangePct": 11.170212765957444,
+      "prevClose": 1.88,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 28, 2026 6:18 AM ET",
+      "preMarketVolume": 39318,
+      "preMarketDollarVolume": 82174.62,
+      "relVolume": 0.2175245640435514,
+      "avgVolume50": 180752,
+      "sharesOutstanding": 3139938,
+      "marketCap": 6562470.42,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 262,
+      "float": {
+        "shares": 3139938,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-11"
+      },
+      "floatRotation": 0.012521903298727554,
+      "daysUp": 2,
+      "priorRunPct": 45.73643410852712,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "39,318"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.09"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "3.1M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "BTLN",
       "name": "Brightline Interactive Inc.",
@@ -123,74 +191,6 @@
           "name": "Float <10M",
           "ok": true,
           "detail": "2.9M"
-        }
-      ],
-      "passed": 2,
-      "quality": "low"
-    },
-    {
-      "symbol": "HCWB",
-      "name": "HCW Biologics Inc.",
-      "legalName": "HCW Biologics Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.01,
-      "preMarketChangePct": 6.914893617021272,
-      "prevClose": 1.88,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 5:54 AM ET",
-      "preMarketVolume": 36325,
-      "preMarketDollarVolume": 73013.24999999999,
-      "relVolume": 0.20096596441533152,
-      "avgVolume50": 180752,
-      "sharesOutstanding": 3139938,
-      "marketCap": 6311275.379999999,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 262,
-      "float": {
-        "shares": 3139938,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-11"
-      },
-      "floatRotation": 0.01156869976413547,
-      "daysUp": 2,
-      "priorRunPct": 45.73643410852712,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "6.9%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "36,325"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.01"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "3.1M"
         }
       ],
       "passed": 2,
