@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-27T11:00:42.636Z",
-  "marketStatus": "Market Closed",
+  "generatedAt": "2026-12-28T11:00:37.853Z",
+  "marketStatus": "Pre Market",
   "prevSession": "2026-12-24",
   "universeChecked": 5927,
   "smallCapsInBand": 2859,
-  "investigated": 34,
-  "liveQuotes": 0,
-  "feedIsLive": false,
+  "investigated": 27,
+  "liveQuotes": 25,
+  "feedIsLive": true,
   "discovery": {
     "since": "2026-12-24T20:30:00.000Z",
     "edgarOk": true,
     "edgarFilings": 0,
     "leads": {
       "8-K": 0,
-      "PR Newswire": 5,
-      "GlobeNewswire": 4,
+      "PR Newswire": 2,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 2
+        "inWindow": 6
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 34,
-    "answered": 34,
+    "requested": 27,
+    "answered": 27,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,6 +59,142 @@
   },
   "shortlist": [],
   "watchlist": [],
-  "alsoRan": [],
-  "frozenAfterPreMarket": true
+  "alsoRan": [
+    {
+      "symbol": "BTLN",
+      "name": "Brightline Interactive Inc.",
+      "legalName": "Brightline Interactive, Inc./NV",
+      "business": "Services-Computer Programming Services",
+      "sector": "Technology",
+      "preMarketPrice": 2.69,
+      "preMarketChangePct": 7.17,
+      "prevClose": 2.5100307921993092,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 28, 2026 4:19 AM ET",
+      "preMarketVolume": 220,
+      "preMarketDollarVolume": 591.8,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 2935642,
+      "marketCap": 7896876.9799999995,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 2935642,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-11"
+      },
+      "floatRotation": 0.00007494101801241431,
+      "daysUp": 2,
+      "priorRunPct": 9.195402298850583,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.2%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "220"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.69"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.9M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "HCWB",
+      "name": "HCW Biologics Inc.",
+      "legalName": "HCW Biologics Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.01,
+      "preMarketChangePct": 6.914893617021272,
+      "prevClose": 1.88,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 28, 2026 5:54 AM ET",
+      "preMarketVolume": 36325,
+      "preMarketDollarVolume": 73013.24999999999,
+      "relVolume": 0.20096596441533152,
+      "avgVolume50": 180752,
+      "sharesOutstanding": 3139938,
+      "marketCap": 6311275.379999999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 262,
+      "float": {
+        "shares": 3139938,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-11"
+      },
+      "floatRotation": 0.01156869976413547,
+      "daysUp": 2,
+      "priorRunPct": 45.73643410852712,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "6.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "36,325"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.01"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "3.1M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    }
+  ]
 }
