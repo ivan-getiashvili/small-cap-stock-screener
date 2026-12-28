@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-28T13:20:40.407Z",
+  "generatedAt": "2026-12-28T14:00:40.380Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-24",
   "universeChecked": 5924,
   "smallCapsInBand": 2858,
-  "investigated": 54,
-  "liveQuotes": 41,
+  "investigated": 57,
+  "liveQuotes": 46,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-24T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 36,
+    "edgarFilings": 45,
     "leads": {
-      "8-K": 22,
+      "8-K": 24,
       "PR Newswire": 2,
       "GlobeNewswire": 7,
       "prior-session gainer": 25
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 12
+        "inWindow": 20
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 54,
-    "answered": 54,
+    "requested": 57,
+    "answered": 57,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -66,17 +66,17 @@
       "legalName": "HCW Biologics Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.0132,
-      "preMarketChangePct": 7.085106382978723,
+      "preMarketPrice": 2.01,
+      "preMarketChangePct": 6.914893617021272,
       "prevClose": 1.88,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 8:17 AM ET",
-      "preMarketVolume": 55590,
-      "preMarketDollarVolume": 111913.788,
-      "relVolume": 0.3075484641940338,
+      "lastTradeAt": "Dec 28, 2026 8:52 AM ET",
+      "preMarketVolume": 61449,
+      "preMarketDollarVolume": 123512.48999999999,
+      "relVolume": 0.3399630432858281,
       "avgVolume50": 180752,
       "sharesOutstanding": 3139938,
-      "marketCap": 6321323.1816,
+      "marketCap": 6311275.379999999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 262,
       "float": {
@@ -84,7 +84,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-11"
       },
-      "floatRotation": 0.01770417122885866,
+      "floatRotation": 0.019570131639541927,
       "daysUp": 2,
       "priorRunPct": 45.73643410852712,
       "extended": true,
@@ -102,12 +102,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.1%"
+          "detail": "6.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "55,590"
+          "detail": "61,449"
         },
         {
           "name": "News catalyst",
@@ -126,74 +126,6 @@
         }
       ],
       "passed": 3,
-      "quality": "low"
-    },
-    {
-      "symbol": "AADX",
-      "name": "Applied Aerospace & Defense Inc.",
-      "legalName": "Applied Aerospace & Defense, Inc.",
-      "business": "Aircraft Parts & Auxiliary Equipment, NEC",
-      "sector": "Industrials",
-      "preMarketPrice": 9.4,
-      "preMarketChangePct": 9.684947491248543,
-      "prevClose": 8.57,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 8:11 AM ET",
-      "preMarketVolume": 5156,
-      "preMarketDollarVolume": 48466.4,
-      "relVolume": 0.003952232865928395,
-      "avgVolume50": 1304579,
-      "sharesOutstanding": 172393518,
-      "marketCap": 1620499069.2,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 20,
-      "float": {
-        "shares": 172393518,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-04"
-      },
-      "floatRotation": 0.000029908317086492777,
-      "daysUp": 0,
-      "priorRunPct": 6.459627329192541,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-        "subject": null,
-        "date": "2026-12-25"
-      },
-      "leads": [
-        "PR Newswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.7%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "5,156"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$9.40"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "172.4M"
-        }
-      ],
-      "passed": 2,
       "quality": "low"
     },
     {
@@ -262,6 +194,144 @@
         }
       ],
       "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "NMAD",
+      "name": "Nomad Power Solutions Inc.",
+      "legalName": "NOMAD POWER SOLUTIONS, INC.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 3.27,
+      "preMarketChangePct": 5.144694533762062,
+      "prevClose": 3.11,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 28, 2026 8:48 AM ET",
+      "preMarketVolume": 5564,
+      "preMarketDollarVolume": 18194.28,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 18419632,
+      "marketCap": 60232196.64,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 18419632,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-10-30"
+      },
+      "floatRotation": 0.00030206900984775377,
+      "daysUp": 1,
+      "priorRunPct": 1.6339869281045694,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Changed the rights of shareholders · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
+        "subject": "Changed the rights of shareholders · Amended the charter or bylaws · Regulation FD disclosure (company announcement)",
+        "date": "2026-12-28"
+      },
+      "leads": [
+        "8-K",
+        "8-K",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "5.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "5,564"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$3.27"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "18.4M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "LIS",
+      "name": "LIS Technologies Inc.",
+      "legalName": "LIS Technologies Inc",
+      "business": "Industrial Inorganic Chemicals",
+      "sector": "Basic Materials",
+      "preMarketPrice": 10.7,
+      "preMarketChangePct": 8.9058524173028,
+      "prevClose": 9.825,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 28, 2026 8:57 AM ET",
+      "preMarketVolume": 12371,
+      "preMarketDollarVolume": 132369.69999999998,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 74711408.04071248,
+      "marketCap": 799412066.0356234,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 74711408.04071248,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-28"
+      },
+      "floatRotation": 0.00016558381543630758,
+      "daysUp": 1,
+      "priorRunPct": 8.803986710963455,
+      "extended": false,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "12,371"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$10.70"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "74.7M"
+        }
+      ],
+      "passed": 1,
       "quality": "low"
     }
   ]
