@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-28T11:20:38.779Z",
+  "generatedAt": "2026-12-28T11:40:38.503Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-24",
   "universeChecked": 5927,
   "smallCapsInBand": 2859,
-  "investigated": 33,
+  "investigated": 32,
   "liveQuotes": 27,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-24T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 9,
+    "edgarFilings": 10,
     "leads": {
       "8-K": 5,
-      "PR Newswire": 2,
+      "PR Newswire": 1,
       "GlobeNewswire": 1,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 33,
-    "answered": 33,
+    "requested": 32,
+    "answered": 32,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,7 +57,76 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
+  "shortlist": [
+    {
+      "symbol": "SPPL",
+      "name": "SIMPPLE LTD. Ordinary Shares",
+      "legalName": "SIMPPLE LTD.",
+      "business": "Services-Facilities Support Management Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.8779,
+      "preMarketChangePct": 32.01,
+      "prevClose": 2.180062116506325,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 28, 2026 6:40 AM ET",
+      "preMarketVolume": 1617557.104782,
+      "preMarketDollarVolume": 4655167.591852117,
+      "relVolume": 17.11646302003111,
+      "avgVolume50": 94503,
+      "sharesOutstanding": 5786184,
+      "marketCap": 16652058.9336,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 35,
+      "float": {
+        "shares": 5786184,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.2795550754663177,
+      "daysUp": 0,
+      "priorRunPct": -14.457831325301216,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+        "subject": "Hot-sector announcement",
+        "date": "2026-12-28"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "32.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "1,617,557"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.88"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "5.8M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    }
+  ],
   "watchlist": [],
   "alsoRan": [
     {
@@ -66,17 +135,17 @@
       "legalName": "HCW Biologics Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 2.09,
-      "preMarketChangePct": 11.170212765957444,
+      "preMarketPrice": 2.02,
+      "preMarketChangePct": 7.446808510638305,
       "prevClose": 1.88,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 28, 2026 6:18 AM ET",
-      "preMarketVolume": 39318,
-      "preMarketDollarVolume": 82174.62,
-      "relVolume": 0.2175245640435514,
+      "lastTradeAt": "Dec 28, 2026 6:40 AM ET",
+      "preMarketVolume": 44158,
+      "preMarketDollarVolume": 89199.16,
+      "relVolume": 0.24430158449145792,
       "avgVolume50": 180752,
       "sharesOutstanding": 3139938,
-      "marketCap": 6562470.42,
+      "marketCap": 6342674.76,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 262,
       "float": {
@@ -84,7 +153,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-11"
       },
-      "floatRotation": 0.012521903298727554,
+      "floatRotation": 0.014063335008525645,
       "daysUp": 2,
       "priorRunPct": 45.73643410852712,
       "extended": true,
@@ -101,13 +170,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "11.2%"
+          "ok": false,
+          "detail": "7.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "39,318"
+          "detail": "44,158"
         },
         {
           "name": "News catalyst",
@@ -117,7 +186,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.09"
+          "detail": "$2.02"
         },
         {
           "name": "Float <10M",
@@ -125,7 +194,7 @@
           "detail": "3.1M"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
