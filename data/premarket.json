@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-29T14:00:42.138Z",
+  "generatedAt": "2026-12-29T14:20:39.984Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-28",
   "universeChecked": 5985,
   "smallCapsInBand": 2875,
-  "investigated": 86,
-  "liveQuotes": 66,
+  "investigated": 87,
+  "liveQuotes": 67,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-28T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 130,
+    "edgarFilings": 136,
     "leads": {
-      "8-K": 53,
-      "PR Newswire": 2,
+      "8-K": 55,
+      "PR Newswire": 1,
       "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 86,
-    "answered": 86,
+    "requested": 87,
+    "answered": 87,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -57,7 +57,76 @@
     "floatIdeal": 10000000,
     "floatStretch": 20000000
   },
-  "shortlist": [],
+  "shortlist": [
+    {
+      "symbol": "CLRO",
+      "name": "ClearOne Inc.",
+      "legalName": "CLEARONE INC",
+      "business": "Telephone & Telegraph Apparatus",
+      "sector": "Utilities",
+      "preMarketPrice": 4.47,
+      "preMarketChangePct": 15.50387596899224,
+      "prevClose": 3.87,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 29, 2026 9:20 AM ET",
+      "preMarketVolume": 56724,
+      "preMarketDollarVolume": 253556.28,
+      "relVolume": 0.01001455998805117,
+      "avgVolume50": 5664153,
+      "sharesOutstanding": 2675412,
+      "marketCap": 11959091.639999999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 166,
+      "float": {
+        "shares": 2675412,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-10"
+      },
+      "floatRotation": 0.021201968145466942,
+      "daysUp": 0,
+      "priorRunPct": -1.5267175572519098,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "ClearOne, Inc. and Vivani Medical, Inc. Announce Engagement of William Rosellini, JD, MBA, to Serve as Vice President of IP Strategy for Cortigent",
+        "subject": null,
+        "date": "2026-12-29"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.5%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "56,724"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$4.47"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "2.7M"
+        }
+      ],
+      "passed": 5,
+      "quality": "medium"
+    }
+  ],
   "watchlist": [
     {
       "symbol": "SGLY",
@@ -65,17 +134,17 @@
       "legalName": "Singularity Future Technology Ltd.",
       "business": "Arrangement of  Transportation of  Freight & Cargo",
       "sector": "Industrials",
-      "preMarketPrice": 6.42,
-      "preMarketChangePct": 26.129666011787823,
+      "preMarketPrice": 6.63,
+      "preMarketChangePct": 30.25540275049116,
       "prevClose": 5.09,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 2693259.285477,
-      "preMarketDollarVolume": 17290724.61276234,
-      "relVolume": 1.0789419796927655,
+      "lastTradeAt": "Dec 29, 2026 9:20 AM ET",
+      "preMarketVolume": 3821683.285477,
+      "preMarketDollarVolume": 25337760.18271251,
+      "relVolume": 1.530997981525949,
       "avgVolume50": 2496204,
       "sharesOutstanding": 5599867,
-      "marketCap": 35951146.14,
+      "marketCap": 37127118.21,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -83,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 0.4809505806971844,
+      "floatRotation": 0.6824596522519195,
       "daysUp": 4,
       "priorRunPct": 204.79041916167665,
       "extended": true,
@@ -101,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "26.1%"
+          "detail": "30.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,693,259"
+          "detail": "3,821,683"
         },
         {
           "name": "News catalyst",
@@ -116,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$6.42"
+          "detail": "$6.63"
         },
         {
           "name": "Float <10M",
@@ -135,17 +204,17 @@
       "legalName": "Biddance AI Systems, Inc.",
       "business": "Services-Prepackaged Software",
       "sector": "Technology",
-      "preMarketPrice": 2.8,
-      "preMarketChangePct": 16.18257261410787,
+      "preMarketPrice": 2.8001,
+      "preMarketChangePct": 16.18672199170124,
       "prevClose": 2.41,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 5776484.476595,
-      "preMarketDollarVolume": 16174156.534466,
+      "lastTradeAt": "Dec 29, 2026 9:20 AM ET",
+      "preMarketVolume": 5891369.476595,
+      "preMarketDollarVolume": 16496423.67141366,
       "relVolume": null,
       "avgVolume50": null,
       "sharesOutstanding": 10987679,
-      "marketCap": 30765501.2,
+      "marketCap": 30766599.9679,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": null,
       "float": {
@@ -153,7 +222,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2022-12-31"
       },
-      "floatRotation": 0.5257238108789855,
+      "floatRotation": 0.5361796132372452,
       "daysUp": 1,
       "priorRunPct": 81.203007518797,
       "extended": true,
@@ -176,7 +245,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "5,776,484"
+          "detail": "5,891,369"
         },
         {
           "name": "News catalyst",
@@ -198,38 +267,38 @@
       "quality": "low"
     },
     {
-      "symbol": "ONMD",
-      "name": "OneMedNet Corp Class A",
-      "legalName": "OneMedNet Corp",
-      "business": "Services-Commercial Physical & Biological Research",
-      "sector": "Health Care",
-      "preMarketPrice": 6.5,
-      "preMarketChangePct": 7.260726072607268,
-      "prevClose": 6.06,
+      "symbol": "GITS",
+      "name": "Global Interactive Technologies Inc.",
+      "legalName": "Global Interactive Technologies, Inc.",
+      "business": "Services-Computer Programming, Data Processing, Etc.",
+      "sector": "Technology",
+      "preMarketPrice": 1.2427,
+      "preMarketChangePct": 13.48858447488584,
+      "prevClose": 1.095,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 717,
-      "preMarketDollarVolume": 4660.5,
-      "relVolume": 0.00059015065714963,
-      "avgVolume50": 1214944,
-      "sharesOutstanding": 6201813,
-      "marketCap": 40311784.5,
+      "lastTradeAt": "Dec 29, 2026 9:17 AM ET",
+      "preMarketVolume": 14927,
+      "preMarketDollarVolume": 18549.7829,
+      "relVolume": 0.1479473506848772,
+      "avgVolume50": 100894,
+      "sharesOutstanding": 4867464,
+      "marketCap": 6048797.5128,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 149,
+      "bestPriorSpikePct": 118,
       "float": {
-        "shares": 6201813,
+        "shares": 4867464,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-16"
+        "asOf": "2026-11-19"
       },
-      "floatRotation": 0.00011561135429268829,
+      "floatRotation": 0.0030666893478821827,
       "daysUp": 0,
-      "priorRunPct": -2.4154589371980735,
+      "priorRunPct": -13.095238095238098,
       "extended": false,
       "catalyst": {
         "found": true,
         "kind": "news",
-        "headline": "OneMedNet Receives Customer Acceptance on Full $11.5+ Million Foundational AI Model Data Delivery, Demonstrating Ability to Deliver at Scale",
-        "subject": "FDA / clinical",
+        "headline": "Global Interactive Technologies Launches Monthly Subscriptions for Official Fan Clubs on Faning",
+        "subject": null,
         "date": "2026-12-29"
       },
       "leads": [
@@ -238,13 +307,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "7.3%"
+          "ok": true,
+          "detail": "13.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "717"
+          "detail": "14,927"
         },
         {
           "name": "News catalyst",
@@ -253,13 +322,13 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$6.50"
+          "ok": false,
+          "detail": "$1.24"
         },
         {
           "name": "Float <10M",
           "ok": true,
-          "detail": "6.2M"
+          "detail": "4.9M"
         }
       ],
       "passed": 3,
@@ -271,17 +340,17 @@
       "legalName": "Critical Metals Corp.",
       "business": "Metal Mining",
       "sector": "Basic Materials",
-      "preMarketPrice": 3.7117,
-      "preMarketChangePct": 5.746438746438753,
+      "preMarketPrice": 3.74,
+      "preMarketChangePct": 6.552706552706565,
       "prevClose": 3.51,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 3491252.408377,
-      "preMarketDollarVolume": 12958481.56417291,
-      "relVolume": 0.5259729771544464,
+      "lastTradeAt": "Dec 29, 2026 9:20 AM ET",
+      "preMarketVolume": 4681749.045639,
+      "preMarketDollarVolume": 17509741.43068986,
+      "relVolume": 0.7053266838903458,
       "avgVolume50": 6637703,
       "sharesOutstanding": 146993753,
-      "marketCap": 545596713.0101,
+      "marketCap": 549756636.22,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 55,
       "float": {
@@ -289,7 +358,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-06-30"
       },
-      "floatRotation": 0.023751025721324363,
+      "floatRotation": 0.031849986479622706,
       "daysUp": 4,
       "priorRunPct": 40.39999999999999,
       "extended": true,
@@ -307,12 +376,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.7%"
+          "detail": "6.6%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,491,252"
+          "detail": "4,681,749"
         },
         {
           "name": "News catalyst",
@@ -322,7 +391,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.71"
+          "detail": "$3.74"
         },
         {
           "name": "Float <10M",
@@ -334,90 +403,22 @@
       "quality": "low"
     },
     {
-      "symbol": "CMND",
-      "name": "Clearmind Medicine Inc. Common Shares",
-      "legalName": "Clearmind Medicine Inc.",
-      "business": "Pharmaceutical Preparations",
-      "sector": "Health Care",
-      "preMarketPrice": 2.9,
-      "preMarketChangePct": 5.4545454545454515,
-      "prevClose": 2.75,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 8:48 AM ET",
-      "preMarketVolume": 687,
-      "preMarketDollarVolume": 1992.3,
-      "relVolume": 0.0008644282128229809,
-      "avgVolume50": 794745,
-      "sharesOutstanding": 158076,
-      "marketCap": 458420.39999999997,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 58,
-      "float": {
-        "shares": 158076,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-01-19"
-      },
-      "floatRotation": 0.00434601077962499,
-      "daysUp": 0,
-      "priorRunPct": -23.82271468144044,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Clearmind Completes Dosing of First Cohort of Alcohol Use Disorder Patients in Its Phase I/IIa Clinical Trial of CMND-100",
-        "subject": "FDA / clinical",
-        "date": "2026-12-29"
-      },
-      "leads": [
-        "GlobeNewswire"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "5.5%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "687"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.90"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.2M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
-    {
       "symbol": "RGTIW",
       "name": "Rigetti Computing Inc. Warrants",
       "legalName": "Rigetti Computing, Inc.",
       "business": "Services-Computer Programming Services",
       "sector": "Technology",
-      "preMarketPrice": 1.45,
-      "preMarketChangePct": 10.68702290076335,
+      "preMarketPrice": 1.62,
+      "preMarketChangePct": 23.664122137404583,
       "prevClose": 1.31,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 8:23 AM ET",
-      "preMarketVolume": 15995,
-      "preMarketDollarVolume": 23192.75,
-      "relVolume": 0.2142637071171183,
+      "lastTradeAt": "Dec 29, 2026 9:19 AM ET",
+      "preMarketVolume": 17545,
+      "preMarketDollarVolume": 28422.9,
+      "relVolume": 0.23502699227069965,
       "avgVolume50": 74651,
       "sharesOutstanding": 342783018,
-      "marketCap": 497035376.09999996,
+      "marketCap": 555308489.1600001,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 44,
       "float": {
@@ -425,7 +426,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-06"
       },
-      "floatRotation": 0.000046662171578173105,
+      "floatRotation": 0.00005118398251572661,
       "daysUp": 0,
       "priorRunPct": -51.66051660516605,
       "extended": false,
@@ -443,12 +444,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "10.7%"
+          "detail": "23.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "15,995"
+          "detail": "17,545"
         },
         {
           "name": "News catalyst",
@@ -458,7 +459,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.45"
+          "detail": "$1.62"
         },
         {
           "name": "Float <10M",
@@ -470,33 +471,33 @@
       "quality": "low"
     },
     {
-      "symbol": "CLRO",
-      "name": "ClearOne Inc.",
-      "legalName": "CLEARONE INC",
-      "business": "Telephone & Telegraph Apparatus",
-      "sector": "Utilities",
-      "preMarketPrice": 4.2525,
-      "preMarketChangePct": 9.883720930232565,
-      "prevClose": 3.87,
+      "symbol": "XRX",
+      "name": "Xerox Holdings Corporation",
+      "legalName": "Xerox Holdings Corp",
+      "business": "Computer Peripheral Equipment, NEC",
+      "sector": "Technology",
+      "preMarketPrice": 1.9604,
+      "preMarketChangePct": 10.75706214689265,
+      "prevClose": 1.77,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 8754,
-      "preMarketDollarVolume": 37226.385,
-      "relVolume": 0.0015455090990656502,
-      "avgVolume50": 5664153,
-      "sharesOutstanding": 2675412,
-      "marketCap": 11377189.530000001,
+      "lastTradeAt": "Dec 29, 2026 9:20 AM ET",
+      "preMarketVolume": 13167229.801497,
+      "preMarketDollarVolume": 25813037.302854717,
+      "relVolume": 4.275877031955022,
+      "avgVolume50": 3079422,
+      "sharesOutstanding": 133208753,
+      "marketCap": 261142439.3812,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 166,
+      "bestPriorSpikePct": 43,
       "float": {
-        "shares": 2675412,
+        "shares": 133208753,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-10"
+        "asOf": "2026-10-30"
       },
-      "floatRotation": 0.00327201941233724,
-      "daysUp": 0,
-      "priorRunPct": -1.5267175572519098,
-      "extended": false,
+      "floatRotation": 0.09884658106135863,
+      "daysUp": 2,
+      "priorRunPct": 136,
+      "extended": true,
       "catalyst": {
         "found": false,
         "kind": null,
@@ -505,18 +506,18 @@
         "date": null
       },
       "leads": [
-        "8-K"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.9%"
+          "ok": true,
+          "detail": "10.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "8,754"
+          "ok": true,
+          "detail": "13,167,230"
         },
         {
           "name": "News catalyst",
@@ -525,13 +526,13 @@
         },
         {
           "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$4.25"
+          "ok": false,
+          "detail": "$1.96"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "2.7M"
+          "ok": false,
+          "detail": "133.2M"
         }
       ],
       "passed": 2,
@@ -607,17 +608,17 @@
       "legalName": "Beachbody Company, Inc.",
       "business": "Retail-Nonstore Retailers",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 3.1223,
-      "preMarketChangePct": 7.665517241379316,
+      "preMarketPrice": 3.145,
+      "preMarketChangePct": 8.44827586206897,
       "prevClose": 2.9,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 37040,
-      "preMarketDollarVolume": 115649.992,
-      "relVolume": 0.804465391047499,
+      "lastTradeAt": "Dec 29, 2026 9:19 AM ET",
+      "preMarketVolume": 47853,
+      "preMarketDollarVolume": 150497.685,
+      "relVolume": 1.0393110787741893,
       "avgVolume50": 46043,
       "sharesOutstanding": 7305058.9655172415,
-      "marketCap": 22808585.608034484,
+      "marketCap": 22974410.446551725,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 31,
       "float": {
@@ -625,7 +626,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-12-29"
       },
-      "floatRotation": 0.00507045872933311,
+      "floatRotation": 0.006550665809254248,
       "daysUp": 3,
       "priorRunPct": 61.11111111111111,
       "extended": true,
@@ -643,12 +644,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "7.7%"
+          "detail": "8.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "37,040"
+          "detail": "47,853"
         },
         {
           "name": "News catalyst",
@@ -658,12 +659,80 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.12"
+          "detail": "$3.15"
         },
         {
           "name": "Float <10M",
           "ok": true,
           "detail": "7.3M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "BFRG",
+      "name": "Bullfrog AI Holdings Inc.",
+      "legalName": "BullFrog AI Holdings, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 2.04,
+      "preMarketChangePct": 7.368421052631585,
+      "prevClose": 1.9,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 29, 2026 9:18 AM ET",
+      "preMarketVolume": 1904,
+      "preMarketDollarVolume": 3884.16,
+      "relVolume": 0.015241754723022735,
+      "avgVolume50": 124920,
+      "sharesOutstanding": 18693280,
+      "marketCap": 38134291.2,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 107,
+      "float": {
+        "shares": 18693280,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 0.00010185478417912747,
+      "daysUp": 0,
+      "priorRunPct": -7.766990291262142,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "BullFrog AI Releases Updated Corporate Presentation Highlighting Commercial Progress and 2027 Growth Strategy",
+        "subject": "Hot-sector announcement",
+        "date": "2026-12-29"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "7.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1,904"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.04"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "18.7M"
         }
       ],
       "passed": 2,
@@ -738,33 +807,33 @@
       "quality": "low"
     },
     {
-      "symbol": "XRX",
-      "name": "Xerox Holdings Corporation",
-      "legalName": "Xerox Holdings Corp",
-      "business": "Computer Peripheral Equipment, NEC",
-      "sector": "Technology",
-      "preMarketPrice": 1.9422,
-      "preMarketChangePct": 9.72881355932203,
-      "prevClose": 1.77,
+      "symbol": "COOT",
+      "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
+      "legalName": "Australian Oilseeds Holdings Ltd",
+      "business": "Fats & Oils",
+      "sector": "Consumer Staples",
+      "preMarketPrice": 1.809,
+      "preMarketChangePct": 8.975903614457833,
+      "prevClose": 1.66,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 9:00 AM ET",
-      "preMarketVolume": 11952175.310824,
-      "preMarketDollarVolume": 23213514.88868237,
-      "relVolume": 3.881304774345315,
-      "avgVolume50": 3079422,
-      "sharesOutstanding": 133208753,
-      "marketCap": 258718040.0766,
+      "lastTradeAt": "Dec 29, 2026 9:20 AM ET",
+      "preMarketVolume": 656376.814863,
+      "preMarketDollarVolume": 1187385.658087167,
+      "relVolume": 0.2870262586978937,
+      "avgVolume50": 2286818,
+      "sharesOutstanding": 48868604,
+      "marketCap": 88403304.63599999,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": 43,
+      "bestPriorSpikePct": 174,
       "float": {
-        "shares": 133208753,
+        "shares": 48868604,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-10-30"
+        "asOf": "2026-06-30"
       },
-      "floatRotation": 0.089725149749161,
-      "daysUp": 2,
-      "priorRunPct": 136,
-      "extended": true,
+      "floatRotation": 0.013431462352863608,
+      "daysUp": 1,
+      "priorRunPct": 45.6140350877193,
+      "extended": false,
       "catalyst": {
         "found": false,
         "kind": null,
@@ -779,12 +848,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.7%"
+          "detail": "9.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "11,952,175"
+          "detail": "656,377"
         },
         {
           "name": "News catalyst",
@@ -794,12 +863,12 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.94"
+          "detail": "$1.81"
         },
         {
           "name": "Float <10M",
           "ok": false,
-          "detail": "133.2M"
+          "detail": "48.9M"
         }
       ],
       "passed": 1,
