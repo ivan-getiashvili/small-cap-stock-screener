@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T12:20:41.850Z",
+  "generatedAt": "2026-12-29T12:40:40.363Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-28",
   "universeChecked": 5985,
   "smallCapsInBand": 2875,
-  "investigated": 77,
-  "liveQuotes": 51,
+  "investigated": 78,
+  "liveQuotes": 56,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-28T20:30:00.000Z",
@@ -14,7 +14,7 @@
     "leads": {
       "8-K": 49,
       "PR Newswire": 2,
-      "GlobeNewswire": 1,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 15
+        "inWindow": 16
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 77,
-    "answered": 77,
+    "requested": 78,
+    "answered": 78,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -58,93 +58,24 @@
     "floatStretch": 20000000
   },
   "shortlist": [],
-  "watchlist": [],
-  "alsoRan": [
-    {
-      "symbol": "BDAI",
-      "name": "Biddance AI Systems Inc. Class A Ordinary Share",
-      "legalName": "Biddance AI Systems, Inc.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.87,
-      "preMarketChangePct": 19.087136929460577,
-      "prevClose": 2.41,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 7:20 AM ET",
-      "preMarketVolume": 4258129.476595,
-      "preMarketDollarVolume": 12220831.59782765,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 10987679,
-      "marketCap": 31534638.73,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
-      "float": {
-        "shares": 10987679,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2022-12-31"
-      },
-      "floatRotation": 0.3875367560878872,
-      "daysUp": 1,
-      "priorRunPct": 81.203007518797,
-      "extended": true,
-      "catalyst": {
-        "found": false,
-        "kind": null,
-        "headline": null,
-        "subject": null,
-        "date": null
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "19.1%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": true,
-          "detail": "4,258,129"
-        },
-        {
-          "name": "News catalyst",
-          "ok": false,
-          "detail": "none found"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.87"
-        },
-        {
-          "name": "Float <10M",
-          "ok": false,
-          "detail": "11.0M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
+  "watchlist": [
     {
       "symbol": "SGLY",
       "name": "Compower Ltd.",
       "legalName": "Singularity Future Technology Ltd.",
       "business": "Arrangement of  Transportation of  Freight & Cargo",
       "sector": "Industrials",
-      "preMarketPrice": 5.74,
-      "preMarketChangePct": 12.770137524557965,
+      "preMarketPrice": 6.08,
+      "preMarketChangePct": 19.449901768172893,
       "prevClose": 5.09,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 7:20 AM ET",
-      "preMarketVolume": 48831.222006,
-      "preMarketDollarVolume": 280291.21431444003,
-      "relVolume": 0.01956219203478562,
+      "lastTradeAt": "Dec 29, 2026 7:40 AM ET",
+      "preMarketVolume": 715388.222006,
+      "preMarketDollarVolume": 4349560.38979648,
+      "relVolume": 0.28659044773824577,
       "avgVolume50": 2496204,
       "sharesOutstanding": 5599867,
-      "marketCap": 32143236.580000002,
+      "marketCap": 34047191.36,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -152,7 +83,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 0.008720068174119137,
+      "floatRotation": 0.12775093087139391,
       "daysUp": 4,
       "priorRunPct": 204.79041916167665,
       "extended": true,
@@ -170,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.8%"
+          "detail": "19.4%"
         },
         {
           "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "48,831"
+          "ok": true,
+          "detail": "715,388"
         },
         {
           "name": "News catalyst",
@@ -185,12 +116,150 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.74"
+          "detail": "$6.08"
         },
         {
           "name": "Float <10M",
           "ok": true,
           "detail": "5.6M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    },
+    {
+      "symbol": "NEXR",
+      "name": "Nexera Technologies Ltd Ordinary Shares",
+      "legalName": "Nexera Technologies Ltd",
+      "business": "Retail-Miscellaneous Retail",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.5984,
+      "preMarketChangePct": 11.000000000000007,
+      "prevClose": 1.44,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 29, 2026 7:40 AM ET",
+      "preMarketVolume": 2052800,
+      "preMarketDollarVolume": 3281195.52,
+      "relVolume": 1.2958066187893222,
+      "avgVolume50": 1584187,
+      "sharesOutstanding": 250727,
+      "marketCap": 400762.0368,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 96,
+      "float": {
+        "shares": 250727,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 8.18739106677781,
+      "daysUp": 3,
+      "priorRunPct": 14.741035856573712,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Nexera Enters into Non-Binding MoU for Majority Investment in an FDA-Cleared Digital Platform for Personalized Insulin Management",
+        "subject": "FDA / clinical",
+        "date": "2026-12-29"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "2,052,800"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.60"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "0.3M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
+  "alsoRan": [
+    {
+      "symbol": "BDAI",
+      "name": "Biddance AI Systems Inc. Class A Ordinary Share",
+      "legalName": "Biddance AI Systems, Inc.",
+      "business": "Services-Prepackaged Software",
+      "sector": "Technology",
+      "preMarketPrice": 2.7928,
+      "preMarketChangePct": 15.883817427385893,
+      "prevClose": 2.41,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 29, 2026 7:40 AM ET",
+      "preMarketVolume": 5014575.476595,
+      "preMarketDollarVolume": 14004706.391034517,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 10987679,
+      "marketCap": 30686389.9112,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 10987679,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2022-12-31"
+      },
+      "floatRotation": 0.4563816868507899,
+      "daysUp": 1,
+      "priorRunPct": 81.203007518797,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "15.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "5,014,575"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.79"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "11.0M"
         }
       ],
       "passed": 3,
@@ -202,17 +271,17 @@
       "legalName": "Cytosorbents Corp",
       "business": "Surgical & Medical Instruments & Apparatus",
       "sector": "Health Care",
-      "preMarketPrice": 3.34,
-      "preMarketChangePct": 6.031746031746031,
+      "preMarketPrice": 3.3313,
+      "preMarketChangePct": 5.755555555555563,
       "prevClose": 3.15,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 7:10 AM ET",
-      "preMarketVolume": 285,
-      "preMarketDollarVolume": 951.9,
-      "relVolume": 0.001345297830058202,
+      "lastTradeAt": "Dec 29, 2026 7:36 AM ET",
+      "preMarketVolume": 311,
+      "preMarketDollarVolume": 1036.0343,
+      "relVolume": 0.0014680267549056166,
       "avgVolume50": 211849,
       "sharesOutstanding": 3152889,
-      "marketCap": 10530649.26,
+      "marketCap": 10503219.1257,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 20,
       "float": {
@@ -220,7 +289,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-17"
       },
-      "floatRotation": 0.00009039328691875927,
+      "floatRotation": 0.0000986396920411724,
       "daysUp": 0,
       "priorRunPct": -8.959537572254336,
       "extended": false,
@@ -238,12 +307,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.0%"
+          "detail": "5.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "285"
+          "detail": "311"
         },
         {
           "name": "News catalyst",
@@ -253,7 +322,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.34"
+          "detail": "$3.33"
         },
         {
           "name": "Float <10M",
@@ -270,17 +339,17 @@
       "legalName": "Xerox Holdings Corp",
       "business": "Computer Peripheral Equipment, NEC",
       "sector": "Technology",
-      "preMarketPrice": 1.99,
-      "preMarketChangePct": 12.429378531073445,
+      "preMarketPrice": 1.9989,
+      "preMarketChangePct": 12.932203389830502,
       "prevClose": 1.77,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 29, 2026 7:20 AM ET",
-      "preMarketVolume": 6843802.874993,
-      "preMarketDollarVolume": 13619167.72123607,
-      "relVolume": 2.2224309870465953,
+      "lastTradeAt": "Dec 29, 2026 7:40 AM ET",
+      "preMarketVolume": 7970600.63551,
+      "preMarketDollarVolume": 15932433.610320939,
+      "relVolume": 2.5883430837053187,
       "avgVolume50": 3079422,
       "sharesOutstanding": 133208753,
-      "marketCap": 265085418.47,
+      "marketCap": 266270976.3717,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 43,
       "float": {
@@ -288,7 +357,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-10-30"
       },
-      "floatRotation": 0.05137652534734711,
+      "floatRotation": 0.05983541213324023,
       "daysUp": 2,
       "priorRunPct": 136,
       "extended": true,
@@ -306,12 +375,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "12.4%"
+          "detail": "12.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "6,843,803"
+          "detail": "7,970,601"
         },
         {
           "name": "News catalyst",
@@ -321,7 +390,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.99"
+          "detail": "$2.00"
         },
         {
           "name": "Float <10M",
