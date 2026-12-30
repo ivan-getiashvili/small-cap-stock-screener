@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-30T14:00:43.361Z",
+  "generatedAt": "2026-12-30T14:20:48.386Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-29",
   "universeChecked": 5958,
   "smallCapsInBand": 2871,
-  "investigated": 70,
+  "investigated": 68,
   "liveQuotes": 57,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-29T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 103,
+    "edgarFilings": 109,
     "leads": {
-      "8-K": 40,
+      "8-K": 44,
       "PR Newswire": 1,
-      "GlobeNewswire": 6,
+      "GlobeNewswire": 0,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -35,15 +35,15 @@
       {
         "name": "GlobeNewswire",
         "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
-        "ok": true,
-        "items": 20,
-        "inWindow": 20
+        "ok": false,
+        "items": 0,
+        "inWindow": 0
       }
     ]
   },
   "fetch": {
-    "requested": 70,
-    "answered": 70,
+    "requested": 68,
+    "answered": 68,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "Compower Ltd.",
       "business": "Arrangement of  Transportation of  Freight & Cargo",
       "sector": "Industrials",
-      "preMarketPrice": 8.3527,
-      "preMarketChangePct": 34.50402576489534,
+      "preMarketPrice": 8.2,
+      "preMarketChangePct": 32.04508856682769,
       "prevClose": 6.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 9:00 AM ET",
-      "preMarketVolume": 3204170.371806,
-      "preMarketDollarVolume": 26763473.864583977,
-      "relVolume": 1.2836171930683549,
+      "lastTradeAt": "Dec 30, 2026 9:20 AM ET",
+      "preMarketVolume": 3299990.371806,
+      "preMarketDollarVolume": 27059921.048809197,
+      "relVolume": 1.3220034788046169,
       "avgVolume50": 2496204,
       "sharesOutstanding": 5599867,
-      "marketCap": 46774009.090900004,
+      "marketCap": 45918909.4,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 0.5721868701178081,
+      "floatRotation": 0.5892979907926384,
       "daysUp": 5,
       "priorRunPct": 288.12499999999994,
       "extended": true,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "34.5%"
+          "detail": "32.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "3,204,170"
+          "detail": "3,299,990"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$8.35"
+          "detail": "$8.20"
         },
         {
           "name": "Float <10M",
@@ -128,24 +128,93 @@
       "quality": "high"
     }
   ],
-  "watchlist": [
+  "watchlist": [],
+  "alsoRan": [
+    {
+      "symbol": "SIND",
+      "name": "Sinda Ltd.",
+      "legalName": "Sinda Ltd.",
+      "business": "Gold and Silver Ores",
+      "sector": "Basic Materials",
+      "preMarketPrice": 11.78,
+      "preMarketChangePct": 12.835249042145595,
+      "prevClose": 10.44,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 30, 2026 9:08 AM ET",
+      "preMarketVolume": 1,
+      "preMarketDollarVolume": 11.78,
+      "relVolume": null,
+      "avgVolume50": null,
+      "sharesOutstanding": 158790885,
+      "marketCap": 1870556625.3,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": null,
+      "float": {
+        "shares": 158790885,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-02"
+      },
+      "floatRotation": 6.2975906960906474e-9,
+      "daysUp": 0,
+      "priorRunPct": -6.199460916442059,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Executive or board change",
+        "subject": "Executive or board change",
+        "date": "2026-12-29"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "12.8%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "1"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$11.78"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "158.8M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "FRMI",
       "name": "Fermi Inc.",
       "legalName": "Fermi Inc.",
       "business": "Real Estate Investment Trusts",
       "sector": "Real Estate",
-      "preMarketPrice": 2.2973,
-      "preMarketChangePct": 10.447115384615376,
+      "preMarketPrice": 2.19,
+      "preMarketChangePct": 5.288461538461532,
       "prevClose": 2.08,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 9:00 AM ET",
-      "preMarketVolume": 2079838.112947,
-      "preMarketDollarVolume": 4778012.096873143,
-      "relVolume": 0.11181607925038471,
+      "lastTradeAt": "Dec 30, 2026 9:20 AM ET",
+      "preMarketVolume": 2802329.064273,
+      "preMarketDollarVolume": 6137100.650757871,
+      "relVolume": 0.15065857615832198,
       "avgVolume50": 18600528,
       "sharesOutstanding": 646953440,
-      "marketCap": 1486246137.712,
+      "marketCap": 1416828033.6,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 25,
       "float": {
@@ -153,7 +222,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-05"
       },
-      "floatRotation": 0.003214818848396571,
+      "floatRotation": 0.004331577654603707,
       "daysUp": 0,
       "priorRunPct": 1.960784313725492,
       "extended": false,
@@ -170,13 +239,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.4%"
+          "ok": false,
+          "detail": "5.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,079,838"
+          "detail": "2,802,329"
         },
         {
           "name": "News catalyst",
@@ -186,7 +255,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.30"
+          "detail": "$2.19"
         },
         {
           "name": "Float <10M",
@@ -194,25 +263,23 @@
           "detail": "647.0M"
         }
       ],
-      "passed": 4,
-      "quality": "medium"
-    }
-  ],
-  "alsoRan": [
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "CRAC",
       "name": "Crown Reserve Acquisition Corp. I Class A Ordinary Shares",
       "legalName": "Crown Reserve Acquisition Corp. I",
       "business": "Retail-Auto Dealers & Gasoline Stations",
       "sector": null,
-      "preMarketPrice": 11.5,
-      "preMarketChangePct": 11.111111111111114,
+      "preMarketPrice": 11,
+      "preMarketChangePct": 6.28019323671498,
       "prevClose": 10.35,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 8:57 AM ET",
-      "preMarketVolume": 5471.347826,
-      "preMarketDollarVolume": 62920.499999,
-      "relVolume": 0.12637950306054097,
+      "lastTradeAt": "Dec 30, 2026 9:15 AM ET",
+      "preMarketVolume": 6447.347826,
+      "preMarketDollarVolume": 70920.826086,
+      "relVolume": 0.14892356330122652,
       "avgVolume50": 43293,
       "sharesOutstanding": null,
       "marketCap": null,
@@ -236,13 +303,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "11.1%"
+          "ok": false,
+          "detail": "6.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "5,471"
+          "detail": "6,447"
         },
         {
           "name": "News catalyst",
@@ -252,7 +319,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$11.50"
+          "detail": "$11.00"
         },
         {
           "name": "Float <10M",
@@ -260,75 +327,75 @@
           "detail": "unknown"
         }
       ],
-      "passed": 3,
+      "passed": 2,
       "quality": "low"
     },
     {
-      "symbol": "GIXI",
-      "name": "Gix Internet Ltd. Ordinary Shares",
-      "legalName": "Gix Internet Ltd.",
-      "business": "Services-Prepackaged Software",
-      "sector": "Technology",
-      "preMarketPrice": 2.9,
-      "preMarketChangePct": 6.0329067641681915,
-      "prevClose": 2.735,
+      "symbol": "AUC",
+      "name": "ATIF Holdings Limited Ordinary Shares",
+      "legalName": "ATIF Holdings Ltd",
+      "business": "Services-Management Consulting Services",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 2.63,
+      "preMarketChangePct": 7.346938775510193,
+      "prevClose": 2.45,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 8:12 AM ET",
-      "preMarketVolume": 1416,
-      "preMarketDollarVolume": 4106.4,
-      "relVolume": null,
-      "avgVolume50": null,
-      "sharesOutstanding": 2492351.005484461,
-      "marketCap": 7227817.915904936,
+      "lastTradeAt": "Dec 30, 2026 9:19 AM ET",
+      "preMarketVolume": 46508,
+      "preMarketDollarVolume": 122316.04,
+      "relVolume": 6.657314629258517,
+      "avgVolume50": 6986,
+      "sharesOutstanding": 19313373,
+      "marketCap": 50794170.989999995,
       "floatPctOfShares": 100,
-      "bestPriorSpikePct": null,
+      "bestPriorSpikePct": 31,
       "float": {
-        "shares": 2492351.005484461,
+        "shares": 19313373,
         "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-30"
+        "asOf": "2026-07-31"
       },
-      "floatRotation": 0.0005681382746186503,
-      "daysUp": 0,
-      "priorRunPct": -8.221476510067118,
+      "floatRotation": 0.0024080723755503506,
+      "daysUp": 1,
+      "priorRunPct": -19.275123558484346,
       "extended": false,
       "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Gix Internet: Subsidiary Deliverz.AI Introduces Its First Agentic AI for Physical Operations in Hospitals and Industrial Campuses",
-        "subject": "FDA / clinical",
-        "date": "2026-12-30"
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
       },
       "leads": [
-        "GlobeNewswire"
+        "prior-session gainer"
       ],
       "checks": [
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.0%"
+          "detail": "7.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "1,416"
+          "detail": "46,508"
         },
         {
           "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
+          "ok": false,
+          "detail": "none found"
         },
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.90"
+          "detail": "$2.63"
         },
         {
           "name": "Float <10M",
-          "ok": true,
-          "detail": "2.5M"
+          "ok": false,
+          "detail": "19.3M"
         }
       ],
-      "passed": 3,
+      "passed": 1,
       "quality": "low"
     },
     {
@@ -337,17 +404,17 @@
       "legalName": "Waton Financial Ltd",
       "business": "Security & Commodity Brokers, Dealers, Exchanges & Services",
       "sector": "Finance",
-      "preMarketPrice": 1.67,
-      "preMarketChangePct": 5.031446540880494,
+      "preMarketPrice": 1.69,
+      "preMarketChangePct": 6.28930817610062,
       "prevClose": 1.59,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 9:00 AM ET",
-      "preMarketVolume": 431314.08129,
-      "preMarketDollarVolume": 720294.5157542999,
-      "relVolume": 55.7325340857992,
+      "lastTradeAt": "Dec 30, 2026 9:20 AM ET",
+      "preMarketVolume": 448885.08129,
+      "preMarketDollarVolume": 758615.7873801,
+      "relVolume": 58.002982464142654,
       "avgVolume50": 7739,
       "sharesOutstanding": 48237472,
-      "marketCap": 80556578.24,
+      "marketCap": 81521327.67999999,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 22,
       "float": {
@@ -355,7 +422,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-03-31"
       },
-      "floatRotation": 0.008941473576600367,
+      "floatRotation": 0.00930573395906817,
       "daysUp": 3,
       "priorRunPct": 183.9792820146455,
       "extended": true,
@@ -373,12 +440,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "5.0%"
+          "detail": "6.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "431,314"
+          "detail": "448,885"
         },
         {
           "name": "News catalyst",
@@ -388,7 +455,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.67"
+          "detail": "$1.69"
         },
         {
           "name": "Float <10M",
