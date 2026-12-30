@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T11:21:00.835Z",
+  "generatedAt": "2026-12-30T11:40:41.051Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-29",
   "universeChecked": 5963,
   "smallCapsInBand": 2873,
-  "investigated": 62,
-  "liveQuotes": 42,
+  "investigated": 63,
+  "liveQuotes": 44,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-29T20:30:00.000Z",
@@ -14,7 +14,7 @@
     "leads": {
       "8-K": 35,
       "PR Newswire": 2,
-      "GlobeNewswire": 1,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 19
+        "inWindow": 20
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 62,
-    "answered": 62,
+    "requested": 63,
+    "answered": 63,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "Compower Ltd.",
       "business": "Arrangement of  Transportation of  Freight & Cargo",
       "sector": "Industrials",
-      "preMarketPrice": 8.11,
-      "preMarketChangePct": 30.595813204508847,
+      "preMarketPrice": 8.19,
+      "preMarketChangePct": 31.884057971014485,
       "prevClose": 6.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 6:21 AM ET",
-      "preMarketVolume": 1655431.421706,
-      "preMarketDollarVolume": 13425548.83003566,
-      "relVolume": 0.6631795404966903,
+      "lastTradeAt": "Dec 30, 2026 6:40 AM ET",
+      "preMarketVolume": 1711566.421706,
+      "preMarketDollarVolume": 14017728.99377214,
+      "relVolume": 0.6856676864975779,
       "avgVolume50": 2496204,
       "sharesOutstanding": 5599867,
-      "marketCap": 45414921.37,
+      "marketCap": 45862910.73,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 0.29561977484572405,
+      "floatRotation": 0.30564412006678016,
       "daysUp": 5,
       "priorRunPct": 288.12499999999994,
       "extended": true,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "30.6%"
+          "detail": "31.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "1,655,431"
+          "detail": "1,711,566"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$8.11"
+          "detail": "$8.19"
         },
         {
           "name": "Float <10M",
@@ -130,6 +130,74 @@
   ],
   "watchlist": [],
   "alsoRan": [
+    {
+      "symbol": "JAGX",
+      "name": "Jaguar Health Inc.",
+      "legalName": "Jaguar Health, Inc.",
+      "business": "Pharmaceutical Preparations",
+      "sector": "Health Care",
+      "preMarketPrice": 6.02,
+      "preMarketChangePct": 17.120622568093385,
+      "prevClose": 5.14,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 30, 2026 6:34 AM ET",
+      "preMarketVolume": 346,
+      "preMarketDollarVolume": 2082.92,
+      "relVolume": 0.0014926274557172808,
+      "avgVolume50": 231806,
+      "sharesOutstanding": 171350166,
+      "marketCap": 1031527999.3199999,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 87,
+      "float": {
+        "shares": 171350166,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2018-05-15"
+      },
+      "floatRotation": 0.000002019256870752025,
+      "daysUp": 0,
+      "priorRunPct": -27.298444130127308,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Jaguar Health, Inc. Enters into Royalty Interest Global Amendments and Note Amendment to Extend Payments to February 1, 2027",
+        "subject": null,
+        "date": "2026-12-29"
+      },
+      "leads": [
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "17.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "346"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$6.02"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "171.4M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
     {
       "symbol": "CRAC",
       "name": "Crown Reserve Acquisition Corp. I Class A Ordinary Shares",
@@ -195,22 +263,90 @@
       "quality": "low"
     },
     {
+      "symbol": "CTW",
+      "name": "CTW Class A Ordinary Shares",
+      "legalName": "CTW",
+      "business": "Services-Computer Processing & Data Preparation",
+      "sector": "Technology",
+      "preMarketPrice": 2.2841,
+      "preMarketChangePct": 10.342995169082135,
+      "prevClose": 2.07,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 30, 2026 6:33 AM ET",
+      "preMarketVolume": 9657,
+      "preMarketDollarVolume": 22057.5537,
+      "relVolume": 0.3621465536638416,
+      "avgVolume50": 26666,
+      "sharesOutstanding": 62529047.82608696,
+      "marketCap": 142822598.13956523,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 34,
+      "float": {
+        "shares": 62529047.82608696,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-12-30"
+      },
+      "floatRotation": 0.00015444022155685415,
+      "daysUp": 2,
+      "priorRunPct": 104.95049504950494,
+      "extended": true,
+      "catalyst": {
+        "found": false,
+        "kind": null,
+        "headline": null,
+        "subject": null,
+        "date": null
+      },
+      "leads": [
+        "prior-session gainer"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "10.3%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "9,657"
+        },
+        {
+          "name": "News catalyst",
+          "ok": false,
+          "detail": "none found"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.28"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "62.5M"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
       "symbol": "WTF",
       "name": "Waton Financial Limited Ordinary Shares",
       "legalName": "Waton Financial Ltd",
       "business": "Security & Commodity Brokers, Dealers, Exchanges & Services",
       "sector": "Finance",
-      "preMarketPrice": 1.73,
-      "preMarketChangePct": 8.805031446540875,
+      "preMarketPrice": 1.72,
+      "preMarketChangePct": 8.17610062893081,
       "prevClose": 1.59,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 6:21 AM ET",
-      "preMarketVolume": 252620.08129,
-      "preMarketDollarVolume": 437032.7406317,
-      "relVolume": 32.64247077012534,
+      "lastTradeAt": "Dec 30, 2026 6:39 AM ET",
+      "preMarketVolume": 269028.08129,
+      "preMarketDollarVolume": 462728.2998188,
+      "relVolume": 34.76264133479778,
       "avgVolume50": 7739,
       "sharesOutstanding": 48237472,
-      "marketCap": 83450826.56,
+      "marketCap": 82968451.84,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 22,
       "float": {
@@ -218,7 +354,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-03-31"
       },
-      "floatRotation": 0.0052370091303706795,
+      "floatRotation": 0.005577159625819529,
       "daysUp": 3,
       "priorRunPct": 183.9792820146455,
       "extended": true,
@@ -236,12 +372,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.8%"
+          "detail": "8.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "252,620"
+          "detail": "269,028"
         },
         {
           "name": "News catalyst",
@@ -251,7 +387,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$1.73"
+          "detail": "$1.72"
         },
         {
           "name": "Float <10M",
