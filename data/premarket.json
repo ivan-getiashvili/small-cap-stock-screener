@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T12:20:39.563Z",
+  "generatedAt": "2026-12-30T12:40:36.804Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-29",
   "universeChecked": 5958,
   "smallCapsInBand": 2871,
-  "investigated": 66,
-  "liveQuotes": 52,
+  "investigated": 67,
+  "liveQuotes": 55,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-29T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 87,
+    "edgarFilings": 92,
     "leads": {
-      "8-K": 38,
+      "8-K": 39,
       "PR Newswire": 0,
       "GlobeNewswire": 6,
       "prior-session gainer": 25
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 66,
-    "answered": 66,
+    "requested": 67,
+    "answered": 67,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "Compower Ltd.",
       "business": "Arrangement of  Transportation of  Freight & Cargo",
       "sector": "Industrials",
-      "preMarketPrice": 8.42,
-      "preMarketChangePct": 35.587761674718195,
+      "preMarketPrice": 8.25,
+      "preMarketChangePct": 32.850241545893724,
       "prevClose": 6.21,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 7:20 AM ET",
-      "preMarketVolume": 2268784.900374,
-      "preMarketDollarVolume": 19103168.86114908,
-      "relVolume": 0.9088940248369124,
+      "lastTradeAt": "Dec 30, 2026 7:40 AM ET",
+      "preMarketVolume": 2457374.900374,
+      "preMarketDollarVolume": 20273342.9280855,
+      "relVolume": 0.9844447410444018,
       "avgVolume50": 2496204,
       "sharesOutstanding": 5599867,
-      "marketCap": 47150880.14,
+      "marketCap": 46198902.75,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 24,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-16"
       },
-      "floatRotation": 0.40514978308841976,
+      "floatRotation": 0.4388273686453625,
       "daysUp": 5,
       "priorRunPct": 288.12499999999994,
       "extended": true,
@@ -101,12 +101,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "35.6%"
+          "detail": "32.9%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,268,785"
+          "detail": "2,457,375"
         },
         {
           "name": "News catalyst",
@@ -116,7 +116,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$8.42"
+          "detail": "$8.25"
         },
         {
           "name": "Float <10M",
@@ -128,7 +128,76 @@
       "quality": "high"
     }
   ],
-  "watchlist": [],
+  "watchlist": [
+    {
+      "symbol": "DFLI",
+      "name": "Dragonfly Energy Holdings Corp. Common Stock (NV)",
+      "legalName": "Dragonfly Energy Holdings Corp.",
+      "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+      "sector": "Miscellaneous",
+      "preMarketPrice": 1.65,
+      "preMarketChangePct": 13.013698630136982,
+      "prevClose": 1.46,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 30, 2026 7:40 AM ET",
+      "preMarketVolume": 65371.769736,
+      "preMarketDollarVolume": 107863.4200644,
+      "relVolume": 0.21869026821533233,
+      "avgVolume50": 298924,
+      "sharesOutstanding": 1948863,
+      "marketCap": 3215623.9499999997,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 79,
+      "float": {
+        "shares": 1948863,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-10"
+      },
+      "floatRotation": 0.03354354294580994,
+      "daysUp": 0,
+      "priorRunPct": 0.6896551724137937,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Dragonfly Energy Prevails in Key Court Ruling as Will Prowse's Anti-SLAPP Motion Is Denied",
+        "subject": null,
+        "date": "2026-12-30"
+      },
+      "leads": [
+        "GlobeNewswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "13.0%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "65,372"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.65"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "1.9M"
+        }
+      ],
+      "passed": 4,
+      "quality": "medium"
+    }
+  ],
   "alsoRan": [
     {
       "symbol": "CRAC",
@@ -140,10 +209,10 @@
       "preMarketChangePct": 16.038647342995173,
       "prevClose": 10.35,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 7:16 AM ET",
-      "preMarketVolume": 3704.347826,
-      "preMarketDollarVolume": 44489.217390260004,
-      "relVolume": 0.0855645907190539,
+      "lastTradeAt": "Dec 30, 2026 7:35 AM ET",
+      "preMarketVolume": 3774.347826,
+      "preMarketDollarVolume": 45329.91739026,
+      "relVolume": 0.08718148028549651,
       "avgVolume50": 43293,
       "sharesOutstanding": null,
       "marketCap": null,
@@ -173,7 +242,7 @@
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "3,704"
+          "detail": "3,774"
         },
         {
           "name": "News catalyst",
@@ -200,17 +269,17 @@
       "legalName": "Jaguar Health, Inc.",
       "business": "Pharmaceutical Preparations",
       "sector": "Health Care",
-      "preMarketPrice": 5.4485,
-      "preMarketChangePct": 6.001945525291838,
+      "preMarketPrice": 5.4238,
+      "preMarketChangePct": 5.521400778210123,
       "prevClose": 5.14,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 6:58 AM ET",
-      "preMarketVolume": 508,
-      "preMarketDollarVolume": 2767.838,
-      "relVolume": 0.0021914877095502274,
+      "lastTradeAt": "Dec 30, 2026 7:38 AM ET",
+      "preMarketVolume": 559,
+      "preMarketDollarVolume": 3031.9042,
+      "relVolume": 0.002411499270942081,
       "avgVolume50": 231806,
       "sharesOutstanding": 171350166,
-      "marketCap": 933601379.451,
+      "marketCap": 929369030.3508,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 87,
       "float": {
@@ -218,7 +287,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2018-05-15"
       },
-      "floatRotation": 0.000002964689278445169,
+      "floatRotation": 0.000003262325406793011,
       "daysUp": 0,
       "priorRunPct": -27.298444130127308,
       "extended": false,
@@ -236,12 +305,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.0%"
+          "detail": "5.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "508"
+          "detail": "559"
         },
         {
           "name": "News catalyst",
@@ -251,7 +320,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$5.45"
+          "detail": "$5.42"
         },
         {
           "name": "Float <10M",
@@ -268,17 +337,17 @@
       "legalName": "ATIF Holdings Ltd",
       "business": "Services-Management Consulting Services",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 2.6,
-      "preMarketChangePct": 6.122448979591832,
+      "preMarketPrice": 2.58,
+      "preMarketChangePct": 5.306122448979587,
       "prevClose": 2.45,
       "closeReconciled": false,
-      "lastTradeAt": "Dec 30, 2026 7:19 AM ET",
-      "preMarketVolume": 32196,
-      "preMarketDollarVolume": 83709.6,
-      "relVolume": 4.608645863154881,
+      "lastTradeAt": "Dec 30, 2026 7:34 AM ET",
+      "preMarketVolume": 33614,
+      "preMarketDollarVolume": 86724.12,
+      "relVolume": 4.811623246492986,
       "avgVolume50": 6986,
       "sharesOutstanding": 19313373,
-      "marketCap": 50214769.800000004,
+      "marketCap": 49828502.34,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 31,
       "float": {
@@ -286,7 +355,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-07-31"
       },
-      "floatRotation": 0.0016670314398215165,
+      "floatRotation": 0.0017404520691440071,
       "daysUp": 1,
       "priorRunPct": -19.275123558484346,
       "extended": false,
@@ -304,12 +373,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "6.1%"
+          "detail": "5.3%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "32,196"
+          "detail": "33,614"
         },
         {
           "name": "News catalyst",
@@ -319,7 +388,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.60"
+          "detail": "$2.58"
         },
         {
           "name": "Float <10M",
