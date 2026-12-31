@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T11:00:34.951Z",
+  "generatedAt": "2026-12-31T11:20:33.874Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-30",
   "universeChecked": 5974,
   "smallCapsInBand": 2881,
-  "investigated": 63,
-  "liveQuotes": 35,
+  "investigated": 73,
+  "liveQuotes": 38,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-30T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 81,
+    "edgarFilings": 96,
     "leads": {
-      "8-K": 35,
-      "PR Newswire": 2,
-      "GlobeNewswire": 1,
+      "8-K": 44,
+      "PR Newswire": 4,
+      "GlobeNewswire": 2,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 16
+        "inWindow": 17
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 63,
-    "answered": 63,
+    "requested": 73,
+    "answered": 73,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -64,17 +64,17 @@
       "legalName": "VEEA INC.",
       "business": "Services-Computer Integrated Systems Design",
       "sector": "Technology",
-      "preMarketPrice": 2.99,
-      "preMarketChangePct": 31.72,
-      "prevClose": 2.2699665958092927,
+      "preMarketPrice": 3,
+      "preMarketChangePct": 32.16,
+      "prevClose": 2.2699757869249395,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 6:00 AM ET",
-      "preMarketVolume": 2570257.512571,
-      "preMarketDollarVolume": 7685069.96258729,
-      "relVolume": 1.368161812612017,
+      "lastTradeAt": "Dec 31, 2026 6:19 AM ET",
+      "preMarketVolume": 2635345.591792,
+      "preMarketDollarVolume": 7906036.7753759995,
+      "relVolume": 1.4028085450934489,
       "avgVolume50": 1878621,
       "sharesOutstanding": 4071515,
-      "marketCap": 12173829.850000001,
+      "marketCap": 12214545,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 17,
       "float": {
@@ -82,7 +82,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 0.6312779180651429,
+      "floatRotation": 0.6472641244824101,
       "daysUp": 0,
       "priorRunPct": -16.370808678500985,
       "extended": false,
@@ -100,12 +100,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "31.7%"
+          "detail": "32.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,570,258"
+          "detail": "2,635,346"
         },
         {
           "name": "News catalyst",
@@ -115,7 +115,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$2.99"
+          "detail": "$3.00"
         },
         {
           "name": "Float <10M",
@@ -129,90 +129,22 @@
   ],
   "watchlist": [
     {
-      "symbol": "HSCS",
-      "name": "HeartSciences Inc.",
-      "legalName": "HeartSciences Inc.",
-      "business": "Finance Services",
-      "sector": "Health Care",
-      "preMarketPrice": 2.28,
-      "preMarketChangePct": 32.558139534883715,
-      "prevClose": 1.72,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 31, 2026 5:59 AM ET",
-      "preMarketVolume": 7971,
-      "preMarketDollarVolume": 18173.879999999997,
-      "relVolume": 0.0816173986054084,
-      "avgVolume50": 97663,
-      "sharesOutstanding": 6109419,
-      "marketCap": 13929475.319999998,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 55,
-      "float": {
-        "shares": 6109419,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-12-11"
-      },
-      "floatRotation": 0.0013047067159741377,
-      "daysUp": 3,
-      "priorRunPct": 43.333333333333336,
-      "extended": true,
-      "catalyst": {
-        "found": true,
-        "kind": "news",
-        "headline": "Wednesday's Healthcare Stock Movers: HSCS +27%, FEMY +15%, CVKD +14%, YI +12%, IMDX +6% ",
-        "subject": null,
-        "date": "2026-12-30"
-      },
-      "leads": [
-        "prior-session gainer"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "32.6%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "7,971"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "news"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$2.28"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "6.1M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
-    },
-    {
       "symbol": "DFLI",
       "name": "Dragonfly Energy Holdings Corp. Common Stock (NV)",
       "legalName": "Dragonfly Energy Holdings Corp.",
       "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
       "sector": "Miscellaneous",
-      "preMarketPrice": 4.519,
-      "preMarketChangePct": 12.98,
-      "prevClose": 3.999822977518145,
+      "preMarketPrice": 4.4603,
+      "preMarketChangePct": 11.51,
+      "prevClose": 3.9999103219442205,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 6:00 AM ET",
-      "preMarketVolume": 2738450.046289,
-      "preMarketDollarVolume": 12375055.759179993,
-      "relVolume": 9.16102436167387,
+      "lastTradeAt": "Dec 31, 2026 6:20 AM ET",
+      "preMarketVolume": 2812019.095153,
+      "preMarketDollarVolume": 12542448.770110928,
+      "relVolume": 9.407137249444675,
       "avgVolume50": 298924,
       "sharesOutstanding": 1948863,
-      "marketCap": 8806911.897,
+      "marketCap": 8692513.6389,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 79,
       "float": {
@@ -220,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 1.4051526691660727,
+      "floatRotation": 1.4429023975276867,
       "daysUp": 0,
       "priorRunPct": 0.6896551724137937,
       "extended": false,
@@ -238,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "13.0%"
+          "detail": "11.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "2,738,450"
+          "detail": "2,812,019"
         },
         {
           "name": "News catalyst",
@@ -253,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.52"
+          "detail": "$4.46"
         },
         {
           "name": "Float <10M",
@@ -329,6 +261,71 @@
           "name": "Float <10M",
           "ok": true,
           "detail": "0.5M"
+        }
+      ],
+      "passed": 3,
+      "quality": "low"
+    },
+    {
+      "symbol": "BPAC",
+      "name": "Blueport Acquisition Ltd Class A Ordinary Shares",
+      "legalName": "Blueport Acquisition Ltd",
+      "business": "Blank Checks",
+      "sector": null,
+      "preMarketPrice": 15.27,
+      "preMarketChangePct": 11.95,
+      "prevClose": 13.640017865118356,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 31, 2026 6:16 AM ET",
+      "preMarketVolume": 351.05139,
+      "preMarketDollarVolume": 5360.5547253,
+      "relVolume": 0.02394457335788828,
+      "avgVolume50": 14661,
+      "sharesOutstanding": null,
+      "marketCap": null,
+      "floatPctOfShares": null,
+      "bestPriorSpikePct": 1,
+      "float": null,
+      "floatRotation": null,
+      "daysUp": 2,
+      "priorRunPct": 13.392229212227482,
+      "extended": true,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+        "subject": "FDA / clinical",
+        "date": "2026-12-31"
+      },
+      "leads": [
+        "PR Newswire",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "11.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "351"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$15.27"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "unknown"
         }
       ],
       "passed": 3,
@@ -476,17 +473,17 @@
       "legalName": "Julong Holding Ltd",
       "business": "Services-Engineering Services",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 22.57,
-      "preMarketChangePct": 18.04,
-      "prevClose": 19.12063707217892,
+      "preMarketPrice": 22.88,
+      "preMarketChangePct": 19.67,
+      "prevClose": 19.119244589287206,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 6:00 AM ET",
-      "preMarketVolume": 307889.922768,
-      "preMarketDollarVolume": 6949075.55687376,
-      "relVolume": 0.08494419620075407,
+      "lastTradeAt": "Dec 31, 2026 6:20 AM ET",
+      "preMarketVolume": 317053.922768,
+      "preMarketDollarVolume": 7254193.75293184,
+      "relVolume": 0.08747246541783484,
       "avgVolume50": 3624614,
       "sharesOutstanding": 21448632,
-      "marketCap": 484095624.24,
+      "marketCap": 490744700.15999997,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 73,
       "float": {
@@ -494,7 +491,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-09-30"
       },
-      "floatRotation": 0.01435475804554808,
+      "floatRotation": 0.014782011401379818,
       "daysUp": 1,
       "priorRunPct": -17.177914110429437,
       "extended": false,
@@ -512,12 +509,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "18.0%"
+          "detail": "19.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "307,890"
+          "detail": "317,054"
         },
         {
           "name": "News catalyst",
@@ -527,7 +524,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$22.57"
+          "detail": "$22.88"
         },
         {
           "name": "Float <10M",
@@ -612,17 +609,17 @@
       "legalName": "CYPHERPUNK TECHNOLOGIES INC.",
       "business": "Finance Services",
       "sector": "Health Care",
-      "preMarketPrice": 21.79,
-      "preMarketChangePct": 9.22,
-      "prevClose": 19.95055850576817,
+      "preMarketPrice": 22.24,
+      "preMarketChangePct": 11.48,
+      "prevClose": 19.949766774309293,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 6:00 AM ET",
-      "preMarketVolume": 44195.964518,
-      "preMarketDollarVolume": 963030.06684722,
-      "relVolume": 0.007204045933083299,
+      "lastTradeAt": "Dec 31, 2026 6:18 AM ET",
+      "preMarketVolume": 49741.964518,
+      "preMarketDollarVolume": 1106261.29088032,
+      "relVolume": 0.008108056948129883,
       "avgVolume50": 6134881,
       "sharesOutstanding": 149041593,
-      "marketCap": 3247616311.47,
+      "marketCap": 3314685028.3199997,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 56,
       "float": {
@@ -630,7 +627,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.0002965344346393292,
+      "floatRotation": 0.0003337455237612765,
       "daysUp": 5,
       "priorRunPct": 72.21030042918454,
       "extended": true,
@@ -647,13 +644,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": false,
-          "detail": "9.2%"
+          "ok": true,
+          "detail": "11.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "44,196"
+          "detail": "49,742"
         },
         {
           "name": "News catalyst",
@@ -663,7 +660,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$21.79"
+          "detail": "$22.24"
         },
         {
           "name": "Float <10M",
@@ -671,7 +668,7 @@
           "detail": "149.0M"
         }
       ],
-      "passed": 0,
+      "passed": 1,
       "quality": "low"
     }
   ]
