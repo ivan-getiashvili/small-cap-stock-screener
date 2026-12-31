@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T13:00:35.554Z",
+  "generatedAt": "2026-12-31T13:20:38.479Z",
   "marketStatus": "Pre Market",
   "prevSession": "2026-12-30",
   "universeChecked": 5974,
   "smallCapsInBand": 2881,
-  "investigated": 78,
-  "liveQuotes": 51,
+  "investigated": 76,
+  "liveQuotes": 53,
   "feedIsLive": true,
   "discovery": {
     "since": "2026-12-30T20:30:00.000Z",
     "edgarOk": true,
-    "edgarFilings": 98,
+    "edgarFilings": 100,
     "leads": {
       "8-K": 44,
-      "PR Newswire": 7,
-      "GlobeNewswire": 5,
+      "PR Newswire": 5,
+      "GlobeNewswire": 6,
       "prior-session gainer": 25
     },
     "feeds": [
@@ -30,7 +30,7 @@
         "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
         "ok": true,
         "items": 20,
-        "inWindow": 19
+        "inWindow": 20
       },
       {
         "name": "GlobeNewswire",
@@ -42,8 +42,8 @@
     ]
   },
   "fetch": {
-    "requested": 78,
-    "answered": 78,
+    "requested": 76,
+    "answered": 76,
     "failed": 0,
     "answerRatePct": 100,
     "reliable": true
@@ -59,22 +59,92 @@
   },
   "shortlist": [
     {
+      "symbol": "SLXN",
+      "name": "Silexion Therapeutics Corp Ordinary Shares",
+      "legalName": "Silexion Therapeutics Corp",
+      "business": "Biological Products, (No Diagnostic Substances)",
+      "sector": "Health Care",
+      "preMarketPrice": 2.13,
+      "preMarketChangePct": 70.39999999999999,
+      "prevClose": 1.25,
+      "closeReconciled": false,
+      "lastTradeAt": "Dec 31, 2026 8:20 AM ET",
+      "preMarketVolume": 9671787.578947,
+      "preMarketDollarVolume": 20600907.543157108,
+      "relVolume": 3.5446035703162253,
+      "avgVolume50": 2728595,
+      "sharesOutstanding": 649528,
+      "marketCap": 1383494.64,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 97,
+      "float": {
+        "shares": 649528,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2026-11-12"
+      },
+      "floatRotation": 14.890485982046963,
+      "daysUp": 0,
+      "priorRunPct": -16.666666666666664,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Silexion Therapeutics Announces Successful Completion of First Cohort Dosing in Phase 2/3 Clinical Trial of SIL204 in Locally Advanced Pancreatic Cancer",
+        "subject": "FDA / clinical",
+        "date": "2026-12-31"
+      },
+      "leads": [
+        "GlobeNewswire",
+        "8-K",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": true,
+          "detail": "70.4%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": true,
+          "detail": "9,671,788"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$2.13"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "0.6M"
+        }
+      ],
+      "passed": 5,
+      "quality": "high"
+    },
+    {
       "symbol": "VEEA",
       "name": "Veea Inc.",
       "legalName": "VEEA INC.",
       "business": "Services-Computer Integrated Systems Design",
       "sector": "Technology",
-      "preMarketPrice": 3.3206,
-      "preMarketChangePct": 46.28,
-      "prevClose": 2.2700300792999726,
+      "preMarketPrice": 2.91,
+      "preMarketChangePct": 28.19,
+      "prevClose": 2.270067868008425,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 8:00 AM ET",
-      "preMarketVolume": 5202526.479712,
-      "preMarketDollarVolume": 17275509.42853167,
-      "relVolume": 2.769332653958409,
+      "lastTradeAt": "Dec 31, 2026 8:20 AM ET",
+      "preMarketVolume": 7393229.598541,
+      "preMarketDollarVolume": 21514298.131754313,
+      "relVolume": 3.935455633968214,
       "avgVolume50": 1878621,
       "sharesOutstanding": 4071515,
-      "marketCap": 13519872.709,
+      "marketCap": 11848108.65,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 17,
       "float": {
@@ -82,7 +152,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 1.2777863963934801,
+      "floatRotation": 1.8158424071975665,
       "daysUp": 0,
       "priorRunPct": -16.370808678500985,
       "extended": false,
@@ -100,12 +170,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "46.3%"
+          "detail": "28.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "5,202,526"
+          "detail": "7,393,230"
         },
         {
           "name": "News catalyst",
@@ -115,7 +185,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$3.32"
+          "detail": "$2.91"
         },
         {
           "name": "Float <10M",
@@ -134,17 +204,17 @@
       "legalName": "Dragonfly Energy Holdings Corp.",
       "business": "Miscellaneous Electrical Machinery, Equipment & Supplies",
       "sector": "Miscellaneous",
-      "preMarketPrice": 4.678,
-      "preMarketChangePct": 16.95,
+      "preMarketPrice": 4.5,
+      "preMarketChangePct": 12.5,
       "prevClose": 4,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 8:00 AM ET",
-      "preMarketVolume": 4360495.348459,
-      "preMarketDollarVolume": 20398397.2400912,
-      "relVolume": 14.587304292927298,
+      "lastTradeAt": "Dec 31, 2026 8:20 AM ET",
+      "preMarketVolume": 4506942.050092,
+      "preMarketDollarVolume": 20281239.225413997,
+      "relVolume": 15.07721711904029,
       "avgVolume50": 298924,
       "sharesOutstanding": 1948863,
-      "marketCap": 9116781.114,
+      "marketCap": 8769883.5,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 79,
       "float": {
@@ -152,7 +222,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-10"
       },
-      "floatRotation": 2.237456069748874,
+      "floatRotation": 2.3126007575145096,
       "daysUp": 0,
       "priorRunPct": 0.6896551724137937,
       "extended": false,
@@ -170,12 +240,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": true,
-          "detail": "16.9%"
+          "detail": "12.5%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "4,360,495"
+          "detail": "4,506,942"
         },
         {
           "name": "News catalyst",
@@ -185,7 +255,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$4.68"
+          "detail": "$4.50"
         },
         {
           "name": "Float <10M",
@@ -195,159 +265,23 @@
       ],
       "passed": 4,
       "quality": "medium"
-    },
-    {
-      "symbol": "LIMN",
-      "name": "Liminatus Pharma Inc. Class A",
-      "legalName": "Liminatus Pharma, Inc.",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 4.78,
-      "preMarketChangePct": 10.27,
-      "prevClose": 4.3348145461140835,
-      "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 7:52 AM ET",
-      "preMarketVolume": 13090,
-      "preMarketDollarVolume": 62570.200000000004,
-      "relVolume": 0.00032728735166900923,
-      "avgVolume50": 39995435,
-      "sharesOutstanding": 1343249,
-      "marketCap": 6420730.220000001,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 87,
-      "float": {
-        "shares": 1343249,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-20"
-      },
-      "floatRotation": 0.009745028658126676,
-      "daysUp": 0,
-      "priorRunPct": 21.47806004618937,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
-        "subject": "Entered a material agreement (deal, partnership or contract) · Sold unregistered shares (dilution)",
-        "date": "2026-12-30"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.3%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "13,090"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": true,
-          "detail": "$4.78"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "1.3M"
-        }
-      ],
-      "passed": 4,
-      "quality": "medium"
     }
   ],
   "alsoRan": [
-    {
-      "symbol": "SLXN",
-      "name": "Silexion Therapeutics Corp Ordinary Shares",
-      "legalName": "Silexion Therapeutics Corp",
-      "business": "Biological Products, (No Diagnostic Substances)",
-      "sector": "Health Care",
-      "preMarketPrice": 1.403,
-      "preMarketChangePct": 12.240000000000002,
-      "prevClose": 1.25,
-      "closeReconciled": false,
-      "lastTradeAt": "Dec 31, 2026 8:00 AM ET",
-      "preMarketVolume": 2760,
-      "preMarketDollarVolume": 3872.28,
-      "relVolume": 0.0010115095864355098,
-      "avgVolume50": 2728595,
-      "sharesOutstanding": 649528,
-      "marketCap": 911287.784,
-      "floatPctOfShares": 100,
-      "bestPriorSpikePct": 97,
-      "float": {
-        "shares": 649528,
-        "basis": "shares-outstanding-proxy",
-        "asOf": "2026-11-12"
-      },
-      "floatRotation": 0.004249239447722038,
-      "daysUp": 0,
-      "priorRunPct": -16.666666666666664,
-      "extended": false,
-      "catalyst": {
-        "found": true,
-        "kind": "8-K",
-        "headline": "Amended the charter or bylaws · Shareholder vote results",
-        "subject": "Amended the charter or bylaws · Shareholder vote results",
-        "date": "2026-12-30"
-      },
-      "leads": [
-        "8-K"
-      ],
-      "checks": [
-        {
-          "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "12.2%"
-        },
-        {
-          "name": "Pre-market volume ≥50k",
-          "ok": false,
-          "detail": "2,760"
-        },
-        {
-          "name": "News catalyst",
-          "ok": true,
-          "detail": "8-K"
-        },
-        {
-          "name": "Price $2–$20",
-          "ok": false,
-          "detail": "$1.40"
-        },
-        {
-          "name": "Float <10M",
-          "ok": true,
-          "detail": "0.6M"
-        }
-      ],
-      "passed": 3,
-      "quality": "low"
-    },
     {
       "symbol": "BPAC",
       "name": "Blueport Acquisition Ltd Class A Ordinary Shares",
       "legalName": "Blueport Acquisition Ltd",
       "business": "Blank Checks",
       "sector": null,
-      "preMarketPrice": 15.01,
-      "preMarketChangePct": 10.04,
-      "prevClose": 13.640494365685205,
+      "preMarketPrice": 14.9,
+      "preMarketChangePct": 9.24,
+      "prevClose": 13.639692420358843,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 7:59 AM ET",
-      "preMarketVolume": 4777.05139,
-      "preMarketDollarVolume": 71703.54136389999,
-      "relVolume": 0.3258339397039765,
+      "lastTradeAt": "Dec 31, 2026 8:18 AM ET",
+      "preMarketVolume": 6238.05139,
+      "preMarketDollarVolume": 92946.965711,
+      "relVolume": 0.425486078030148,
       "avgVolume50": 14661,
       "sharesOutstanding": null,
       "marketCap": null,
@@ -372,13 +306,13 @@
       "checks": [
         {
           "name": "Up ≥10% pre-market",
-          "ok": true,
-          "detail": "10.0%"
+          "ok": false,
+          "detail": "9.2%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "4,777"
+          "detail": "6,238"
         },
         {
           "name": "News catalyst",
@@ -388,7 +322,7 @@
         {
           "name": "Price $2–$20",
           "ok": true,
-          "detail": "$15.01"
+          "detail": "$14.90"
         },
         {
           "name": "Float <10M",
@@ -396,7 +330,140 @@
           "detail": "unknown"
         }
       ],
-      "passed": 3,
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "SDHI",
+      "name": "Siddhi Acquisition Corp Class A",
+      "legalName": "Siddhi Acquisition Corp (Cayman Islands)",
+      "business": "Blank Checks",
+      "sector": "Finance",
+      "preMarketPrice": 12,
+      "preMarketChangePct": 9.09,
+      "prevClose": 11.000091667430562,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 31, 2026 8:05 AM ET",
+      "preMarketVolume": 100,
+      "preMarketDollarVolume": 1200,
+      "relVolume": 0.0015513015419937328,
+      "avgVolume50": 64462,
+      "sharesOutstanding": null,
+      "marketCap": null,
+      "floatPctOfShares": null,
+      "bestPriorSpikePct": 3,
+      "float": null,
+      "floatRotation": null,
+      "daysUp": 1,
+      "priorRunPct": 0.000933706816057581,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "8-K",
+        "headline": "Entered a material agreement (deal, partnership or contract)",
+        "subject": "Entered a material agreement (deal, partnership or contract)",
+        "date": "2026-12-31"
+      },
+      "leads": [
+        "8-K",
+        "8-K"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "9.1%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "100"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "8-K"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": true,
+          "detail": "$12.00"
+        },
+        {
+          "name": "Float <10M",
+          "ok": false,
+          "detail": "unknown"
+        }
+      ],
+      "passed": 2,
+      "quality": "low"
+    },
+    {
+      "symbol": "CLWT",
+      "name": "Euro Tech Holdings Company Limited",
+      "legalName": "EURO TECH HOLDINGS CO LTD",
+      "business": "Wholesale-Professional & Commercial Equipment & Supplies",
+      "sector": "Consumer Discretionary",
+      "preMarketPrice": 1.1,
+      "preMarketChangePct": 8.91,
+      "prevClose": 1.0100082637039758,
+      "closeReconciled": true,
+      "lastTradeAt": "Dec 31, 2026 8:14 AM ET",
+      "preMarketVolume": 917,
+      "preMarketDollarVolume": 1008.7,
+      "relVolume": 0.022538465319766013,
+      "avgVolume50": 40686,
+      "sharesOutstanding": 7447012,
+      "marketCap": 8191713.200000001,
+      "floatPctOfShares": 100,
+      "bestPriorSpikePct": 31,
+      "float": {
+        "shares": 7447012,
+        "basis": "shares-outstanding-proxy",
+        "asOf": "2025-12-31"
+      },
+      "floatRotation": 0.00012313663520348831,
+      "daysUp": 0,
+      "priorRunPct": -9.482758620689644,
+      "extended": false,
+      "catalyst": {
+        "found": true,
+        "kind": "news",
+        "headline": "Euro Tech Holdings Company Limited Reports Interim Results For The Six Months Ended June 30, 2026",
+        "subject": "Earnings or guidance",
+        "date": "2026-12-31"
+      },
+      "leads": [
+        "PR Newswire"
+      ],
+      "checks": [
+        {
+          "name": "Up ≥10% pre-market",
+          "ok": false,
+          "detail": "8.9%"
+        },
+        {
+          "name": "Pre-market volume ≥50k",
+          "ok": false,
+          "detail": "917"
+        },
+        {
+          "name": "News catalyst",
+          "ok": true,
+          "detail": "news"
+        },
+        {
+          "name": "Price $2–$20",
+          "ok": false,
+          "detail": "$1.10"
+        },
+        {
+          "name": "Float <10M",
+          "ok": true,
+          "detail": "7.4M"
+        }
+      ],
+      "passed": 2,
       "quality": "low"
     },
     {
@@ -405,17 +472,17 @@
       "legalName": "Julong Holding Ltd",
       "business": "Services-Engineering Services",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 20.8778,
-      "preMarketChangePct": 9.19,
-      "prevClose": 19.120615440974447,
+      "preMarketPrice": 21.0042,
+      "preMarketChangePct": 9.85,
+      "prevClose": 19.120801092398725,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 8:00 AM ET",
-      "preMarketVolume": 397786.012505,
-      "preMarketDollarVolume": 8304896.811876889,
-      "relVolume": 0.1097457584462787,
+      "lastTradeAt": "Dec 31, 2026 8:20 AM ET",
+      "preMarketVolume": 409187.012505,
+      "preMarketDollarVolume": 8594645.848057522,
+      "relVolume": 0.11289119682951067,
       "avgVolume50": 3624614,
       "sharesOutstanding": 21448632,
-      "marketCap": 447800249.1696,
+      "marketCap": 450511356.2544,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 73,
       "float": {
@@ -423,7 +490,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2025-09-30"
       },
-      "floatRotation": 0.01854598524069041,
+      "floatRotation": 0.01907753429239683,
       "daysUp": 1,
       "priorRunPct": -17.177914110429437,
       "extended": false,
@@ -441,12 +508,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.2%"
+          "detail": "9.8%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "397,786"
+          "detail": "409,187"
         },
         {
           "name": "News catalyst",
@@ -456,7 +523,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$20.88"
+          "detail": "$21.00"
         },
         {
           "name": "Float <10M",
@@ -473,17 +540,17 @@
       "legalName": "SVRN, Inc.",
       "business": "Deep Sea Foreign Transportation of  Freight",
       "sector": "Consumer Discretionary",
-      "preMarketPrice": 21.89,
-      "preMarketChangePct": 8.96,
-      "prevClose": 20.089941262848754,
+      "preMarketPrice": 21.7,
+      "preMarketChangePct": 8.01,
+      "prevClose": 20.090732339598183,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 7:55 AM ET",
-      "preMarketVolume": 2774.387401,
-      "preMarketDollarVolume": 60731.34020789,
-      "relVolume": 0.06946214168398387,
+      "lastTradeAt": "Dec 31, 2026 8:16 AM ET",
+      "preMarketVolume": 2776.387401,
+      "preMarketDollarVolume": 60247.6066017,
+      "relVolume": 0.06951221554292582,
       "avgVolume50": 39941,
       "sharesOutstanding": 7504982,
-      "marketCap": 164284055.98000002,
+      "marketCap": 162858109.4,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 50,
       "float": {
@@ -491,7 +558,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2024-12-31"
       },
-      "floatRotation": 0.00036967275884205986,
+      "floatRotation": 0.0003699392484885373,
       "daysUp": 0,
       "priorRunPct": 11.080714285714281,
       "extended": false,
@@ -509,12 +576,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "9.0%"
+          "detail": "8.0%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": false,
-          "detail": "2,774"
+          "detail": "2,776"
         },
         {
           "name": "News catalyst",
@@ -524,7 +591,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$21.89"
+          "detail": "$21.70"
         },
         {
           "name": "Float <10M",
@@ -541,17 +608,17 @@
       "legalName": "CYPHERPUNK TECHNOLOGIES INC.",
       "business": "Finance Services",
       "sector": "Health Care",
-      "preMarketPrice": 21.6957,
-      "preMarketChangePct": 8.75,
-      "prevClose": 19.950068965517243,
+      "preMarketPrice": 21.49,
+      "preMarketChangePct": 7.72,
+      "prevClose": 19.949870033419977,
       "closeReconciled": true,
-      "lastTradeAt": "Dec 31, 2026 8:00 AM ET",
-      "preMarketVolume": 163385.787352,
-      "preMarketDollarVolume": 3544769.0266527864,
-      "relVolume": 0.02663226676312059,
+      "lastTradeAt": "Dec 31, 2026 8:20 AM ET",
+      "preMarketVolume": 197134.787352,
+      "preMarketDollarVolume": 4236426.58019448,
+      "relVolume": 0.032133432963410376,
       "avgVolume50": 6134881,
       "sharesOutstanding": 149041593,
-      "marketCap": 3233561689.2500997,
+      "marketCap": 3202903833.5699997,
       "floatPctOfShares": 100,
       "bestPriorSpikePct": 56,
       "float": {
@@ -559,7 +626,7 @@
         "basis": "shares-outstanding-proxy",
         "asOf": "2026-11-12"
       },
-      "floatRotation": 0.0010962428947736758,
+      "floatRotation": 0.0013226830402436722,
       "daysUp": 5,
       "priorRunPct": 72.21030042918454,
       "extended": true,
@@ -577,12 +644,12 @@
         {
           "name": "Up ≥10% pre-market",
           "ok": false,
-          "detail": "8.8%"
+          "detail": "7.7%"
         },
         {
           "name": "Pre-market volume ≥50k",
           "ok": true,
-          "detail": "163,386"
+          "detail": "197,135"
         },
         {
           "name": "News catalyst",
@@ -592,7 +659,7 @@
         {
           "name": "Price $2–$20",
           "ok": false,
-          "detail": "$21.70"
+          "detail": "$21.49"
         },
         {
           "name": "Float <10M",
